@@ -1,5 +1,7 @@
 # ShareX 12.x
 
+<img width="881" height="511" alt="image" src="https://github.com/user-attachments/assets/fb44dbe0-2d6a-4b26-91b7-0f23454ee5f0" />
+
 A fork of ShareX 12.x as the newer versions are made with AI. Feature set is in-line with version 19 currently therefore requires .NET 9.0 and Visual Studio 2026.
 
 Code in this repository is Copyright © 2007 - 2026 ShareX Team.
