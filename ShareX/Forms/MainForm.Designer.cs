@@ -30,9 +30,9 @@
         {
             components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
             scMain = new ShareX.HelpersLib.SplitContainerCustomSplitter();
             lvUploads = new ShareX.HelpersLib.MyListView();
             chFilename = new System.Windows.Forms.ColumnHeader();
@@ -382,19 +382,21 @@
             // 
             // tsMain
             // 
-            tsMain.CanOverflow = false;
             resources.ApplyResources(tsMain, "tsMain");
+            tsMain.CanOverflow = false;
             tsMain.DrawCustomBorder = true;
             tsMain.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden;
             tsMain.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { tsddbCapture, tsddbUpload, tsddbWorkflows, tsddbTools, tssMain1, tsddbAfterCaptureTasks, tsddbAfterUploadTasks, tsddbDestinations, tssMain2, tsbApplicationSettings, tsbTaskSettings, tsbHotkeySettings, tsbDestinationSettings, tsbCustomUploaderSettings, tssMain3, tsbScreenshotsFolder, tsbHistory, tsbImageHistory, tssMain4, tsddbDebug, tsbAbout });
             tsMain.LayoutStyle = System.Windows.Forms.ToolStripLayoutStyle.VerticalStackWithOverflow;
             tsMain.Name = "tsMain";
+            tsMain.RenderMode = System.Windows.Forms.ToolStripRenderMode.System;
             tsMain.ShowItemToolTips = false;
             tsMain.TabStop = true;
             // 
             // tsddbCapture
             // 
             tsddbCapture.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { tsmiFullscreen, tsmiWindow, tsmiMonitor, tsmiRectangle, tsmiRectangleLight, tsmiRectangleTransparent, tsmiLastRegion, tsmiScreenRecordingFFmpeg, tsmiScreenRecordingGIF, tsmiScrollingCapture, tsmiAutoCapture, tssCapture1, tsmiShowCursor, tsmiScreenshotDelay });
+            tsddbCapture.ForeColor = System.Drawing.SystemColors.ControlText;
             tsddbCapture.Image = Properties.Resources.camera;
             resources.ApplyResources(tsddbCapture, "tsddbCapture");
             tsddbCapture.Name = "tsddbCapture";
@@ -534,6 +536,7 @@
             // tsddbUpload
             // 
             tsddbUpload.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { tsmiUploadFile, tsmiUploadFolder, tsmiUploadClipboard, tsmiUploadText, tsmiUploadURL, tsmiUploadDragDrop, tsmiShortenURL });
+            tsddbUpload.ForeColor = System.Drawing.SystemColors.ControlText;
             tsddbUpload.Image = Properties.Resources.arrow_090;
             resources.ApplyResources(tsddbUpload, "tsddbUpload");
             tsddbUpload.Name = "tsddbUpload";
@@ -589,6 +592,7 @@
             // 
             // tsddbWorkflows
             // 
+            tsddbWorkflows.ForeColor = System.Drawing.SystemColors.ControlText;
             tsddbWorkflows.Image = Properties.Resources.categories;
             resources.ApplyResources(tsddbWorkflows, "tsddbWorkflows");
             tsddbWorkflows.Name = "tsddbWorkflows";
@@ -596,6 +600,7 @@
             // tsddbTools
             // 
             tsddbTools.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { tsmiColorPicker, tsmiScreenColorPicker, tsmiRuler, tsmiPinToScreen, tssTools1, tsmiImageEditor, tsmiImageBeautifier, tsmiImageEffects, tsmiImageViewer, tsmiImageCombiner, tsmiImageSplitter, tsmiImageThumbnailer, tssTools2, tsmiVideoConverter, tsmiVideoThumbnailer, tssTools3, tsmiAI, tsmiOCR, tsmiQRCode, tsmiHashChecker, tsmiMetadata, tsmiIndexFolder, tssTools4, tsmiClipboardViewer, tsmiBorderlessWindow, tsmiInspectWindow, tsmiMonitorTest });
+            tsddbTools.ForeColor = System.Drawing.SystemColors.ControlText;
             tsddbTools.Image = Properties.Resources.toolbox;
             resources.ApplyResources(tsddbTools, "tsddbTools");
             tsddbTools.Name = "tsddbTools";
@@ -783,18 +788,21 @@
             // 
             // tssMain1
             // 
+            tssMain1.ForeColor = System.Drawing.SystemColors.ControlText;
             tssMain1.Margin = new System.Windows.Forms.Padding(0, 3, 0, 6);
             tssMain1.Name = "tssMain1";
             resources.ApplyResources(tssMain1, "tssMain1");
             // 
             // tsddbAfterCaptureTasks
             // 
+            tsddbAfterCaptureTasks.ForeColor = System.Drawing.SystemColors.ControlText;
             tsddbAfterCaptureTasks.Image = Properties.Resources.image_export;
             resources.ApplyResources(tsddbAfterCaptureTasks, "tsddbAfterCaptureTasks");
             tsddbAfterCaptureTasks.Name = "tsddbAfterCaptureTasks";
             // 
             // tsddbAfterUploadTasks
             // 
+            tsddbAfterUploadTasks.ForeColor = System.Drawing.SystemColors.ControlText;
             tsddbAfterUploadTasks.Image = Properties.Resources.upload_cloud;
             resources.ApplyResources(tsddbAfterUploadTasks, "tsddbAfterUploadTasks");
             tsddbAfterUploadTasks.Name = "tsddbAfterUploadTasks";
@@ -802,6 +810,7 @@
             // tsddbDestinations
             // 
             tsddbDestinations.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { tsmiImageUploaders, tsmiTextUploaders, tsmiFileUploaders, tsmiURLShorteners, tsmiURLSharingServices });
+            tsddbDestinations.ForeColor = System.Drawing.SystemColors.ControlText;
             tsddbDestinations.Image = Properties.Resources.drive_globe;
             resources.ApplyResources(tsddbDestinations, "tsddbDestinations");
             tsddbDestinations.Name = "tsddbDestinations";
@@ -839,12 +848,14 @@
             // 
             // tssMain2
             // 
+            tssMain2.ForeColor = System.Drawing.SystemColors.ControlText;
             tssMain2.Margin = new System.Windows.Forms.Padding(0, 3, 0, 6);
             tssMain2.Name = "tssMain2";
             resources.ApplyResources(tssMain2, "tssMain2");
             // 
             // tsbApplicationSettings
             // 
+            tsbApplicationSettings.ForeColor = System.Drawing.SystemColors.ControlText;
             tsbApplicationSettings.Image = Properties.Resources.wrench_screwdriver;
             resources.ApplyResources(tsbApplicationSettings, "tsbApplicationSettings");
             tsbApplicationSettings.Name = "tsbApplicationSettings";
@@ -852,6 +863,7 @@
             // 
             // tsbTaskSettings
             // 
+            tsbTaskSettings.ForeColor = System.Drawing.SystemColors.ControlText;
             tsbTaskSettings.Image = Properties.Resources.gear;
             resources.ApplyResources(tsbTaskSettings, "tsbTaskSettings");
             tsbTaskSettings.Name = "tsbTaskSettings";
@@ -859,6 +871,7 @@
             // 
             // tsbHotkeySettings
             // 
+            tsbHotkeySettings.ForeColor = System.Drawing.SystemColors.ControlText;
             tsbHotkeySettings.Image = Properties.Resources.keyboard;
             resources.ApplyResources(tsbHotkeySettings, "tsbHotkeySettings");
             tsbHotkeySettings.Name = "tsbHotkeySettings";
@@ -866,6 +879,7 @@
             // 
             // tsbDestinationSettings
             // 
+            tsbDestinationSettings.ForeColor = System.Drawing.SystemColors.ControlText;
             tsbDestinationSettings.Image = Properties.Resources.globe_pencil;
             resources.ApplyResources(tsbDestinationSettings, "tsbDestinationSettings");
             tsbDestinationSettings.Name = "tsbDestinationSettings";
@@ -873,6 +887,7 @@
             // 
             // tsbCustomUploaderSettings
             // 
+            tsbCustomUploaderSettings.ForeColor = System.Drawing.SystemColors.ControlText;
             tsbCustomUploaderSettings.Image = Properties.Resources.network_cloud;
             resources.ApplyResources(tsbCustomUploaderSettings, "tsbCustomUploaderSettings");
             tsbCustomUploaderSettings.Name = "tsbCustomUploaderSettings";
@@ -880,12 +895,14 @@
             // 
             // tssMain3
             // 
+            tssMain3.ForeColor = System.Drawing.SystemColors.ControlText;
             tssMain3.Margin = new System.Windows.Forms.Padding(0, 3, 0, 6);
             tssMain3.Name = "tssMain3";
             resources.ApplyResources(tssMain3, "tssMain3");
             // 
             // tsbScreenshotsFolder
             // 
+            tsbScreenshotsFolder.ForeColor = System.Drawing.SystemColors.ControlText;
             tsbScreenshotsFolder.Image = Properties.Resources.folder_open_image;
             resources.ApplyResources(tsbScreenshotsFolder, "tsbScreenshotsFolder");
             tsbScreenshotsFolder.Name = "tsbScreenshotsFolder";
@@ -893,6 +910,7 @@
             // 
             // tsbHistory
             // 
+            tsbHistory.ForeColor = System.Drawing.SystemColors.ControlText;
             tsbHistory.Image = Properties.Resources.application_blog;
             resources.ApplyResources(tsbHistory, "tsbHistory");
             tsbHistory.Name = "tsbHistory";
@@ -900,6 +918,7 @@
             // 
             // tsbImageHistory
             // 
+            tsbImageHistory.ForeColor = System.Drawing.SystemColors.ControlText;
             tsbImageHistory.Image = Properties.Resources.application_icon_large;
             resources.ApplyResources(tsbImageHistory, "tsbImageHistory");
             tsbImageHistory.Name = "tsbImageHistory";
@@ -907,6 +926,7 @@
             // 
             // tssMain4
             // 
+            tssMain4.ForeColor = System.Drawing.SystemColors.ControlText;
             tssMain4.Margin = new System.Windows.Forms.Padding(0, 3, 0, 6);
             tssMain4.Name = "tssMain4";
             resources.ApplyResources(tssMain4, "tssMain4");
@@ -914,6 +934,7 @@
             // tsddbDebug
             // 
             tsddbDebug.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { tsmiShowDebugLog, tsmiTestImageUpload, tsmiTestTextUpload, tsmiTestFileUpload, tsmiTestURLShortener, tsmiTestURLSharing });
+            tsddbDebug.ForeColor = System.Drawing.SystemColors.ControlText;
             tsddbDebug.Image = Properties.Resources.traffic_cone;
             resources.ApplyResources(tsddbDebug, "tsddbDebug");
             tsddbDebug.Name = "tsddbDebug";
@@ -962,6 +983,7 @@
             // 
             // tsbAbout
             // 
+            tsbAbout.ForeColor = System.Drawing.SystemColors.ControlText;
             tsbAbout.Image = Properties.Resources.crown;
             resources.ApplyResources(tsbAbout, "tsbAbout");
             tsbAbout.Name = "tsbAbout";
@@ -1973,26 +1995,26 @@
             dgvHotkeys.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
             dgvHotkeys.BorderStyle = System.Windows.Forms.BorderStyle.None;
             dgvHotkeys.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
-            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle1.Padding = new System.Windows.Forms.Padding(8, 4, 8, 4);
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            dgvHotkeys.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle7.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle7.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
+            dataGridViewCellStyle7.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle7.Padding = new System.Windows.Forms.Padding(8, 4, 8, 4);
+            dataGridViewCellStyle7.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle7.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle7.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            dgvHotkeys.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle7;
             dgvHotkeys.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dgvHotkeys.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] { cHotkeyStatus, cHotkey, cDescription });
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.SystemColors.Window;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
-            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.ControlText;
-            dataGridViewCellStyle3.Padding = new System.Windows.Forms.Padding(8, 4, 8, 4);
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            dgvHotkeys.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle9.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle9.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
+            dataGridViewCellStyle9.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle9.Padding = new System.Windows.Forms.Padding(8, 4, 8, 4);
+            dataGridViewCellStyle9.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle9.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle9.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            dgvHotkeys.DefaultCellStyle = dataGridViewCellStyle9;
             resources.ApplyResources(dgvHotkeys, "dgvHotkeys");
             dgvHotkeys.MultiSelect = false;
             dgvHotkeys.Name = "dgvHotkeys";
@@ -2011,8 +2033,8 @@
             // cHotkey
             // 
             cHotkey.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.AllCells;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            cHotkey.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            cHotkey.DefaultCellStyle = dataGridViewCellStyle8;
             resources.ApplyResources(cHotkey, "cHotkey");
             cHotkey.Name = "cHotkey";
             cHotkey.ReadOnly = true;

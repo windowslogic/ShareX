@@ -231,7 +231,7 @@ namespace ShareX.HelpersLib
             SeparatorDarkColor = Color.FromArgb(30, 38, 54)
         };
 
-        // https://www.nordtheme.com
+       // https://www.nordtheme.com
         public static ShareXTheme NordLightTheme => new ShareXTheme()
         {
             Name = "Nord Light",
@@ -249,6 +249,7 @@ namespace ShareX.HelpersLib
             MenuCheckBackgroundColor = Color.FromArgb(229, 233, 240),
             SeparatorLightColor = Color.FromArgb(236, 239, 244),
             SeparatorDarkColor = Color.FromArgb(207, 216, 233)
+
         };
 
         // https://draculatheme.com
@@ -264,7 +265,7 @@ namespace ShareX.HelpersLib
             CheckerColor2 = Color.FromArgb(36, 38, 48),
             LinkColor = Color.FromArgb(98, 114, 164),
             MenuHighlightColor = Color.FromArgb(36, 38, 48),
-            MenuHighlightBorderColor = Color.FromArgb(255, 121, 198),
+            MenuHighlightBorderColor = Color.FromArgb(255, 0, 0),
             MenuBorderColor = Color.FromArgb(33, 35, 43),
             MenuCheckBackgroundColor = Color.FromArgb(45, 47, 61),
             SeparatorLightColor = Color.FromArgb(45, 47, 61),
