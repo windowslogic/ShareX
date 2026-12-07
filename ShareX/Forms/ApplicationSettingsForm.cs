@@ -80,7 +80,6 @@ namespace ShareX
             cbTrayLeftDoubleClickAction.Items.AddRange(Helpers.GetLocalizedEnumDescriptions<HotkeyType>());
             cbTrayLeftClickAction.Items.AddRange(Helpers.GetLocalizedEnumDescriptions<HotkeyType>());
             cbTrayMiddleClickAction.Items.AddRange(Helpers.GetLocalizedEnumDescriptions<HotkeyType>());
-            cbUpdateChannel.Items.AddRange(Helpers.GetLocalizedEnumDescriptions<UpdateChannel>());
             cbMainWindowTaskViewMode.Items.AddRange(Helpers.GetLocalizedEnumDescriptions<TaskViewMode>());
             cbThumbnailViewTitleLocation.Items.AddRange(Helpers.GetLocalizedEnumDescriptions<ThumbnailTitleLocation>());
             cbThumbnailViewThumbnailClickAction.Items.AddRange(Helpers.GetLocalizedEnumDescriptions<ThumbnailViewClickAction>());
@@ -117,27 +116,6 @@ namespace ShareX
             cbTrayLeftDoubleClickAction.SelectedIndex = (int)Program.Settings.TrayLeftDoubleClickAction;
             cbTrayLeftClickAction.SelectedIndex = (int)Program.Settings.TrayLeftClickAction;
             cbTrayMiddleClickAction.SelectedIndex = (int)Program.Settings.TrayMiddleClickAction;
-
-#if STEAM || MicrosoftStore
-            cbAutoCheckUpdate.Visible = false;
-            lblUpdateChannel.Visible = false;
-            cbUpdateChannel.Visible = false;
-            btnCheckDevBuild.Visible = false;
-#else
-            if (SystemOptions.DisableUpdateCheck)
-            {
-                cbAutoCheckUpdate.Visible = false;
-                lblUpdateChannel.Visible = false;
-                cbUpdateChannel.Visible = false;
-                btnCheckDevBuild.Visible = false;
-            }
-            else
-            {
-                cbAutoCheckUpdate.Checked = Program.Settings.AutoCheckUpdate;
-                cbUpdateChannel.Enabled = Program.Settings.AutoCheckUpdate;
-                cbUpdateChannel.SelectedIndex = (int)Program.Settings.UpdateChannel;
-            }
-#endif
 
             // Theme
             cbThemes.Items.AddRange(Program.Settings.Themes.ToArray());
@@ -446,29 +424,6 @@ namespace ShareX
         private void btnEditQuickTaskMenu_Click(object sender, EventArgs e)
         {
             new QuickTaskMenuEditorForm().ShowDialog();
-        }
-
-        private void cbAutoCheckUpdate_CheckedChanged(object sender, EventArgs e)
-        {
-            Program.Settings.AutoCheckUpdate = cbAutoCheckUpdate.Checked;
-            cbUpdateChannel.Enabled = Program.Settings.AutoCheckUpdate;
-        }
-
-        private void cbUpdateChannel_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            Program.Settings.UpdateChannel = (UpdateChannel)cbUpdateChannel.SelectedIndex;
-        }
-
-        private async void btnCheckDevBuild_Click(object sender, EventArgs e)
-        {
-            btnCheckDevBuild.Enabled = false;
-
-            await TaskHelpers.DownloadDevBuild();
-
-            if (!IsDisposed)
-            {
-                btnCheckDevBuild.Enabled = true;
-            }
         }
 
         #endregion General

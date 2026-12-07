@@ -2,8 +2,8 @@
   <PropertyGroup>
     <Company>ShareX Team</Company>
     <Product>ShareX</Product>
-    <Copyright>Copyright © 2007-2019 ShareX Team, Copyright © 2026 WindowsLogic Productions</Copyright>
-    <Version>12.6.0</Version>
+    <Copyright>Copyright © 2007-2026 ShareX Team, Copyright © 2026 WindowsLogic Productions</Copyright>
+    <Version>12.6.1</Version>
     <EmbeddedResourceUseDependentUponConvention>true</EmbeddedResourceUseDependentUponConvention>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
