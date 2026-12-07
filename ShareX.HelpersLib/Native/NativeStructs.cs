@@ -30,7 +30,7 @@ using System.Runtime.InteropServices;
 
 namespace ShareX.HelpersLib
 {
-    [StructLayout(LayoutKind.Sequential)]
+    [StructLayout(LayoutKind.Sequential, CharSet = CharSet.Unicode)]
     public struct RECT
     {
         public int Left;
