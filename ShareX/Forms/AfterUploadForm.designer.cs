@@ -28,120 +28,117 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AfterUploadForm));
-            this.pbPreview = new ShareX.HelpersLib.MyPictureBox();
-            this.btnCopyImage = new System.Windows.Forms.Button();
-            this.btnCopyLink = new System.Windows.Forms.Button();
-            this.btnOpenLink = new System.Windows.Forms.Button();
-            this.btnOpenFile = new System.Windows.Forms.Button();
-            this.btnOpenFolder = new System.Windows.Forms.Button();
-            this.tmrClose = new System.Windows.Forms.Timer(this.components);
-            this.btnClose = new System.Windows.Forms.Button();
-            this.lvClipboardFormats = new ShareX.HelpersLib.MyListView();
-            this.chDescription = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.chFormat = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.SuspendLayout();
+            pbPreview = new ShareX.HelpersLib.MyPictureBox();
+            btnCopyImage = new System.Windows.Forms.Button();
+            btnCopyLink = new System.Windows.Forms.Button();
+            btnOpenLink = new System.Windows.Forms.Button();
+            btnOpenFile = new System.Windows.Forms.Button();
+            btnOpenFolder = new System.Windows.Forms.Button();
+            tmrClose = new System.Windows.Forms.Timer(components);
+            btnClose = new System.Windows.Forms.Button();
+            lvClipboardFormats = new ShareX.HelpersLib.MyListView();
+            chDescription = new System.Windows.Forms.ColumnHeader();
+            chFormat = new System.Windows.Forms.ColumnHeader();
+            SuspendLayout();
             // 
             // pbPreview
             // 
-            resources.ApplyResources(this.pbPreview, "pbPreview");
-            this.pbPreview.BackColor = System.Drawing.SystemColors.Window;
-            this.pbPreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pbPreview.DrawCheckeredBackground = true;
-            this.pbPreview.EnableRightClickMenu = true;
-            this.pbPreview.FullscreenOnClick = true;
-            this.pbPreview.Name = "pbPreview";
-            this.pbPreview.PictureBoxBackColor = System.Drawing.SystemColors.Window;
-            this.pbPreview.ShowImageSizeLabel = true;
+            resources.ApplyResources(pbPreview, "pbPreview");
+            pbPreview.BackColor = System.Drawing.SystemColors.Window;
+            pbPreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            pbPreview.DrawCheckeredBackground = true;
+            pbPreview.EnableRightClickMenu = true;
+            pbPreview.FullscreenOnClick = true;
+            pbPreview.Name = "pbPreview";
+            pbPreview.PictureBoxBackColor = System.Drawing.SystemColors.Window;
+            pbPreview.ShowImageSizeLabel = true;
             // 
             // btnCopyImage
             // 
-            resources.ApplyResources(this.btnCopyImage, "btnCopyImage");
-            this.btnCopyImage.Name = "btnCopyImage";
-            this.btnCopyImage.UseVisualStyleBackColor = true;
-            this.btnCopyImage.Click += new System.EventHandler(this.btnCopyImage_Click);
+            resources.ApplyResources(btnCopyImage, "btnCopyImage");
+            btnCopyImage.Name = "btnCopyImage";
+            btnCopyImage.UseVisualStyleBackColor = true;
+            btnCopyImage.Click += btnCopyImage_Click;
             // 
             // btnCopyLink
             // 
-            resources.ApplyResources(this.btnCopyLink, "btnCopyLink");
-            this.btnCopyLink.Name = "btnCopyLink";
-            this.btnCopyLink.UseVisualStyleBackColor = true;
-            this.btnCopyLink.Click += new System.EventHandler(this.btnCopyLink_Click);
+            resources.ApplyResources(btnCopyLink, "btnCopyLink");
+            btnCopyLink.Name = "btnCopyLink";
+            btnCopyLink.UseVisualStyleBackColor = true;
+            btnCopyLink.Click += btnCopyLink_Click;
             // 
             // btnOpenLink
             // 
-            resources.ApplyResources(this.btnOpenLink, "btnOpenLink");
-            this.btnOpenLink.Name = "btnOpenLink";
-            this.btnOpenLink.UseVisualStyleBackColor = true;
-            this.btnOpenLink.Click += new System.EventHandler(this.btnOpenLink_Click);
+            resources.ApplyResources(btnOpenLink, "btnOpenLink");
+            btnOpenLink.Name = "btnOpenLink";
+            btnOpenLink.UseVisualStyleBackColor = true;
+            btnOpenLink.Click += btnOpenLink_Click;
             // 
             // btnOpenFile
             // 
-            resources.ApplyResources(this.btnOpenFile, "btnOpenFile");
-            this.btnOpenFile.Name = "btnOpenFile";
-            this.btnOpenFile.UseVisualStyleBackColor = true;
-            this.btnOpenFile.Click += new System.EventHandler(this.btnOpenFile_Click);
+            resources.ApplyResources(btnOpenFile, "btnOpenFile");
+            btnOpenFile.Name = "btnOpenFile";
+            btnOpenFile.UseVisualStyleBackColor = true;
+            btnOpenFile.Click += btnOpenFile_Click;
             // 
             // btnOpenFolder
             // 
-            resources.ApplyResources(this.btnOpenFolder, "btnOpenFolder");
-            this.btnOpenFolder.Name = "btnOpenFolder";
-            this.btnOpenFolder.UseVisualStyleBackColor = true;
-            this.btnOpenFolder.Click += new System.EventHandler(this.btnFolderOpen_Click);
+            resources.ApplyResources(btnOpenFolder, "btnOpenFolder");
+            btnOpenFolder.Name = "btnOpenFolder";
+            btnOpenFolder.UseVisualStyleBackColor = true;
+            btnOpenFolder.Click += btnFolderOpen_Click;
             // 
             // tmrClose
             // 
-            this.tmrClose.Interval = 60000;
-            this.tmrClose.Tick += new System.EventHandler(this.tmrClose_Tick);
+            tmrClose.Interval = 60000;
+            tmrClose.Tick += tmrClose_Tick;
             // 
             // btnClose
             // 
-            resources.ApplyResources(this.btnClose, "btnClose");
-            this.btnClose.Name = "btnClose";
-            this.btnClose.UseVisualStyleBackColor = true;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            resources.ApplyResources(btnClose, "btnClose");
+            btnClose.Name = "btnClose";
+            btnClose.UseVisualStyleBackColor = true;
+            btnClose.Click += btnClose_Click;
             // 
             // lvClipboardFormats
             // 
-            resources.ApplyResources(this.lvClipboardFormats, "lvClipboardFormats");
-            this.lvClipboardFormats.AutoFillColumn = true;
-            this.lvClipboardFormats.AutoFillColumnIndex = 1;
-            this.lvClipboardFormats.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.chDescription,
-            this.chFormat});
-            this.lvClipboardFormats.FullRowSelect = true;
-            this.lvClipboardFormats.GridLines = true;
-            this.lvClipboardFormats.HideSelection = false;
-            this.lvClipboardFormats.Name = "lvClipboardFormats";
-            this.lvClipboardFormats.UseCompatibleStateImageBehavior = false;
-            this.lvClipboardFormats.View = System.Windows.Forms.View.Details;
-            this.lvClipboardFormats.MouseDoubleClick += new System.Windows.Forms.MouseEventHandler(this.lvClipboardFormats_MouseDoubleClick);
+            resources.ApplyResources(lvClipboardFormats, "lvClipboardFormats");
+            lvClipboardFormats.AutoFillColumn = true;
+            lvClipboardFormats.AutoFillColumnIndex = 1;
+            lvClipboardFormats.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] { chDescription, chFormat });
+            lvClipboardFormats.FullRowSelect = true;
+            lvClipboardFormats.GridLines = true;
+            lvClipboardFormats.Name = "lvClipboardFormats";
+            lvClipboardFormats.UseCompatibleStateImageBehavior = false;
+            lvClipboardFormats.View = System.Windows.Forms.View.Details;
+            lvClipboardFormats.MouseDoubleClick += lvClipboardFormats_MouseDoubleClick;
             // 
             // chDescription
             // 
-            resources.ApplyResources(this.chDescription, "chDescription");
+            resources.ApplyResources(chDescription, "chDescription");
             // 
             // chFormat
             // 
-            resources.ApplyResources(this.chFormat, "chFormat");
+            resources.ApplyResources(chFormat, "chFormat");
             // 
             // AfterUploadForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.lvClipboardFormats);
-            this.Controls.Add(this.btnClose);
-            this.Controls.Add(this.btnOpenLink);
-            this.Controls.Add(this.btnOpenFile);
-            this.Controls.Add(this.btnOpenFolder);
-            this.Controls.Add(this.btnCopyLink);
-            this.Controls.Add(this.btnCopyImage);
-            this.Controls.Add(this.pbPreview);
-            this.Name = "AfterUploadForm";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(lvClipboardFormats);
+            Controls.Add(btnClose);
+            Controls.Add(btnOpenLink);
+            Controls.Add(btnOpenFile);
+            Controls.Add(btnOpenFolder);
+            Controls.Add(btnCopyLink);
+            Controls.Add(btnCopyImage);
+            Controls.Add(pbPreview);
+            Name = "AfterUploadForm";
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

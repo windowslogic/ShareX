@@ -15,388 +15,388 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ImageBeautifierForm));
-            this.lblMargin = new System.Windows.Forms.Label();
-            this.tbMargin = new System.Windows.Forms.TrackBar();
-            this.lblPadding = new System.Windows.Forms.Label();
-            this.tbPadding = new System.Windows.Forms.TrackBar();
-            this.cbSmartPadding = new System.Windows.Forms.CheckBox();
-            this.lblRoundedCorner = new System.Windows.Forms.Label();
-            this.tbRoundedCorner = new System.Windows.Forms.TrackBar();
-            this.lblShadowRadius = new System.Windows.Forms.Label();
-            this.tbShadowRadius = new System.Windows.Forms.TrackBar();
-            this.lblBackground = new System.Windows.Forms.Label();
-            this.lblMarginValue = new System.Windows.Forms.Label();
-            this.lblPaddingValue = new System.Windows.Forms.Label();
-            this.lblRoundedCornerValue = new System.Windows.Forms.Label();
-            this.lblShadowRadiusValue = new System.Windows.Forms.Label();
-            this.tlpMain = new System.Windows.Forms.TableLayoutPanel();
-            this.pbPreview = new ShareX.HelpersLib.MyPictureBox();
-            this.pOptions = new System.Windows.Forms.Panel();
-            this.btnShadowExpand = new System.Windows.Forms.Button();
-            this.gbShadow = new System.Windows.Forms.GroupBox();
-            this.lblShadowAngleValue = new System.Windows.Forms.Label();
-            this.lblShadowDistanceValue = new System.Windows.Forms.Label();
-            this.lblShadowOpacityValue = new System.Windows.Forms.Label();
-            this.btnShadowColor = new ShareX.HelpersLib.ColorButton();
-            this.tbShadowAngle = new System.Windows.Forms.TrackBar();
-            this.lblShadowAngle = new System.Windows.Forms.Label();
-            this.tbShadowDistance = new System.Windows.Forms.TrackBar();
-            this.lblShadowOpacity = new System.Windows.Forms.Label();
-            this.lblShadowDistance = new System.Windows.Forms.Label();
-            this.tbShadowOpacity = new System.Windows.Forms.TrackBar();
-            this.btnResetOptions = new System.Windows.Forms.Button();
-            this.lblBackgroundImageFilePath = new System.Windows.Forms.Label();
-            this.btnBackgroundImageFilePathBrowse = new System.Windows.Forms.Button();
-            this.cbBackgroundType = new System.Windows.Forms.ComboBox();
-            this.btnPrint = new System.Windows.Forms.Button();
-            this.btnSave = new System.Windows.Forms.Button();
-            this.btnUpload = new System.Windows.Forms.Button();
-            this.btnSaveAs = new System.Windows.Forms.Button();
-            this.btnCopy = new System.Windows.Forms.Button();
-            this.pbBackground = new System.Windows.Forms.PictureBox();
-            this.ttMain = new System.Windows.Forms.ToolTip(this.components);
-            ((System.ComponentModel.ISupportInitialize)(this.tbMargin)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tbPadding)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tbRoundedCorner)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tbShadowRadius)).BeginInit();
-            this.tlpMain.SuspendLayout();
-            this.pOptions.SuspendLayout();
-            this.gbShadow.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.tbShadowAngle)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tbShadowDistance)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tbShadowOpacity)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbBackground)).BeginInit();
-            this.SuspendLayout();
+            lblMargin = new System.Windows.Forms.Label();
+            tbMargin = new System.Windows.Forms.TrackBar();
+            lblPadding = new System.Windows.Forms.Label();
+            tbPadding = new System.Windows.Forms.TrackBar();
+            cbSmartPadding = new System.Windows.Forms.CheckBox();
+            lblRoundedCorner = new System.Windows.Forms.Label();
+            tbRoundedCorner = new System.Windows.Forms.TrackBar();
+            lblShadowRadius = new System.Windows.Forms.Label();
+            tbShadowRadius = new System.Windows.Forms.TrackBar();
+            lblBackground = new System.Windows.Forms.Label();
+            lblMarginValue = new System.Windows.Forms.Label();
+            lblPaddingValue = new System.Windows.Forms.Label();
+            lblRoundedCornerValue = new System.Windows.Forms.Label();
+            lblShadowRadiusValue = new System.Windows.Forms.Label();
+            tlpMain = new System.Windows.Forms.TableLayoutPanel();
+            pbPreview = new ShareX.HelpersLib.MyPictureBox();
+            pOptions = new System.Windows.Forms.Panel();
+            btnShadowExpand = new System.Windows.Forms.Button();
+            gbShadow = new System.Windows.Forms.GroupBox();
+            lblShadowAngleValue = new System.Windows.Forms.Label();
+            lblShadowDistanceValue = new System.Windows.Forms.Label();
+            lblShadowOpacityValue = new System.Windows.Forms.Label();
+            btnShadowColor = new ShareX.HelpersLib.ColorButton();
+            tbShadowAngle = new System.Windows.Forms.TrackBar();
+            lblShadowAngle = new System.Windows.Forms.Label();
+            tbShadowDistance = new System.Windows.Forms.TrackBar();
+            lblShadowOpacity = new System.Windows.Forms.Label();
+            lblShadowDistance = new System.Windows.Forms.Label();
+            tbShadowOpacity = new System.Windows.Forms.TrackBar();
+            btnResetOptions = new System.Windows.Forms.Button();
+            lblBackgroundImageFilePath = new System.Windows.Forms.Label();
+            btnBackgroundImageFilePathBrowse = new System.Windows.Forms.Button();
+            cbBackgroundType = new System.Windows.Forms.ComboBox();
+            btnPrint = new System.Windows.Forms.Button();
+            btnSave = new System.Windows.Forms.Button();
+            btnUpload = new System.Windows.Forms.Button();
+            btnSaveAs = new System.Windows.Forms.Button();
+            btnCopy = new System.Windows.Forms.Button();
+            pbBackground = new System.Windows.Forms.PictureBox();
+            ttMain = new System.Windows.Forms.ToolTip(components);
+            ((System.ComponentModel.ISupportInitialize)tbMargin).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)tbPadding).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)tbRoundedCorner).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)tbShadowRadius).BeginInit();
+            tlpMain.SuspendLayout();
+            pOptions.SuspendLayout();
+            gbShadow.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)tbShadowAngle).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)tbShadowDistance).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)tbShadowOpacity).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pbBackground).BeginInit();
+            SuspendLayout();
             // 
             // lblMargin
             // 
-            resources.ApplyResources(this.lblMargin, "lblMargin");
-            this.lblMargin.Name = "lblMargin";
+            resources.ApplyResources(lblMargin, "lblMargin");
+            lblMargin.Name = "lblMargin";
             // 
             // tbMargin
             // 
-            resources.ApplyResources(this.tbMargin, "tbMargin");
-            this.tbMargin.Maximum = 300;
-            this.tbMargin.Name = "tbMargin";
-            this.tbMargin.TickFrequency = 10;
-            this.tbMargin.Scroll += new System.EventHandler(this.tbMargin_Scroll);
-            this.tbMargin.MouseUp += new System.Windows.Forms.MouseEventHandler(this.tbMargin_MouseUp);
+            resources.ApplyResources(tbMargin, "tbMargin");
+            tbMargin.Maximum = 300;
+            tbMargin.Name = "tbMargin";
+            tbMargin.TickFrequency = 10;
+            tbMargin.Scroll += tbMargin_Scroll;
+            tbMargin.MouseUp += tbMargin_MouseUp;
             // 
             // lblPadding
             // 
-            resources.ApplyResources(this.lblPadding, "lblPadding");
-            this.lblPadding.Name = "lblPadding";
+            resources.ApplyResources(lblPadding, "lblPadding");
+            lblPadding.Name = "lblPadding";
             // 
             // tbPadding
             // 
-            resources.ApplyResources(this.tbPadding, "tbPadding");
-            this.tbPadding.Maximum = 200;
-            this.tbPadding.Name = "tbPadding";
-            this.tbPadding.TickFrequency = 10;
-            this.tbPadding.Scroll += new System.EventHandler(this.tbPadding_Scroll);
-            this.tbPadding.MouseUp += new System.Windows.Forms.MouseEventHandler(this.tbPadding_MouseUp);
+            resources.ApplyResources(tbPadding, "tbPadding");
+            tbPadding.Maximum = 200;
+            tbPadding.Name = "tbPadding";
+            tbPadding.TickFrequency = 10;
+            tbPadding.Scroll += tbPadding_Scroll;
+            tbPadding.MouseUp += tbPadding_MouseUp;
             // 
             // cbSmartPadding
             // 
-            resources.ApplyResources(this.cbSmartPadding, "cbSmartPadding");
-            this.cbSmartPadding.Name = "cbSmartPadding";
-            this.cbSmartPadding.UseVisualStyleBackColor = true;
-            this.cbSmartPadding.CheckedChanged += new System.EventHandler(this.cbSmartPadding_CheckedChanged);
+            resources.ApplyResources(cbSmartPadding, "cbSmartPadding");
+            cbSmartPadding.Name = "cbSmartPadding";
+            cbSmartPadding.UseVisualStyleBackColor = true;
+            cbSmartPadding.CheckedChanged += cbSmartPadding_CheckedChanged;
             // 
             // lblRoundedCorner
             // 
-            resources.ApplyResources(this.lblRoundedCorner, "lblRoundedCorner");
-            this.lblRoundedCorner.Name = "lblRoundedCorner";
+            resources.ApplyResources(lblRoundedCorner, "lblRoundedCorner");
+            lblRoundedCorner.Name = "lblRoundedCorner";
             // 
             // tbRoundedCorner
             // 
-            resources.ApplyResources(this.tbRoundedCorner, "tbRoundedCorner");
-            this.tbRoundedCorner.Maximum = 50;
-            this.tbRoundedCorner.Name = "tbRoundedCorner";
-            this.tbRoundedCorner.TickFrequency = 5;
-            this.tbRoundedCorner.Scroll += new System.EventHandler(this.tbRoundedCorner_Scroll);
-            this.tbRoundedCorner.MouseUp += new System.Windows.Forms.MouseEventHandler(this.tbRoundedCorner_MouseUp);
+            resources.ApplyResources(tbRoundedCorner, "tbRoundedCorner");
+            tbRoundedCorner.Maximum = 50;
+            tbRoundedCorner.Name = "tbRoundedCorner";
+            tbRoundedCorner.TickFrequency = 5;
+            tbRoundedCorner.Scroll += tbRoundedCorner_Scroll;
+            tbRoundedCorner.MouseUp += tbRoundedCorner_MouseUp;
             // 
             // lblShadowRadius
             // 
-            resources.ApplyResources(this.lblShadowRadius, "lblShadowRadius");
-            this.lblShadowRadius.Name = "lblShadowRadius";
+            resources.ApplyResources(lblShadowRadius, "lblShadowRadius");
+            lblShadowRadius.Name = "lblShadowRadius";
             // 
             // tbShadowRadius
             // 
-            resources.ApplyResources(this.tbShadowRadius, "tbShadowRadius");
-            this.tbShadowRadius.Maximum = 100;
-            this.tbShadowRadius.Name = "tbShadowRadius";
-            this.tbShadowRadius.TickFrequency = 5;
-            this.tbShadowRadius.Scroll += new System.EventHandler(this.tbShadowRadius_Scroll);
+            resources.ApplyResources(tbShadowRadius, "tbShadowRadius");
+            tbShadowRadius.Maximum = 100;
+            tbShadowRadius.Name = "tbShadowRadius";
+            tbShadowRadius.TickFrequency = 5;
+            tbShadowRadius.Scroll += tbShadowRadius_Scroll;
             // 
             // lblBackground
             // 
-            resources.ApplyResources(this.lblBackground, "lblBackground");
-            this.lblBackground.Name = "lblBackground";
+            resources.ApplyResources(lblBackground, "lblBackground");
+            lblBackground.Name = "lblBackground";
             // 
             // lblMarginValue
             // 
-            resources.ApplyResources(this.lblMarginValue, "lblMarginValue");
-            this.lblMarginValue.Name = "lblMarginValue";
+            resources.ApplyResources(lblMarginValue, "lblMarginValue");
+            lblMarginValue.Name = "lblMarginValue";
             // 
             // lblPaddingValue
             // 
-            resources.ApplyResources(this.lblPaddingValue, "lblPaddingValue");
-            this.lblPaddingValue.Name = "lblPaddingValue";
+            resources.ApplyResources(lblPaddingValue, "lblPaddingValue");
+            lblPaddingValue.Name = "lblPaddingValue";
             // 
             // lblRoundedCornerValue
             // 
-            resources.ApplyResources(this.lblRoundedCornerValue, "lblRoundedCornerValue");
-            this.lblRoundedCornerValue.Name = "lblRoundedCornerValue";
+            resources.ApplyResources(lblRoundedCornerValue, "lblRoundedCornerValue");
+            lblRoundedCornerValue.Name = "lblRoundedCornerValue";
             // 
             // lblShadowRadiusValue
             // 
-            resources.ApplyResources(this.lblShadowRadiusValue, "lblShadowRadiusValue");
-            this.lblShadowRadiusValue.Name = "lblShadowRadiusValue";
+            resources.ApplyResources(lblShadowRadiusValue, "lblShadowRadiusValue");
+            lblShadowRadiusValue.Name = "lblShadowRadiusValue";
             // 
             // tlpMain
             // 
-            resources.ApplyResources(this.tlpMain, "tlpMain");
-            this.tlpMain.Controls.Add(this.pbPreview, 1, 0);
-            this.tlpMain.Controls.Add(this.pOptions, 0, 0);
-            this.tlpMain.Name = "tlpMain";
+            resources.ApplyResources(tlpMain, "tlpMain");
+            tlpMain.Controls.Add(pbPreview, 1, 0);
+            tlpMain.Controls.Add(pOptions, 0, 0);
+            tlpMain.Name = "tlpMain";
             // 
             // pbPreview
             // 
-            this.pbPreview.BackColor = System.Drawing.SystemColors.Window;
-            resources.ApplyResources(this.pbPreview, "pbPreview");
-            this.pbPreview.DrawCheckeredBackground = true;
-            this.pbPreview.EnableRightClickMenu = true;
-            this.pbPreview.FullscreenOnClick = true;
-            this.pbPreview.Name = "pbPreview";
-            this.pbPreview.PictureBoxBackColor = System.Drawing.SystemColors.Window;
-            this.pbPreview.ShowImageSizeLabel = true;
+            pbPreview.BackColor = System.Drawing.SystemColors.Window;
+            resources.ApplyResources(pbPreview, "pbPreview");
+            pbPreview.DrawCheckeredBackground = true;
+            pbPreview.EnableRightClickMenu = true;
+            pbPreview.FullscreenOnClick = true;
+            pbPreview.Name = "pbPreview";
+            pbPreview.PictureBoxBackColor = System.Drawing.SystemColors.Window;
+            pbPreview.ShowImageSizeLabel = true;
             // 
             // pOptions
             // 
-            this.pOptions.Controls.Add(this.btnShadowExpand);
-            this.pOptions.Controls.Add(this.gbShadow);
-            this.pOptions.Controls.Add(this.btnResetOptions);
-            this.pOptions.Controls.Add(this.lblBackgroundImageFilePath);
-            this.pOptions.Controls.Add(this.btnBackgroundImageFilePathBrowse);
-            this.pOptions.Controls.Add(this.cbBackgroundType);
-            this.pOptions.Controls.Add(this.btnPrint);
-            this.pOptions.Controls.Add(this.btnSave);
-            this.pOptions.Controls.Add(this.btnUpload);
-            this.pOptions.Controls.Add(this.btnSaveAs);
-            this.pOptions.Controls.Add(this.btnCopy);
-            this.pOptions.Controls.Add(this.pbBackground);
-            this.pOptions.Controls.Add(this.lblMargin);
-            this.pOptions.Controls.Add(this.tbMargin);
-            this.pOptions.Controls.Add(this.lblRoundedCornerValue);
-            this.pOptions.Controls.Add(this.lblPadding);
-            this.pOptions.Controls.Add(this.lblPaddingValue);
-            this.pOptions.Controls.Add(this.tbPadding);
-            this.pOptions.Controls.Add(this.lblMarginValue);
-            this.pOptions.Controls.Add(this.cbSmartPadding);
-            this.pOptions.Controls.Add(this.lblRoundedCorner);
-            this.pOptions.Controls.Add(this.lblBackground);
-            this.pOptions.Controls.Add(this.tbRoundedCorner);
-            resources.ApplyResources(this.pOptions, "pOptions");
-            this.pOptions.Name = "pOptions";
+            pOptions.Controls.Add(btnShadowExpand);
+            pOptions.Controls.Add(gbShadow);
+            pOptions.Controls.Add(btnResetOptions);
+            pOptions.Controls.Add(lblBackgroundImageFilePath);
+            pOptions.Controls.Add(btnBackgroundImageFilePathBrowse);
+            pOptions.Controls.Add(cbBackgroundType);
+            pOptions.Controls.Add(btnPrint);
+            pOptions.Controls.Add(btnSave);
+            pOptions.Controls.Add(btnUpload);
+            pOptions.Controls.Add(btnSaveAs);
+            pOptions.Controls.Add(btnCopy);
+            pOptions.Controls.Add(pbBackground);
+            pOptions.Controls.Add(lblMargin);
+            pOptions.Controls.Add(tbMargin);
+            pOptions.Controls.Add(lblRoundedCornerValue);
+            pOptions.Controls.Add(lblPadding);
+            pOptions.Controls.Add(lblPaddingValue);
+            pOptions.Controls.Add(tbPadding);
+            pOptions.Controls.Add(lblMarginValue);
+            pOptions.Controls.Add(cbSmartPadding);
+            pOptions.Controls.Add(lblRoundedCorner);
+            pOptions.Controls.Add(lblBackground);
+            pOptions.Controls.Add(tbRoundedCorner);
+            resources.ApplyResources(pOptions, "pOptions");
+            pOptions.Name = "pOptions";
             // 
             // btnShadowExpand
             // 
-            this.btnShadowExpand.Image = global::ShareX.MediaLib.Properties.Resources.plus_white;
-            resources.ApplyResources(this.btnShadowExpand, "btnShadowExpand");
-            this.btnShadowExpand.Name = "btnShadowExpand";
-            this.btnShadowExpand.Tag = "+";
-            this.btnShadowExpand.UseVisualStyleBackColor = true;
-            this.btnShadowExpand.Click += new System.EventHandler(this.btnShadowExpand_Click);
+            btnShadowExpand.Image = Properties.Resources.plus_white;
+            resources.ApplyResources(btnShadowExpand, "btnShadowExpand");
+            btnShadowExpand.Name = "btnShadowExpand";
+            btnShadowExpand.Tag = "+";
+            btnShadowExpand.UseVisualStyleBackColor = true;
+            btnShadowExpand.Click += btnShadowExpand_Click;
             // 
             // gbShadow
             // 
-            this.gbShadow.Controls.Add(this.lblShadowAngleValue);
-            this.gbShadow.Controls.Add(this.lblShadowDistanceValue);
-            this.gbShadow.Controls.Add(this.lblShadowOpacityValue);
-            this.gbShadow.Controls.Add(this.btnShadowColor);
-            this.gbShadow.Controls.Add(this.tbShadowRadius);
-            this.gbShadow.Controls.Add(this.tbShadowAngle);
-            this.gbShadow.Controls.Add(this.lblShadowRadiusValue);
-            this.gbShadow.Controls.Add(this.lblShadowAngle);
-            this.gbShadow.Controls.Add(this.lblShadowRadius);
-            this.gbShadow.Controls.Add(this.tbShadowDistance);
-            this.gbShadow.Controls.Add(this.lblShadowOpacity);
-            this.gbShadow.Controls.Add(this.lblShadowDistance);
-            this.gbShadow.Controls.Add(this.tbShadowOpacity);
-            resources.ApplyResources(this.gbShadow, "gbShadow");
-            this.gbShadow.Name = "gbShadow";
-            this.gbShadow.TabStop = false;
+            gbShadow.Controls.Add(lblShadowAngleValue);
+            gbShadow.Controls.Add(lblShadowDistanceValue);
+            gbShadow.Controls.Add(lblShadowOpacityValue);
+            gbShadow.Controls.Add(btnShadowColor);
+            gbShadow.Controls.Add(tbShadowRadius);
+            gbShadow.Controls.Add(tbShadowAngle);
+            gbShadow.Controls.Add(lblShadowRadiusValue);
+            gbShadow.Controls.Add(lblShadowAngle);
+            gbShadow.Controls.Add(lblShadowRadius);
+            gbShadow.Controls.Add(tbShadowDistance);
+            gbShadow.Controls.Add(lblShadowOpacity);
+            gbShadow.Controls.Add(lblShadowDistance);
+            gbShadow.Controls.Add(tbShadowOpacity);
+            resources.ApplyResources(gbShadow, "gbShadow");
+            gbShadow.Name = "gbShadow";
+            gbShadow.TabStop = false;
             // 
             // lblShadowAngleValue
             // 
-            resources.ApplyResources(this.lblShadowAngleValue, "lblShadowAngleValue");
-            this.lblShadowAngleValue.Name = "lblShadowAngleValue";
+            resources.ApplyResources(lblShadowAngleValue, "lblShadowAngleValue");
+            lblShadowAngleValue.Name = "lblShadowAngleValue";
             // 
             // lblShadowDistanceValue
             // 
-            resources.ApplyResources(this.lblShadowDistanceValue, "lblShadowDistanceValue");
-            this.lblShadowDistanceValue.Name = "lblShadowDistanceValue";
+            resources.ApplyResources(lblShadowDistanceValue, "lblShadowDistanceValue");
+            lblShadowDistanceValue.Name = "lblShadowDistanceValue";
             // 
             // lblShadowOpacityValue
             // 
-            resources.ApplyResources(this.lblShadowOpacityValue, "lblShadowOpacityValue");
-            this.lblShadowOpacityValue.Name = "lblShadowOpacityValue";
+            resources.ApplyResources(lblShadowOpacityValue, "lblShadowOpacityValue");
+            lblShadowOpacityValue.Name = "lblShadowOpacityValue";
             // 
             // btnShadowColor
             // 
-            this.btnShadowColor.Color = System.Drawing.Color.Empty;
-            this.btnShadowColor.ColorPickerOptions = null;
-            resources.ApplyResources(this.btnShadowColor, "btnShadowColor");
-            this.btnShadowColor.Name = "btnShadowColor";
-            this.btnShadowColor.UseVisualStyleBackColor = true;
-            this.btnShadowColor.ColorChanged += new ShareX.HelpersLib.ColorButton.ColorChangedEventHandler(this.btnShadowColor_ColorChanged);
+            btnShadowColor.Color = System.Drawing.Color.Empty;
+            btnShadowColor.ColorPickerOptions = null;
+            resources.ApplyResources(btnShadowColor, "btnShadowColor");
+            btnShadowColor.Name = "btnShadowColor";
+            btnShadowColor.UseVisualStyleBackColor = true;
+            btnShadowColor.ColorChanged += btnShadowColor_ColorChanged;
             // 
             // tbShadowAngle
             // 
-            resources.ApplyResources(this.tbShadowAngle, "tbShadowAngle");
-            this.tbShadowAngle.Maximum = 360;
-            this.tbShadowAngle.Name = "tbShadowAngle";
-            this.tbShadowAngle.TickFrequency = 45;
-            this.tbShadowAngle.Scroll += new System.EventHandler(this.tbShadowAngle_Scroll);
+            resources.ApplyResources(tbShadowAngle, "tbShadowAngle");
+            tbShadowAngle.Maximum = 360;
+            tbShadowAngle.Name = "tbShadowAngle";
+            tbShadowAngle.TickFrequency = 45;
+            tbShadowAngle.Scroll += tbShadowAngle_Scroll;
             // 
             // lblShadowAngle
             // 
-            resources.ApplyResources(this.lblShadowAngle, "lblShadowAngle");
-            this.lblShadowAngle.Name = "lblShadowAngle";
+            resources.ApplyResources(lblShadowAngle, "lblShadowAngle");
+            lblShadowAngle.Name = "lblShadowAngle";
             // 
             // tbShadowDistance
             // 
-            resources.ApplyResources(this.tbShadowDistance, "tbShadowDistance");
-            this.tbShadowDistance.Maximum = 100;
-            this.tbShadowDistance.Name = "tbShadowDistance";
-            this.tbShadowDistance.TickFrequency = 10;
-            this.tbShadowDistance.Scroll += new System.EventHandler(this.tbShadowDistance_Scroll);
+            resources.ApplyResources(tbShadowDistance, "tbShadowDistance");
+            tbShadowDistance.Maximum = 100;
+            tbShadowDistance.Name = "tbShadowDistance";
+            tbShadowDistance.TickFrequency = 10;
+            tbShadowDistance.Scroll += tbShadowDistance_Scroll;
             // 
             // lblShadowOpacity
             // 
-            resources.ApplyResources(this.lblShadowOpacity, "lblShadowOpacity");
-            this.lblShadowOpacity.Name = "lblShadowOpacity";
+            resources.ApplyResources(lblShadowOpacity, "lblShadowOpacity");
+            lblShadowOpacity.Name = "lblShadowOpacity";
             // 
             // lblShadowDistance
             // 
-            resources.ApplyResources(this.lblShadowDistance, "lblShadowDistance");
-            this.lblShadowDistance.Name = "lblShadowDistance";
+            resources.ApplyResources(lblShadowDistance, "lblShadowDistance");
+            lblShadowDistance.Name = "lblShadowDistance";
             // 
             // tbShadowOpacity
             // 
-            resources.ApplyResources(this.tbShadowOpacity, "tbShadowOpacity");
-            this.tbShadowOpacity.Maximum = 100;
-            this.tbShadowOpacity.Name = "tbShadowOpacity";
-            this.tbShadowOpacity.SmallChange = 10;
-            this.tbShadowOpacity.TickFrequency = 10;
-            this.tbShadowOpacity.Scroll += new System.EventHandler(this.tbShadowOpacity_Scroll);
+            resources.ApplyResources(tbShadowOpacity, "tbShadowOpacity");
+            tbShadowOpacity.Maximum = 100;
+            tbShadowOpacity.Name = "tbShadowOpacity";
+            tbShadowOpacity.SmallChange = 10;
+            tbShadowOpacity.TickFrequency = 10;
+            tbShadowOpacity.Scroll += tbShadowOpacity_Scroll;
             // 
             // btnResetOptions
             // 
-            resources.ApplyResources(this.btnResetOptions, "btnResetOptions");
-            this.btnResetOptions.Name = "btnResetOptions";
-            this.btnResetOptions.UseVisualStyleBackColor = true;
-            this.btnResetOptions.Click += new System.EventHandler(this.btnResetOptions_Click);
+            resources.ApplyResources(btnResetOptions, "btnResetOptions");
+            btnResetOptions.Name = "btnResetOptions";
+            btnResetOptions.UseVisualStyleBackColor = true;
+            btnResetOptions.Click += btnResetOptions_Click;
             // 
             // lblBackgroundImageFilePath
             // 
-            resources.ApplyResources(this.lblBackgroundImageFilePath, "lblBackgroundImageFilePath");
-            this.lblBackgroundImageFilePath.Name = "lblBackgroundImageFilePath";
+            resources.ApplyResources(lblBackgroundImageFilePath, "lblBackgroundImageFilePath");
+            lblBackgroundImageFilePath.Name = "lblBackgroundImageFilePath";
             // 
             // btnBackgroundImageFilePathBrowse
             // 
-            resources.ApplyResources(this.btnBackgroundImageFilePathBrowse, "btnBackgroundImageFilePathBrowse");
-            this.btnBackgroundImageFilePathBrowse.Name = "btnBackgroundImageFilePathBrowse";
-            this.btnBackgroundImageFilePathBrowse.UseVisualStyleBackColor = true;
-            this.btnBackgroundImageFilePathBrowse.Click += new System.EventHandler(this.btnBackgroundImageFilePathBrowse_Click);
+            resources.ApplyResources(btnBackgroundImageFilePathBrowse, "btnBackgroundImageFilePathBrowse");
+            btnBackgroundImageFilePathBrowse.Name = "btnBackgroundImageFilePathBrowse";
+            btnBackgroundImageFilePathBrowse.UseVisualStyleBackColor = true;
+            btnBackgroundImageFilePathBrowse.Click += btnBackgroundImageFilePathBrowse_Click;
             // 
             // cbBackgroundType
             // 
-            this.cbBackgroundType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbBackgroundType.FormattingEnabled = true;
-            resources.ApplyResources(this.cbBackgroundType, "cbBackgroundType");
-            this.cbBackgroundType.Name = "cbBackgroundType";
-            this.cbBackgroundType.SelectedIndexChanged += new System.EventHandler(this.cbBackgroundType_SelectedIndexChanged);
+            cbBackgroundType.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            cbBackgroundType.FormattingEnabled = true;
+            resources.ApplyResources(cbBackgroundType, "cbBackgroundType");
+            cbBackgroundType.Name = "cbBackgroundType";
+            cbBackgroundType.SelectedIndexChanged += cbBackgroundType_SelectedIndexChanged;
             // 
             // btnPrint
             // 
-            resources.ApplyResources(this.btnPrint, "btnPrint");
-            this.btnPrint.Image = global::ShareX.MediaLib.Properties.Resources.printer;
-            this.btnPrint.Name = "btnPrint";
-            this.ttMain.SetToolTip(this.btnPrint, resources.GetString("btnPrint.ToolTip"));
-            this.btnPrint.UseVisualStyleBackColor = true;
-            this.btnPrint.Click += new System.EventHandler(this.btnPrint_Click);
+            resources.ApplyResources(btnPrint, "btnPrint");
+            btnPrint.Image = Properties.Resources.printer;
+            btnPrint.Name = "btnPrint";
+            ttMain.SetToolTip(btnPrint, resources.GetString("btnPrint.ToolTip"));
+            btnPrint.UseVisualStyleBackColor = true;
+            btnPrint.Click += btnPrint_Click;
             // 
             // btnSave
             // 
-            resources.ApplyResources(this.btnSave, "btnSave");
-            this.btnSave.Image = global::ShareX.MediaLib.Properties.Resources.disk_black;
-            this.btnSave.Name = "btnSave";
-            this.ttMain.SetToolTip(this.btnSave, resources.GetString("btnSave.ToolTip"));
-            this.btnSave.UseVisualStyleBackColor = true;
-            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
+            resources.ApplyResources(btnSave, "btnSave");
+            btnSave.Image = Properties.Resources.disk_black;
+            btnSave.Name = "btnSave";
+            ttMain.SetToolTip(btnSave, resources.GetString("btnSave.ToolTip"));
+            btnSave.UseVisualStyleBackColor = true;
+            btnSave.Click += btnSave_Click;
             // 
             // btnUpload
             // 
-            resources.ApplyResources(this.btnUpload, "btnUpload");
-            this.btnUpload.Image = global::ShareX.MediaLib.Properties.Resources.upload_cloud;
-            this.btnUpload.Name = "btnUpload";
-            this.ttMain.SetToolTip(this.btnUpload, resources.GetString("btnUpload.ToolTip"));
-            this.btnUpload.UseVisualStyleBackColor = true;
-            this.btnUpload.Click += new System.EventHandler(this.btnUpload_Click);
+            resources.ApplyResources(btnUpload, "btnUpload");
+            btnUpload.Image = Properties.Resources.upload_cloud;
+            btnUpload.Name = "btnUpload";
+            ttMain.SetToolTip(btnUpload, resources.GetString("btnUpload.ToolTip"));
+            btnUpload.UseVisualStyleBackColor = true;
+            btnUpload.Click += btnUpload_Click;
             // 
             // btnSaveAs
             // 
-            resources.ApplyResources(this.btnSaveAs, "btnSaveAs");
-            this.btnSaveAs.Image = global::ShareX.MediaLib.Properties.Resources.disks_black;
-            this.btnSaveAs.Name = "btnSaveAs";
-            this.ttMain.SetToolTip(this.btnSaveAs, resources.GetString("btnSaveAs.ToolTip"));
-            this.btnSaveAs.UseVisualStyleBackColor = true;
-            this.btnSaveAs.Click += new System.EventHandler(this.btnSaveAs_Click);
+            resources.ApplyResources(btnSaveAs, "btnSaveAs");
+            btnSaveAs.Image = Properties.Resources.disks_black;
+            btnSaveAs.Name = "btnSaveAs";
+            ttMain.SetToolTip(btnSaveAs, resources.GetString("btnSaveAs.ToolTip"));
+            btnSaveAs.UseVisualStyleBackColor = true;
+            btnSaveAs.Click += btnSaveAs_Click;
             // 
             // btnCopy
             // 
-            resources.ApplyResources(this.btnCopy, "btnCopy");
-            this.btnCopy.Image = global::ShareX.MediaLib.Properties.Resources.document_copy;
-            this.btnCopy.Name = "btnCopy";
-            this.ttMain.SetToolTip(this.btnCopy, resources.GetString("btnCopy.ToolTip"));
-            this.btnCopy.UseVisualStyleBackColor = true;
-            this.btnCopy.Click += new System.EventHandler(this.btnCopy_Click);
+            resources.ApplyResources(btnCopy, "btnCopy");
+            btnCopy.Image = Properties.Resources.document_copy;
+            btnCopy.Name = "btnCopy";
+            ttMain.SetToolTip(btnCopy, resources.GetString("btnCopy.ToolTip"));
+            btnCopy.UseVisualStyleBackColor = true;
+            btnCopy.Click += btnCopy_Click;
             // 
             // pbBackground
             // 
-            this.pbBackground.Cursor = System.Windows.Forms.Cursors.Hand;
-            resources.ApplyResources(this.pbBackground, "pbBackground");
-            this.pbBackground.Name = "pbBackground";
-            this.pbBackground.TabStop = false;
-            this.pbBackground.Click += new System.EventHandler(this.pbBackground_Click);
+            pbBackground.Cursor = System.Windows.Forms.Cursors.Hand;
+            resources.ApplyResources(pbBackground, "pbBackground");
+            pbBackground.Name = "pbBackground";
+            pbBackground.TabStop = false;
+            pbBackground.Click += pbBackground_Click;
             // 
             // ImageBeautifierForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.tlpMain);
-            this.Name = "ImageBeautifierForm";
-            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
-            this.Shown += new System.EventHandler(this.ImageBeautifierForm_Shown);
-            ((System.ComponentModel.ISupportInitialize)(this.tbMargin)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tbPadding)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tbRoundedCorner)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tbShadowRadius)).EndInit();
-            this.tlpMain.ResumeLayout(false);
-            this.pOptions.ResumeLayout(false);
-            this.pOptions.PerformLayout();
-            this.gbShadow.ResumeLayout(false);
-            this.gbShadow.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.tbShadowAngle)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tbShadowDistance)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.tbShadowOpacity)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbBackground)).EndInit();
-            this.ResumeLayout(false);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            Controls.Add(tlpMain);
+            Name = "ImageBeautifierForm";
+            SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
+            Shown += ImageBeautifierForm_Shown;
+            ((System.ComponentModel.ISupportInitialize)tbMargin).EndInit();
+            ((System.ComponentModel.ISupportInitialize)tbPadding).EndInit();
+            ((System.ComponentModel.ISupportInitialize)tbRoundedCorner).EndInit();
+            ((System.ComponentModel.ISupportInitialize)tbShadowRadius).EndInit();
+            tlpMain.ResumeLayout(false);
+            pOptions.ResumeLayout(false);
+            pOptions.PerformLayout();
+            gbShadow.ResumeLayout(false);
+            gbShadow.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)tbShadowAngle).EndInit();
+            ((System.ComponentModel.ISupportInitialize)tbShadowDistance).EndInit();
+            ((System.ComponentModel.ISupportInitialize)tbShadowOpacity).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pbBackground).EndInit();
+            ResumeLayout(false);
 
         }
 

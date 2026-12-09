@@ -28,120 +28,129 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.lblResponseText = new System.Windows.Forms.Label();
-            this.lblURLSyntax = new System.Windows.Forms.Label();
-            this.lblResult = new System.Windows.Forms.Label();
-            this.txtResult = new System.Windows.Forms.TextBox();
-            this.rtbURLSyntax = new System.Windows.Forms.RichTextBox();
-            this.pURLSyntax = new System.Windows.Forms.Panel();
-            this.pResponseText = new System.Windows.Forms.Panel();
-            this.rtbResponseText = new System.Windows.Forms.RichTextBox();
-            this.pURLSyntax.SuspendLayout();
-            this.pResponseText.SuspendLayout();
-            this.SuspendLayout();
+            lblResponseText = new System.Windows.Forms.Label();
+            lblURLSyntax = new System.Windows.Forms.Label();
+            lblResult = new System.Windows.Forms.Label();
+            txtResult = new System.Windows.Forms.TextBox();
+            rtbURLSyntax = new System.Windows.Forms.RichTextBox();
+            pURLSyntax = new System.Windows.Forms.Panel();
+            pResponseText = new System.Windows.Forms.Panel();
+            rtbResponseText = new System.Windows.Forms.RichTextBox();
+            pURLSyntax.SuspendLayout();
+            pResponseText.SuspendLayout();
+            SuspendLayout();
             // 
             // lblResponseText
             // 
-            this.lblResponseText.AutoSize = true;
-            this.lblResponseText.Location = new System.Drawing.Point(13, 16);
-            this.lblResponseText.Name = "lblResponseText";
-            this.lblResponseText.Size = new System.Drawing.Size(78, 13);
-            this.lblResponseText.TabIndex = 4;
-            this.lblResponseText.Text = "Response text:";
+            lblResponseText.AutoSize = true;
+            lblResponseText.Location = new System.Drawing.Point(15, 18);
+            lblResponseText.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            lblResponseText.Name = "lblResponseText";
+            lblResponseText.Size = new System.Drawing.Size(83, 15);
+            lblResponseText.TabIndex = 4;
+            lblResponseText.Text = "Response text:";
             // 
             // lblURLSyntax
             // 
-            this.lblURLSyntax.AutoSize = true;
-            this.lblURLSyntax.Location = new System.Drawing.Point(13, 208);
-            this.lblURLSyntax.Name = "lblURLSyntax";
-            this.lblURLSyntax.Size = new System.Drawing.Size(65, 13);
-            this.lblURLSyntax.TabIndex = 0;
-            this.lblURLSyntax.Text = "URL syntax:";
+            lblURLSyntax.AutoSize = true;
+            lblURLSyntax.Location = new System.Drawing.Point(15, 240);
+            lblURLSyntax.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            lblURLSyntax.Name = "lblURLSyntax";
+            lblURLSyntax.Size = new System.Drawing.Size(68, 15);
+            lblURLSyntax.TabIndex = 0;
+            lblURLSyntax.Text = "URL syntax:";
             // 
             // lblResult
             // 
-            this.lblResult.AutoSize = true;
-            this.lblResult.Location = new System.Drawing.Point(13, 256);
-            this.lblResult.Name = "lblResult";
-            this.lblResult.Size = new System.Drawing.Size(40, 13);
-            this.lblResult.TabIndex = 2;
-            this.lblResult.Text = "Result:";
+            lblResult.AutoSize = true;
+            lblResult.Location = new System.Drawing.Point(15, 295);
+            lblResult.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            lblResult.Name = "lblResult";
+            lblResult.Size = new System.Drawing.Size(42, 15);
+            lblResult.TabIndex = 2;
+            lblResult.Text = "Result:";
             // 
             // txtResult
             // 
-            this.txtResult.Location = new System.Drawing.Point(16, 272);
-            this.txtResult.Multiline = true;
-            this.txtResult.Name = "txtResult";
-            this.txtResult.ReadOnly = true;
-            this.txtResult.ScrollBars = System.Windows.Forms.ScrollBars.Both;
-            this.txtResult.Size = new System.Drawing.Size(568, 56);
-            this.txtResult.TabIndex = 3;
+            txtResult.Location = new System.Drawing.Point(19, 314);
+            txtResult.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            txtResult.Multiline = true;
+            txtResult.Name = "txtResult";
+            txtResult.ReadOnly = true;
+            txtResult.ScrollBars = System.Windows.Forms.ScrollBars.Both;
+            txtResult.Size = new System.Drawing.Size(662, 64);
+            txtResult.TabIndex = 3;
             // 
             // rtbURLSyntax
             // 
-            this.rtbURLSyntax.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.rtbURLSyntax.DetectUrls = false;
-            this.rtbURLSyntax.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.rtbURLSyntax.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.rtbURLSyntax.Location = new System.Drawing.Point(2, 2);
-            this.rtbURLSyntax.Multiline = false;
-            this.rtbURLSyntax.Name = "rtbURLSyntax";
-            this.rtbURLSyntax.Size = new System.Drawing.Size(562, 14);
-            this.rtbURLSyntax.TabIndex = 0;
-            this.rtbURLSyntax.Text = "";
-            this.rtbURLSyntax.TextChanged += new System.EventHandler(this.rtbURLSyntax_TextChanged);
+            rtbURLSyntax.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            rtbURLSyntax.DetectUrls = false;
+            rtbURLSyntax.Dock = System.Windows.Forms.DockStyle.Fill;
+            rtbURLSyntax.Font = new System.Drawing.Font("Arial", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, 0);
+            rtbURLSyntax.Location = new System.Drawing.Point(2, 2);
+            rtbURLSyntax.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            rtbURLSyntax.Multiline = false;
+            rtbURLSyntax.Name = "rtbURLSyntax";
+            rtbURLSyntax.Size = new System.Drawing.Size(656, 17);
+            rtbURLSyntax.TabIndex = 0;
+            rtbURLSyntax.Text = "";
+            rtbURLSyntax.TextChanged += rtbURLSyntax_TextChanged;
             // 
             // pURLSyntax
             // 
-            this.pURLSyntax.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pURLSyntax.Controls.Add(this.rtbURLSyntax);
-            this.pURLSyntax.Location = new System.Drawing.Point(16, 224);
-            this.pURLSyntax.Name = "pURLSyntax";
-            this.pURLSyntax.Padding = new System.Windows.Forms.Padding(2);
-            this.pURLSyntax.Size = new System.Drawing.Size(568, 20);
-            this.pURLSyntax.TabIndex = 1;
+            pURLSyntax.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            pURLSyntax.Controls.Add(rtbURLSyntax);
+            pURLSyntax.Location = new System.Drawing.Point(19, 258);
+            pURLSyntax.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            pURLSyntax.Name = "pURLSyntax";
+            pURLSyntax.Padding = new System.Windows.Forms.Padding(2);
+            pURLSyntax.Size = new System.Drawing.Size(662, 23);
+            pURLSyntax.TabIndex = 1;
             // 
             // pResponseText
             // 
-            this.pResponseText.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pResponseText.Controls.Add(this.rtbResponseText);
-            this.pResponseText.Location = new System.Drawing.Point(16, 32);
-            this.pResponseText.Name = "pResponseText";
-            this.pResponseText.Padding = new System.Windows.Forms.Padding(2);
-            this.pResponseText.Size = new System.Drawing.Size(568, 168);
-            this.pResponseText.TabIndex = 5;
+            pResponseText.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            pResponseText.Controls.Add(rtbResponseText);
+            pResponseText.Location = new System.Drawing.Point(19, 37);
+            pResponseText.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            pResponseText.Name = "pResponseText";
+            pResponseText.Padding = new System.Windows.Forms.Padding(2);
+            pResponseText.Size = new System.Drawing.Size(662, 194);
+            pResponseText.TabIndex = 5;
             // 
             // rtbResponseText
             // 
-            this.rtbResponseText.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.rtbResponseText.DetectUrls = false;
-            this.rtbResponseText.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.rtbResponseText.Location = new System.Drawing.Point(2, 2);
-            this.rtbResponseText.Name = "rtbResponseText";
-            this.rtbResponseText.Size = new System.Drawing.Size(562, 162);
-            this.rtbResponseText.TabIndex = 0;
-            this.rtbResponseText.Text = "";
+            rtbResponseText.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            rtbResponseText.DetectUrls = false;
+            rtbResponseText.Dock = System.Windows.Forms.DockStyle.Fill;
+            rtbResponseText.Location = new System.Drawing.Point(2, 2);
+            rtbResponseText.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            rtbResponseText.Name = "rtbResponseText";
+            rtbResponseText.Size = new System.Drawing.Size(656, 188);
+            rtbResponseText.TabIndex = 0;
+            rtbResponseText.Text = "";
             // 
             // CustomUploaderSyntaxTestForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(600, 344);
-            this.Controls.Add(this.pResponseText);
-            this.Controls.Add(this.pURLSyntax);
-            this.Controls.Add(this.txtResult);
-            this.Controls.Add(this.lblResult);
-            this.Controls.Add(this.lblURLSyntax);
-            this.Controls.Add(this.lblResponseText);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "CustomUploaderSyntaxTestForm";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "ShareX - Custom uploader syntax test";
-            this.pURLSyntax.ResumeLayout(false);
-            this.pResponseText.ResumeLayout(false);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            ClientSize = new System.Drawing.Size(700, 397);
+            Controls.Add(pResponseText);
+            Controls.Add(pURLSyntax);
+            Controls.Add(txtResult);
+            Controls.Add(lblResult);
+            Controls.Add(lblURLSyntax);
+            Controls.Add(lblResponseText);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            MaximizeBox = false;
+            Name = "CustomUploaderSyntaxTestForm";
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            Text = "ShareX - Custom Uploader Syntax Test";
+            pURLSyntax.ResumeLayout(false);
+            pResponseText.ResumeLayout(false);
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

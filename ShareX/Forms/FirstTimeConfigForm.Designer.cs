@@ -29,76 +29,76 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FirstTimeConfigForm));
-            this.cbRunStartup = new System.Windows.Forms.CheckBox();
-            this.cbShellContextMenuButton = new System.Windows.Forms.CheckBox();
-            this.cbSendToMenu = new System.Windows.Forms.CheckBox();
-            this.cbSteamInApp = new System.Windows.Forms.CheckBox();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.lblNote = new System.Windows.Forms.Label();
-            this.lblTitle = new System.Windows.Forms.Label();
-            this.SuspendLayout();
+            cbRunStartup = new System.Windows.Forms.CheckBox();
+            cbShellContextMenuButton = new System.Windows.Forms.CheckBox();
+            cbSendToMenu = new System.Windows.Forms.CheckBox();
+            cbSteamInApp = new System.Windows.Forms.CheckBox();
+            btnOK = new System.Windows.Forms.Button();
+            lblNote = new System.Windows.Forms.Label();
+            lblTitle = new System.Windows.Forms.Label();
+            SuspendLayout();
             // 
             // cbRunStartup
             // 
-            resources.ApplyResources(this.cbRunStartup, "cbRunStartup");
-            this.cbRunStartup.Name = "cbRunStartup";
-            this.cbRunStartup.UseVisualStyleBackColor = false;
-            this.cbRunStartup.CheckedChanged += new System.EventHandler(this.cbRunStartup_CheckedChanged);
+            resources.ApplyResources(cbRunStartup, "cbRunStartup");
+            cbRunStartup.Name = "cbRunStartup";
+            cbRunStartup.UseVisualStyleBackColor = false;
+            cbRunStartup.CheckedChanged += cbRunStartup_CheckedChanged;
             // 
             // cbShellContextMenuButton
             // 
-            resources.ApplyResources(this.cbShellContextMenuButton, "cbShellContextMenuButton");
-            this.cbShellContextMenuButton.Name = "cbShellContextMenuButton";
-            this.cbShellContextMenuButton.UseVisualStyleBackColor = false;
-            this.cbShellContextMenuButton.CheckedChanged += new System.EventHandler(this.cbShellContextMenuButton_CheckedChanged);
+            resources.ApplyResources(cbShellContextMenuButton, "cbShellContextMenuButton");
+            cbShellContextMenuButton.Name = "cbShellContextMenuButton";
+            cbShellContextMenuButton.UseVisualStyleBackColor = false;
+            cbShellContextMenuButton.CheckedChanged += cbShellContextMenuButton_CheckedChanged;
             // 
             // cbSendToMenu
             // 
-            resources.ApplyResources(this.cbSendToMenu, "cbSendToMenu");
-            this.cbSendToMenu.Name = "cbSendToMenu";
-            this.cbSendToMenu.UseVisualStyleBackColor = false;
-            this.cbSendToMenu.CheckedChanged += new System.EventHandler(this.cbSendToMenu_CheckedChanged);
+            resources.ApplyResources(cbSendToMenu, "cbSendToMenu");
+            cbSendToMenu.Name = "cbSendToMenu";
+            cbSendToMenu.UseVisualStyleBackColor = false;
+            cbSendToMenu.CheckedChanged += cbSendToMenu_CheckedChanged;
             // 
             // cbSteamInApp
             // 
-            resources.ApplyResources(this.cbSteamInApp, "cbSteamInApp");
-            this.cbSteamInApp.Name = "cbSteamInApp";
-            this.cbSteamInApp.UseVisualStyleBackColor = false;
-            this.cbSteamInApp.CheckedChanged += new System.EventHandler(this.cbSteamInApp_CheckedChanged);
+            resources.ApplyResources(cbSteamInApp, "cbSteamInApp");
+            cbSteamInApp.Name = "cbSteamInApp";
+            cbSteamInApp.UseVisualStyleBackColor = false;
+            cbSteamInApp.CheckedChanged += cbSteamInApp_CheckedChanged;
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.MouseClick += new System.Windows.Forms.MouseEventHandler(this.btnOK_MouseClick);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.MouseClick += btnOK_MouseClick;
             // 
             // lblNote
             // 
-            resources.ApplyResources(this.lblNote, "lblNote");
-            this.lblNote.Name = "lblNote";
+            resources.ApplyResources(lblNote, "lblNote");
+            lblNote.Name = "lblNote";
             // 
             // lblTitle
             // 
-            resources.ApplyResources(this.lblTitle, "lblTitle");
-            this.lblTitle.Name = "lblTitle";
+            resources.ApplyResources(lblTitle, "lblTitle");
+            lblTitle.Name = "lblTitle";
             // 
             // FirstTimeConfigForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.Controls.Add(this.lblTitle);
-            this.Controls.Add(this.lblNote);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.cbSteamInApp);
-            this.Controls.Add(this.cbSendToMenu);
-            this.Controls.Add(this.cbShellContextMenuButton);
-            this.Controls.Add(this.cbRunStartup);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "FirstTimeConfigForm";
-            this.TopMost = true;
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            Controls.Add(lblTitle);
+            Controls.Add(lblNote);
+            Controls.Add(btnOK);
+            Controls.Add(cbSteamInApp);
+            Controls.Add(cbSendToMenu);
+            Controls.Add(cbShellContextMenuButton);
+            Controls.Add(cbRunStartup);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "FirstTimeConfigForm";
+            TopMost = true;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

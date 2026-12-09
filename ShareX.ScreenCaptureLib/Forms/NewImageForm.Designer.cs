@@ -29,134 +29,118 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(NewImageForm));
-            this.lblHeightPixels = new System.Windows.Forms.Label();
-            this.lblWidthPixels = new System.Windows.Forms.Label();
-            this.lblHeight = new System.Windows.Forms.Label();
-            this.lblWidth = new System.Windows.Forms.Label();
-            this.nudHeight = new System.Windows.Forms.NumericUpDown();
-            this.nudWidth = new System.Windows.Forms.NumericUpDown();
-            this.cbTransparent = new System.Windows.Forms.CheckBox();
-            this.btnChangeColor = new ShareX.HelpersLib.ColorButton();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.gbBackgroundColor = new System.Windows.Forms.GroupBox();
-            ((System.ComponentModel.ISupportInitialize)(this.nudHeight)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudWidth)).BeginInit();
-            this.gbBackgroundColor.SuspendLayout();
-            this.SuspendLayout();
+            lblHeightPixels = new System.Windows.Forms.Label();
+            lblWidthPixels = new System.Windows.Forms.Label();
+            lblHeight = new System.Windows.Forms.Label();
+            lblWidth = new System.Windows.Forms.Label();
+            nudHeight = new System.Windows.Forms.NumericUpDown();
+            nudWidth = new System.Windows.Forms.NumericUpDown();
+            cbTransparent = new System.Windows.Forms.CheckBox();
+            btnChangeColor = new ShareX.HelpersLib.ColorButton();
+            btnOK = new System.Windows.Forms.Button();
+            btnCancel = new System.Windows.Forms.Button();
+            gbBackgroundColor = new System.Windows.Forms.GroupBox();
+            ((System.ComponentModel.ISupportInitialize)nudHeight).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudWidth).BeginInit();
+            gbBackgroundColor.SuspendLayout();
+            SuspendLayout();
             // 
             // lblHeightPixels
             // 
-            resources.ApplyResources(this.lblHeightPixels, "lblHeightPixels");
-            this.lblHeightPixels.Name = "lblHeightPixels";
+            resources.ApplyResources(lblHeightPixels, "lblHeightPixels");
+            lblHeightPixels.Name = "lblHeightPixels";
             // 
             // lblWidthPixels
             // 
-            resources.ApplyResources(this.lblWidthPixels, "lblWidthPixels");
-            this.lblWidthPixels.Name = "lblWidthPixels";
+            resources.ApplyResources(lblWidthPixels, "lblWidthPixels");
+            lblWidthPixels.Name = "lblWidthPixels";
             // 
             // lblHeight
             // 
-            resources.ApplyResources(this.lblHeight, "lblHeight");
-            this.lblHeight.Name = "lblHeight";
+            resources.ApplyResources(lblHeight, "lblHeight");
+            lblHeight.Name = "lblHeight";
             // 
             // lblWidth
             // 
-            resources.ApplyResources(this.lblWidth, "lblWidth");
-            this.lblWidth.Name = "lblWidth";
+            resources.ApplyResources(lblWidth, "lblWidth");
+            lblWidth.Name = "lblWidth";
             // 
             // nudHeight
             // 
-            resources.ApplyResources(this.nudHeight, "nudHeight");
-            this.nudHeight.Maximum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            0});
-            this.nudHeight.Name = "nudHeight";
-            this.nudHeight.Value = new decimal(new int[] {
-            512,
-            0,
-            0,
-            0});
+            resources.ApplyResources(nudHeight, "nudHeight");
+            nudHeight.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            nudHeight.Name = "nudHeight";
+            nudHeight.Value = new decimal(new int[] { 512, 0, 0, 0 });
             // 
             // nudWidth
             // 
-            resources.ApplyResources(this.nudWidth, "nudWidth");
-            this.nudWidth.Maximum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            0});
-            this.nudWidth.Name = "nudWidth";
-            this.nudWidth.Value = new decimal(new int[] {
-            512,
-            0,
-            0,
-            0});
+            resources.ApplyResources(nudWidth, "nudWidth");
+            nudWidth.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            nudWidth.Name = "nudWidth";
+            nudWidth.Value = new decimal(new int[] { 512, 0, 0, 0 });
             // 
             // cbTransparent
             // 
-            resources.ApplyResources(this.cbTransparent, "cbTransparent");
-            this.cbTransparent.Name = "cbTransparent";
-            this.cbTransparent.UseVisualStyleBackColor = true;
-            this.cbTransparent.CheckedChanged += new System.EventHandler(this.cbTransparent_CheckedChanged);
+            resources.ApplyResources(cbTransparent, "cbTransparent");
+            cbTransparent.Name = "cbTransparent";
+            cbTransparent.UseVisualStyleBackColor = true;
+            cbTransparent.CheckedChanged += cbTransparent_CheckedChanged;
             // 
             // btnChangeColor
             // 
-            this.btnChangeColor.Color = System.Drawing.Color.Empty;
-            this.btnChangeColor.ColorPickerOptions = null;
-            resources.ApplyResources(this.btnChangeColor, "btnChangeColor");
-            this.btnChangeColor.Name = "btnChangeColor";
-            this.btnChangeColor.UseVisualStyleBackColor = true;
+            btnChangeColor.Color = System.Drawing.Color.Empty;
+            btnChangeColor.ColorPickerOptions = null;
+            resources.ApplyResources(btnChangeColor, "btnChangeColor");
+            btnChangeColor.Name = "btnChangeColor";
+            btnChangeColor.UseVisualStyleBackColor = true;
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // gbBackgroundColor
             // 
-            this.gbBackgroundColor.Controls.Add(this.cbTransparent);
-            this.gbBackgroundColor.Controls.Add(this.btnChangeColor);
-            resources.ApplyResources(this.gbBackgroundColor, "gbBackgroundColor");
-            this.gbBackgroundColor.Name = "gbBackgroundColor";
-            this.gbBackgroundColor.TabStop = false;
+            gbBackgroundColor.Controls.Add(cbTransparent);
+            gbBackgroundColor.Controls.Add(btnChangeColor);
+            resources.ApplyResources(gbBackgroundColor, "gbBackgroundColor");
+            gbBackgroundColor.Name = "gbBackgroundColor";
+            gbBackgroundColor.TabStop = false;
             // 
             // NewImageForm
             // 
-            this.AcceptButton = this.btnOK;
+            AcceptButton = btnOK;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.gbBackgroundColor);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.lblHeightPixels);
-            this.Controls.Add(this.lblWidthPixels);
-            this.Controls.Add(this.lblHeight);
-            this.Controls.Add(this.lblWidth);
-            this.Controls.Add(this.nudHeight);
-            this.Controls.Add(this.nudWidth);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "NewImageForm";
-            ((System.ComponentModel.ISupportInitialize)(this.nudHeight)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudWidth)).EndInit();
-            this.gbBackgroundColor.ResumeLayout(false);
-            this.gbBackgroundColor.PerformLayout();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(gbBackgroundColor);
+            Controls.Add(btnCancel);
+            Controls.Add(btnOK);
+            Controls.Add(lblHeightPixels);
+            Controls.Add(lblWidthPixels);
+            Controls.Add(lblHeight);
+            Controls.Add(lblWidth);
+            Controls.Add(nudHeight);
+            Controls.Add(nudWidth);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "NewImageForm";
+            ((System.ComponentModel.ISupportInitialize)nudHeight).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudWidth).EndInit();
+            gbBackgroundColor.ResumeLayout(false);
+            gbBackgroundColor.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

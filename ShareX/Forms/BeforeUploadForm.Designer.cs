@@ -29,67 +29,67 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(BeforeUploadForm));
-            this.btnOK = new System.Windows.Forms.Button();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.lblTitle = new System.Windows.Forms.Label();
-            this.pbPreview = new ShareX.HelpersLib.MyPictureBox();
-            this.ucBeforeUpload = new ShareX.BeforeUploadControl();
-            this.SuspendLayout();
+            btnOK = new System.Windows.Forms.Button();
+            btnCancel = new System.Windows.Forms.Button();
+            lblTitle = new System.Windows.Forms.Label();
+            pbPreview = new ShareX.HelpersLib.MyPictureBox();
+            ucBeforeUpload = new BeforeUploadControl();
+            SuspendLayout();
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // lblTitle
             // 
-            resources.ApplyResources(this.lblTitle, "lblTitle");
-            this.lblTitle.Name = "lblTitle";
+            resources.ApplyResources(lblTitle, "lblTitle");
+            lblTitle.Name = "lblTitle";
             // 
             // pbPreview
             // 
-            resources.ApplyResources(this.pbPreview, "pbPreview");
-            this.pbPreview.BackColor = System.Drawing.SystemColors.Window;
-            this.pbPreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pbPreview.DrawCheckeredBackground = true;
-            this.pbPreview.EnableRightClickMenu = true;
-            this.pbPreview.FullscreenOnClick = true;
-            this.pbPreview.Name = "pbPreview";
-            this.pbPreview.PictureBoxBackColor = System.Drawing.SystemColors.Window;
-            this.pbPreview.ShowImageSizeLabel = true;
+            resources.ApplyResources(pbPreview, "pbPreview");
+            pbPreview.BackColor = System.Drawing.SystemColors.Window;
+            pbPreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            pbPreview.DrawCheckeredBackground = true;
+            pbPreview.EnableRightClickMenu = true;
+            pbPreview.FullscreenOnClick = true;
+            pbPreview.Name = "pbPreview";
+            pbPreview.PictureBoxBackColor = System.Drawing.SystemColors.Window;
+            pbPreview.ShowImageSizeLabel = true;
             // 
             // ucBeforeUpload
             // 
-            resources.ApplyResources(this.ucBeforeUpload, "ucBeforeUpload");
-            this.ucBeforeUpload.Name = "ucBeforeUpload";
+            resources.ApplyResources(ucBeforeUpload, "ucBeforeUpload");
+            ucBeforeUpload.Name = "ucBeforeUpload";
             // 
             // BeforeUploadForm
             // 
-            this.AcceptButton = this.btnOK;
+            AcceptButton = btnOK;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.pbPreview);
-            this.Controls.Add(this.lblTitle);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.ucBeforeUpload);
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "BeforeUploadForm";
-            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
-            this.TopMost = true;
-            this.Shown += new System.EventHandler(this.BeforeUploadForm_Shown);
-            this.ResumeLayout(false);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(pbPreview);
+            Controls.Add(lblTitle);
+            Controls.Add(btnCancel);
+            Controls.Add(btnOK);
+            Controls.Add(ucBeforeUpload);
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "BeforeUploadForm";
+            SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
+            TopMost = true;
+            Shown += BeforeUploadForm_Shown;
+            ResumeLayout(false);
 
         }
 

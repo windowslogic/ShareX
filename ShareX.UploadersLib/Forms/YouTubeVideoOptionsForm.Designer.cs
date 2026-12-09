@@ -29,82 +29,82 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(YouTubeVideoOptionsForm));
-            this.lblTitle = new System.Windows.Forms.Label();
-            this.lblDescription = new System.Windows.Forms.Label();
-            this.lblVisibility = new System.Windows.Forms.Label();
-            this.txtTitle = new System.Windows.Forms.TextBox();
-            this.txtDescription = new System.Windows.Forms.TextBox();
-            this.cbVisibility = new System.Windows.Forms.ComboBox();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            lblTitle = new System.Windows.Forms.Label();
+            lblDescription = new System.Windows.Forms.Label();
+            lblVisibility = new System.Windows.Forms.Label();
+            txtTitle = new System.Windows.Forms.TextBox();
+            txtDescription = new System.Windows.Forms.TextBox();
+            cbVisibility = new System.Windows.Forms.ComboBox();
+            btnOK = new System.Windows.Forms.Button();
+            btnCancel = new System.Windows.Forms.Button();
+            SuspendLayout();
             // 
             // lblTitle
             // 
-            resources.ApplyResources(this.lblTitle, "lblTitle");
-            this.lblTitle.Name = "lblTitle";
+            resources.ApplyResources(lblTitle, "lblTitle");
+            lblTitle.Name = "lblTitle";
             // 
             // lblDescription
             // 
-            resources.ApplyResources(this.lblDescription, "lblDescription");
-            this.lblDescription.Name = "lblDescription";
+            resources.ApplyResources(lblDescription, "lblDescription");
+            lblDescription.Name = "lblDescription";
             // 
             // lblVisibility
             // 
-            resources.ApplyResources(this.lblVisibility, "lblVisibility");
-            this.lblVisibility.Name = "lblVisibility";
+            resources.ApplyResources(lblVisibility, "lblVisibility");
+            lblVisibility.Name = "lblVisibility";
             // 
             // txtTitle
             // 
-            resources.ApplyResources(this.txtTitle, "txtTitle");
-            this.txtTitle.Name = "txtTitle";
+            resources.ApplyResources(txtTitle, "txtTitle");
+            txtTitle.Name = "txtTitle";
             // 
             // txtDescription
             // 
-            resources.ApplyResources(this.txtDescription, "txtDescription");
-            this.txtDescription.Name = "txtDescription";
+            resources.ApplyResources(txtDescription, "txtDescription");
+            txtDescription.Name = "txtDescription";
             // 
             // cbVisibility
             // 
-            this.cbVisibility.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbVisibility.FormattingEnabled = true;
-            resources.ApplyResources(this.cbVisibility, "cbVisibility");
-            this.cbVisibility.Name = "cbVisibility";
+            cbVisibility.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            cbVisibility.FormattingEnabled = true;
+            resources.ApplyResources(cbVisibility, "cbVisibility");
+            cbVisibility.Name = "cbVisibility";
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // YouTubeVideoOptionsForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.cbVisibility);
-            this.Controls.Add(this.txtDescription);
-            this.Controls.Add(this.txtTitle);
-            this.Controls.Add(this.lblVisibility);
-            this.Controls.Add(this.lblDescription);
-            this.Controls.Add(this.lblTitle);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "YouTubeVideoOptionsForm";
-            this.Shown += new System.EventHandler(this.YouTubeVideoOptionsForm_Shown);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(btnCancel);
+            Controls.Add(btnOK);
+            Controls.Add(cbVisibility);
+            Controls.Add(txtDescription);
+            Controls.Add(txtTitle);
+            Controls.Add(lblVisibility);
+            Controls.Add(lblDescription);
+            Controls.Add(lblTitle);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "YouTubeVideoOptionsForm";
+            Shown += YouTubeVideoOptionsForm_Shown;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

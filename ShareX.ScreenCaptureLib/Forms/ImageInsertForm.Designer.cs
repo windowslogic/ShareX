@@ -29,47 +29,47 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ImageInsertForm));
-            this.btnCenter = new System.Windows.Forms.Button();
-            this.btnCanvasExpandDown = new System.Windows.Forms.Button();
-            this.btnCanvasExpandRight = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            btnCenter = new System.Windows.Forms.Button();
+            btnCanvasExpandDown = new System.Windows.Forms.Button();
+            btnCanvasExpandRight = new System.Windows.Forms.Button();
+            SuspendLayout();
             // 
             // btnCenter
             // 
-            resources.ApplyResources(this.btnCenter, "btnCenter");
-            this.btnCenter.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.layout_center;
-            this.btnCenter.Name = "btnCenter";
-            this.btnCenter.UseVisualStyleBackColor = true;
-            this.btnCenter.Click += new System.EventHandler(this.btnCenter_Click);
+            resources.ApplyResources(btnCenter, "btnCenter");
+            btnCenter.Image = Properties.Resources.layout_center;
+            btnCenter.Name = "btnCenter";
+            btnCenter.UseVisualStyleBackColor = true;
+            btnCenter.Click += btnCenter_Click;
             // 
             // btnCanvasExpandDown
             // 
-            resources.ApplyResources(this.btnCanvasExpandDown, "btnCanvasExpandDown");
-            this.btnCanvasExpandDown.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.layout_split_vertical;
-            this.btnCanvasExpandDown.Name = "btnCanvasExpandDown";
-            this.btnCanvasExpandDown.UseVisualStyleBackColor = true;
-            this.btnCanvasExpandDown.Click += new System.EventHandler(this.btnCanvasExpandDown_Click);
+            resources.ApplyResources(btnCanvasExpandDown, "btnCanvasExpandDown");
+            btnCanvasExpandDown.Image = Properties.Resources.layout_split_vertical;
+            btnCanvasExpandDown.Name = "btnCanvasExpandDown";
+            btnCanvasExpandDown.UseVisualStyleBackColor = true;
+            btnCanvasExpandDown.Click += btnCanvasExpandDown_Click;
             // 
             // btnCanvasExpandRight
             // 
-            resources.ApplyResources(this.btnCanvasExpandRight, "btnCanvasExpandRight");
-            this.btnCanvasExpandRight.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.layout_split;
-            this.btnCanvasExpandRight.Name = "btnCanvasExpandRight";
-            this.btnCanvasExpandRight.UseVisualStyleBackColor = true;
-            this.btnCanvasExpandRight.Click += new System.EventHandler(this.btnCanvasExpandRight_Click);
+            resources.ApplyResources(btnCanvasExpandRight, "btnCanvasExpandRight");
+            btnCanvasExpandRight.Image = Properties.Resources.layout_split;
+            btnCanvasExpandRight.Name = "btnCanvasExpandRight";
+            btnCanvasExpandRight.UseVisualStyleBackColor = true;
+            btnCanvasExpandRight.Click += btnCanvasExpandRight_Click;
             // 
             // ImageInsertForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.btnCanvasExpandRight);
-            this.Controls.Add(this.btnCanvasExpandDown);
-            this.Controls.Add(this.btnCenter);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "ImageInsertForm";
-            this.ResumeLayout(false);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            Controls.Add(btnCanvasExpandRight);
+            Controls.Add(btnCanvasExpandDown);
+            Controls.Add(btnCenter);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "ImageInsertForm";
+            ResumeLayout(false);
 
         }
 

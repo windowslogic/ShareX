@@ -28,671 +28,600 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ColorPickerForm));
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.lblOld = new System.Windows.Forms.Label();
-            this.lblNew = new System.Windows.Forms.Label();
-            this.txtHex = new System.Windows.Forms.TextBox();
-            this.lblHex = new System.Windows.Forms.Label();
-            this.nudKey = new System.Windows.Forms.NumericUpDown();
-            this.nudYellow = new System.Windows.Forms.NumericUpDown();
-            this.nudMagenta = new System.Windows.Forms.NumericUpDown();
-            this.nudCyan = new System.Windows.Forms.NumericUpDown();
-            this.lblKey = new System.Windows.Forms.Label();
-            this.lblYellow = new System.Windows.Forms.Label();
-            this.lblMagenta = new System.Windows.Forms.Label();
-            this.lblCyan = new System.Windows.Forms.Label();
-            this.lblHue = new System.Windows.Forms.Label();
-            this.lblBrightnessPerc = new System.Windows.Forms.Label();
-            this.lblSaturationPerc = new System.Windows.Forms.Label();
-            this.nudBlue = new System.Windows.Forms.NumericUpDown();
-            this.nudGreen = new System.Windows.Forms.NumericUpDown();
-            this.nudRed = new System.Windows.Forms.NumericUpDown();
-            this.nudBrightness = new System.Windows.Forms.NumericUpDown();
-            this.nudSaturation = new System.Windows.Forms.NumericUpDown();
-            this.nudHue = new System.Windows.Forms.NumericUpDown();
-            this.rbBlue = new System.Windows.Forms.RadioButton();
-            this.rbGreen = new System.Windows.Forms.RadioButton();
-            this.rbRed = new System.Windows.Forms.RadioButton();
-            this.rbBrightness = new System.Windows.Forms.RadioButton();
-            this.rbSaturation = new System.Windows.Forms.RadioButton();
-            this.rbHue = new System.Windows.Forms.RadioButton();
-            this.lblDecimal = new System.Windows.Forms.Label();
-            this.txtDecimal = new System.Windows.Forms.TextBox();
-            this.lblCyanPerc = new System.Windows.Forms.Label();
-            this.lblMagentaPerc = new System.Windows.Forms.Label();
-            this.lblYellowPerc = new System.Windows.Forms.Label();
-            this.lblKeyPerc = new System.Windows.Forms.Label();
-            this.nudAlpha = new System.Windows.Forms.NumericUpDown();
-            this.lblAlpha = new System.Windows.Forms.Label();
-            this.ttMain = new System.Windows.Forms.ToolTip(this.components);
-            this.btnScreenColorPicker = new System.Windows.Forms.Button();
-            this.btnClipboardColorPicker = new System.Windows.Forms.Button();
-            this.cbTransparent = new ShareX.HelpersLib.ColorButton();
-            this.cmsCopy = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.tsmiCopyAll = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiCopyRGB = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiCopyHexadecimal = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiCopyCMYK = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiCopyHSB = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiCopyDecimal = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiCopyPosition = new System.Windows.Forms.ToolStripMenuItem();
-            this.pCursorPosition = new System.Windows.Forms.Panel();
-            this.txtY = new System.Windows.Forms.TextBox();
-            this.txtX = new System.Windows.Forms.TextBox();
-            this.lblY = new System.Windows.Forms.Label();
-            this.lblX = new System.Windows.Forms.Label();
-            this.lblCursorPosition = new System.Windows.Forms.Label();
-            this.btnClose = new System.Windows.Forms.Button();
-            this.flpColorPalette = new System.Windows.Forms.FlowLayoutPanel();
-            this.rbRecentColors = new System.Windows.Forms.RadioButton();
-            this.rbStandardColors = new System.Windows.Forms.RadioButton();
-            this.flpColorPaletteSelection = new System.Windows.Forms.FlowLayoutPanel();
-            this.lblName = new System.Windows.Forms.Label();
-            this.lblNameValue = new System.Windows.Forms.Label();
-            this.btnClipboardStatus = new System.Windows.Forms.Button();
-            this.mbCopy = new ShareX.HelpersLib.MenuButton();
-            this.pbColorPreview = new ShareX.HelpersLib.MyPictureBox();
-            this.colorPicker = new ShareX.HelpersLib.ColorPicker();
-            ((System.ComponentModel.ISupportInitialize)(this.nudKey)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudYellow)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudMagenta)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudCyan)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudBlue)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudGreen)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudRed)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudBrightness)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudSaturation)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudHue)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudAlpha)).BeginInit();
-            this.cmsCopy.SuspendLayout();
-            this.pCursorPosition.SuspendLayout();
-            this.flpColorPaletteSelection.SuspendLayout();
-            this.SuspendLayout();
+            btnCancel = new System.Windows.Forms.Button();
+            btnOK = new System.Windows.Forms.Button();
+            lblOld = new System.Windows.Forms.Label();
+            lblNew = new System.Windows.Forms.Label();
+            txtHex = new System.Windows.Forms.TextBox();
+            lblHex = new System.Windows.Forms.Label();
+            nudKey = new System.Windows.Forms.NumericUpDown();
+            nudYellow = new System.Windows.Forms.NumericUpDown();
+            nudMagenta = new System.Windows.Forms.NumericUpDown();
+            nudCyan = new System.Windows.Forms.NumericUpDown();
+            lblKey = new System.Windows.Forms.Label();
+            lblYellow = new System.Windows.Forms.Label();
+            lblMagenta = new System.Windows.Forms.Label();
+            lblCyan = new System.Windows.Forms.Label();
+            lblHue = new System.Windows.Forms.Label();
+            lblBrightnessPerc = new System.Windows.Forms.Label();
+            lblSaturationPerc = new System.Windows.Forms.Label();
+            nudBlue = new System.Windows.Forms.NumericUpDown();
+            nudGreen = new System.Windows.Forms.NumericUpDown();
+            nudRed = new System.Windows.Forms.NumericUpDown();
+            nudBrightness = new System.Windows.Forms.NumericUpDown();
+            nudSaturation = new System.Windows.Forms.NumericUpDown();
+            nudHue = new System.Windows.Forms.NumericUpDown();
+            rbBlue = new System.Windows.Forms.RadioButton();
+            rbGreen = new System.Windows.Forms.RadioButton();
+            rbRed = new System.Windows.Forms.RadioButton();
+            rbBrightness = new System.Windows.Forms.RadioButton();
+            rbSaturation = new System.Windows.Forms.RadioButton();
+            rbHue = new System.Windows.Forms.RadioButton();
+            lblDecimal = new System.Windows.Forms.Label();
+            txtDecimal = new System.Windows.Forms.TextBox();
+            lblCyanPerc = new System.Windows.Forms.Label();
+            lblMagentaPerc = new System.Windows.Forms.Label();
+            lblYellowPerc = new System.Windows.Forms.Label();
+            lblKeyPerc = new System.Windows.Forms.Label();
+            nudAlpha = new System.Windows.Forms.NumericUpDown();
+            lblAlpha = new System.Windows.Forms.Label();
+            ttMain = new System.Windows.Forms.ToolTip(components);
+            btnScreenColorPicker = new System.Windows.Forms.Button();
+            btnClipboardColorPicker = new System.Windows.Forms.Button();
+            cbTransparent = new ColorButton();
+            cmsCopy = new System.Windows.Forms.ContextMenuStrip(components);
+            tsmiCopyAll = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiCopyRGB = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiCopyHexadecimal = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiCopyCMYK = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiCopyHSB = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiCopyDecimal = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiCopyPosition = new System.Windows.Forms.ToolStripMenuItem();
+            pCursorPosition = new System.Windows.Forms.Panel();
+            txtY = new System.Windows.Forms.TextBox();
+            txtX = new System.Windows.Forms.TextBox();
+            lblY = new System.Windows.Forms.Label();
+            lblX = new System.Windows.Forms.Label();
+            lblCursorPosition = new System.Windows.Forms.Label();
+            btnClose = new System.Windows.Forms.Button();
+            flpColorPalette = new System.Windows.Forms.FlowLayoutPanel();
+            rbRecentColors = new System.Windows.Forms.RadioButton();
+            rbStandardColors = new System.Windows.Forms.RadioButton();
+            flpColorPaletteSelection = new System.Windows.Forms.FlowLayoutPanel();
+            lblName = new System.Windows.Forms.Label();
+            lblNameValue = new System.Windows.Forms.Label();
+            btnClipboardStatus = new System.Windows.Forms.Button();
+            mbCopy = new MenuButton();
+            pbColorPreview = new MyPictureBox();
+            colorPicker = new ColorPicker();
+            ((System.ComponentModel.ISupportInitialize)nudKey).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudYellow).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudMagenta).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudCyan).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudBlue).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudGreen).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudRed).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudBrightness).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudSaturation).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudHue).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudAlpha).BeginInit();
+            cmsCopy.SuspendLayout();
+            pCursorPosition.SuspendLayout();
+            flpColorPaletteSelection.SuspendLayout();
+            SuspendLayout();
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // lblOld
             // 
-            resources.ApplyResources(this.lblOld, "lblOld");
-            this.lblOld.Name = "lblOld";
+            resources.ApplyResources(lblOld, "lblOld");
+            lblOld.Name = "lblOld";
             // 
             // lblNew
             // 
-            resources.ApplyResources(this.lblNew, "lblNew");
-            this.lblNew.Name = "lblNew";
+            resources.ApplyResources(lblNew, "lblNew");
+            lblNew.Name = "lblNew";
             // 
             // txtHex
             // 
-            resources.ApplyResources(this.txtHex, "txtHex");
-            this.txtHex.Name = "txtHex";
-            this.txtHex.TextChanged += new System.EventHandler(this.txtHex_TextChanged);
+            resources.ApplyResources(txtHex, "txtHex");
+            txtHex.Name = "txtHex";
+            txtHex.TextChanged += txtHex_TextChanged;
             // 
             // lblHex
             // 
-            resources.ApplyResources(this.lblHex, "lblHex");
-            this.lblHex.Name = "lblHex";
+            resources.ApplyResources(lblHex, "lblHex");
+            lblHex.Name = "lblHex";
             // 
             // nudKey
             // 
-            this.nudKey.DecimalPlaces = 1;
-            resources.ApplyResources(this.nudKey, "nudKey");
-            this.nudKey.Name = "nudKey";
-            this.nudKey.Value = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            this.nudKey.ValueChanged += new System.EventHandler(this.CMYK_ValueChanged);
+            nudKey.DecimalPlaces = 1;
+            resources.ApplyResources(nudKey, "nudKey");
+            nudKey.Name = "nudKey";
+            nudKey.Value = new decimal(new int[] { 100, 0, 0, 0 });
+            nudKey.ValueChanged += CMYK_ValueChanged;
             // 
             // nudYellow
             // 
-            this.nudYellow.DecimalPlaces = 1;
-            resources.ApplyResources(this.nudYellow, "nudYellow");
-            this.nudYellow.Name = "nudYellow";
-            this.nudYellow.Value = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            this.nudYellow.ValueChanged += new System.EventHandler(this.CMYK_ValueChanged);
+            nudYellow.DecimalPlaces = 1;
+            resources.ApplyResources(nudYellow, "nudYellow");
+            nudYellow.Name = "nudYellow";
+            nudYellow.Value = new decimal(new int[] { 100, 0, 0, 0 });
+            nudYellow.ValueChanged += CMYK_ValueChanged;
             // 
             // nudMagenta
             // 
-            this.nudMagenta.DecimalPlaces = 1;
-            resources.ApplyResources(this.nudMagenta, "nudMagenta");
-            this.nudMagenta.Name = "nudMagenta";
-            this.nudMagenta.Value = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            this.nudMagenta.ValueChanged += new System.EventHandler(this.CMYK_ValueChanged);
+            nudMagenta.DecimalPlaces = 1;
+            resources.ApplyResources(nudMagenta, "nudMagenta");
+            nudMagenta.Name = "nudMagenta";
+            nudMagenta.Value = new decimal(new int[] { 100, 0, 0, 0 });
+            nudMagenta.ValueChanged += CMYK_ValueChanged;
             // 
             // nudCyan
             // 
-            this.nudCyan.DecimalPlaces = 1;
-            resources.ApplyResources(this.nudCyan, "nudCyan");
-            this.nudCyan.Name = "nudCyan";
-            this.nudCyan.Value = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            this.nudCyan.ValueChanged += new System.EventHandler(this.CMYK_ValueChanged);
+            nudCyan.DecimalPlaces = 1;
+            resources.ApplyResources(nudCyan, "nudCyan");
+            nudCyan.Name = "nudCyan";
+            nudCyan.Value = new decimal(new int[] { 100, 0, 0, 0 });
+            nudCyan.ValueChanged += CMYK_ValueChanged;
             // 
             // lblKey
             // 
-            resources.ApplyResources(this.lblKey, "lblKey");
-            this.lblKey.Name = "lblKey";
+            resources.ApplyResources(lblKey, "lblKey");
+            lblKey.Name = "lblKey";
             // 
             // lblYellow
             // 
-            resources.ApplyResources(this.lblYellow, "lblYellow");
-            this.lblYellow.Name = "lblYellow";
+            resources.ApplyResources(lblYellow, "lblYellow");
+            lblYellow.Name = "lblYellow";
             // 
             // lblMagenta
             // 
-            resources.ApplyResources(this.lblMagenta, "lblMagenta");
-            this.lblMagenta.Name = "lblMagenta";
+            resources.ApplyResources(lblMagenta, "lblMagenta");
+            lblMagenta.Name = "lblMagenta";
             // 
             // lblCyan
             // 
-            resources.ApplyResources(this.lblCyan, "lblCyan");
-            this.lblCyan.Name = "lblCyan";
+            resources.ApplyResources(lblCyan, "lblCyan");
+            lblCyan.Name = "lblCyan";
             // 
             // lblHue
             // 
-            resources.ApplyResources(this.lblHue, "lblHue");
-            this.lblHue.Name = "lblHue";
+            resources.ApplyResources(lblHue, "lblHue");
+            lblHue.Name = "lblHue";
             // 
             // lblBrightnessPerc
             // 
-            resources.ApplyResources(this.lblBrightnessPerc, "lblBrightnessPerc");
-            this.lblBrightnessPerc.Name = "lblBrightnessPerc";
+            resources.ApplyResources(lblBrightnessPerc, "lblBrightnessPerc");
+            lblBrightnessPerc.Name = "lblBrightnessPerc";
             // 
             // lblSaturationPerc
             // 
-            resources.ApplyResources(this.lblSaturationPerc, "lblSaturationPerc");
-            this.lblSaturationPerc.Name = "lblSaturationPerc";
+            resources.ApplyResources(lblSaturationPerc, "lblSaturationPerc");
+            lblSaturationPerc.Name = "lblSaturationPerc";
             // 
             // nudBlue
             // 
-            resources.ApplyResources(this.nudBlue, "nudBlue");
-            this.nudBlue.Maximum = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.nudBlue.Name = "nudBlue";
-            this.nudBlue.Value = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.nudBlue.ValueChanged += new System.EventHandler(this.RGB_ValueChanged);
+            resources.ApplyResources(nudBlue, "nudBlue");
+            nudBlue.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
+            nudBlue.Name = "nudBlue";
+            nudBlue.Value = new decimal(new int[] { 255, 0, 0, 0 });
+            nudBlue.ValueChanged += RGB_ValueChanged;
             // 
             // nudGreen
             // 
-            resources.ApplyResources(this.nudGreen, "nudGreen");
-            this.nudGreen.Maximum = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.nudGreen.Name = "nudGreen";
-            this.nudGreen.Value = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.nudGreen.ValueChanged += new System.EventHandler(this.RGB_ValueChanged);
+            resources.ApplyResources(nudGreen, "nudGreen");
+            nudGreen.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
+            nudGreen.Name = "nudGreen";
+            nudGreen.Value = new decimal(new int[] { 255, 0, 0, 0 });
+            nudGreen.ValueChanged += RGB_ValueChanged;
             // 
             // nudRed
             // 
-            resources.ApplyResources(this.nudRed, "nudRed");
-            this.nudRed.Maximum = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.nudRed.Name = "nudRed";
-            this.nudRed.Value = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.nudRed.ValueChanged += new System.EventHandler(this.RGB_ValueChanged);
+            resources.ApplyResources(nudRed, "nudRed");
+            nudRed.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
+            nudRed.Name = "nudRed";
+            nudRed.Value = new decimal(new int[] { 255, 0, 0, 0 });
+            nudRed.ValueChanged += RGB_ValueChanged;
             // 
             // nudBrightness
             // 
-            resources.ApplyResources(this.nudBrightness, "nudBrightness");
-            this.nudBrightness.Name = "nudBrightness";
-            this.nudBrightness.Value = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            this.nudBrightness.ValueChanged += new System.EventHandler(this.HSB_ValueChanged);
+            resources.ApplyResources(nudBrightness, "nudBrightness");
+            nudBrightness.Name = "nudBrightness";
+            nudBrightness.Value = new decimal(new int[] { 100, 0, 0, 0 });
+            nudBrightness.ValueChanged += HSB_ValueChanged;
             // 
             // nudSaturation
             // 
-            resources.ApplyResources(this.nudSaturation, "nudSaturation");
-            this.nudSaturation.Name = "nudSaturation";
-            this.nudSaturation.Value = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            this.nudSaturation.ValueChanged += new System.EventHandler(this.HSB_ValueChanged);
+            resources.ApplyResources(nudSaturation, "nudSaturation");
+            nudSaturation.Name = "nudSaturation";
+            nudSaturation.Value = new decimal(new int[] { 100, 0, 0, 0 });
+            nudSaturation.ValueChanged += HSB_ValueChanged;
             // 
             // nudHue
             // 
-            resources.ApplyResources(this.nudHue, "nudHue");
-            this.nudHue.Maximum = new decimal(new int[] {
-            360,
-            0,
-            0,
-            0});
-            this.nudHue.Name = "nudHue";
-            this.nudHue.Value = new decimal(new int[] {
-            360,
-            0,
-            0,
-            0});
-            this.nudHue.ValueChanged += new System.EventHandler(this.HSB_ValueChanged);
+            resources.ApplyResources(nudHue, "nudHue");
+            nudHue.Maximum = new decimal(new int[] { 360, 0, 0, 0 });
+            nudHue.Name = "nudHue";
+            nudHue.Value = new decimal(new int[] { 360, 0, 0, 0 });
+            nudHue.ValueChanged += HSB_ValueChanged;
             // 
             // rbBlue
             // 
-            resources.ApplyResources(this.rbBlue, "rbBlue");
-            this.rbBlue.Name = "rbBlue";
-            this.rbBlue.UseVisualStyleBackColor = true;
-            this.rbBlue.CheckedChanged += new System.EventHandler(this.rbBlue_CheckedChanged);
+            resources.ApplyResources(rbBlue, "rbBlue");
+            rbBlue.Name = "rbBlue";
+            rbBlue.UseVisualStyleBackColor = true;
+            rbBlue.CheckedChanged += rbBlue_CheckedChanged;
             // 
             // rbGreen
             // 
-            resources.ApplyResources(this.rbGreen, "rbGreen");
-            this.rbGreen.Name = "rbGreen";
-            this.rbGreen.UseVisualStyleBackColor = true;
-            this.rbGreen.CheckedChanged += new System.EventHandler(this.rbGreen_CheckedChanged);
+            resources.ApplyResources(rbGreen, "rbGreen");
+            rbGreen.Name = "rbGreen";
+            rbGreen.UseVisualStyleBackColor = true;
+            rbGreen.CheckedChanged += rbGreen_CheckedChanged;
             // 
             // rbRed
             // 
-            resources.ApplyResources(this.rbRed, "rbRed");
-            this.rbRed.Name = "rbRed";
-            this.rbRed.UseVisualStyleBackColor = true;
-            this.rbRed.CheckedChanged += new System.EventHandler(this.rbRed_CheckedChanged);
+            resources.ApplyResources(rbRed, "rbRed");
+            rbRed.Name = "rbRed";
+            rbRed.UseVisualStyleBackColor = true;
+            rbRed.CheckedChanged += rbRed_CheckedChanged;
             // 
             // rbBrightness
             // 
-            resources.ApplyResources(this.rbBrightness, "rbBrightness");
-            this.rbBrightness.Name = "rbBrightness";
-            this.rbBrightness.UseVisualStyleBackColor = true;
-            this.rbBrightness.CheckedChanged += new System.EventHandler(this.rbBrightness_CheckedChanged);
+            resources.ApplyResources(rbBrightness, "rbBrightness");
+            rbBrightness.Name = "rbBrightness";
+            rbBrightness.UseVisualStyleBackColor = true;
+            rbBrightness.CheckedChanged += rbBrightness_CheckedChanged;
             // 
             // rbSaturation
             // 
-            resources.ApplyResources(this.rbSaturation, "rbSaturation");
-            this.rbSaturation.Name = "rbSaturation";
-            this.rbSaturation.UseVisualStyleBackColor = true;
-            this.rbSaturation.CheckedChanged += new System.EventHandler(this.rbSaturation_CheckedChanged);
+            resources.ApplyResources(rbSaturation, "rbSaturation");
+            rbSaturation.Name = "rbSaturation";
+            rbSaturation.UseVisualStyleBackColor = true;
+            rbSaturation.CheckedChanged += rbSaturation_CheckedChanged;
             // 
             // rbHue
             // 
-            resources.ApplyResources(this.rbHue, "rbHue");
-            this.rbHue.Checked = true;
-            this.rbHue.Name = "rbHue";
-            this.rbHue.TabStop = true;
-            this.rbHue.UseVisualStyleBackColor = true;
-            this.rbHue.CheckedChanged += new System.EventHandler(this.rbHue_CheckedChanged);
+            resources.ApplyResources(rbHue, "rbHue");
+            rbHue.Checked = true;
+            rbHue.Name = "rbHue";
+            rbHue.TabStop = true;
+            rbHue.UseVisualStyleBackColor = true;
+            rbHue.CheckedChanged += rbHue_CheckedChanged;
             // 
             // lblDecimal
             // 
-            resources.ApplyResources(this.lblDecimal, "lblDecimal");
-            this.lblDecimal.Name = "lblDecimal";
+            resources.ApplyResources(lblDecimal, "lblDecimal");
+            lblDecimal.Name = "lblDecimal";
             // 
             // txtDecimal
             // 
-            resources.ApplyResources(this.txtDecimal, "txtDecimal");
-            this.txtDecimal.Name = "txtDecimal";
-            this.txtDecimal.TextChanged += new System.EventHandler(this.txtDecimal_TextChanged);
+            resources.ApplyResources(txtDecimal, "txtDecimal");
+            txtDecimal.Name = "txtDecimal";
+            txtDecimal.TextChanged += txtDecimal_TextChanged;
             // 
             // lblCyanPerc
             // 
-            resources.ApplyResources(this.lblCyanPerc, "lblCyanPerc");
-            this.lblCyanPerc.Name = "lblCyanPerc";
+            resources.ApplyResources(lblCyanPerc, "lblCyanPerc");
+            lblCyanPerc.Name = "lblCyanPerc";
             // 
             // lblMagentaPerc
             // 
-            resources.ApplyResources(this.lblMagentaPerc, "lblMagentaPerc");
-            this.lblMagentaPerc.Name = "lblMagentaPerc";
+            resources.ApplyResources(lblMagentaPerc, "lblMagentaPerc");
+            lblMagentaPerc.Name = "lblMagentaPerc";
             // 
             // lblYellowPerc
             // 
-            resources.ApplyResources(this.lblYellowPerc, "lblYellowPerc");
-            this.lblYellowPerc.Name = "lblYellowPerc";
+            resources.ApplyResources(lblYellowPerc, "lblYellowPerc");
+            lblYellowPerc.Name = "lblYellowPerc";
             // 
             // lblKeyPerc
             // 
-            resources.ApplyResources(this.lblKeyPerc, "lblKeyPerc");
-            this.lblKeyPerc.Name = "lblKeyPerc";
+            resources.ApplyResources(lblKeyPerc, "lblKeyPerc");
+            lblKeyPerc.Name = "lblKeyPerc";
             // 
             // nudAlpha
             // 
-            resources.ApplyResources(this.nudAlpha, "nudAlpha");
-            this.nudAlpha.Maximum = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.nudAlpha.Name = "nudAlpha";
-            this.nudAlpha.Value = new decimal(new int[] {
-            255,
-            0,
-            0,
-            0});
-            this.nudAlpha.ValueChanged += new System.EventHandler(this.RGB_ValueChanged);
+            resources.ApplyResources(nudAlpha, "nudAlpha");
+            nudAlpha.Maximum = new decimal(new int[] { 255, 0, 0, 0 });
+            nudAlpha.Name = "nudAlpha";
+            nudAlpha.Value = new decimal(new int[] { 255, 0, 0, 0 });
+            nudAlpha.ValueChanged += RGB_ValueChanged;
             // 
             // lblAlpha
             // 
-            resources.ApplyResources(this.lblAlpha, "lblAlpha");
-            this.lblAlpha.Name = "lblAlpha";
+            resources.ApplyResources(lblAlpha, "lblAlpha");
+            lblAlpha.Name = "lblAlpha";
             // 
             // ttMain
             // 
-            this.ttMain.AutoPopDelay = 5000;
-            this.ttMain.InitialDelay = 100;
-            this.ttMain.ReshowDelay = 100;
+            ttMain.AutoPopDelay = 5000;
+            ttMain.InitialDelay = 100;
+            ttMain.ReshowDelay = 100;
             // 
             // btnScreenColorPicker
             // 
-            this.btnScreenColorPicker.Image = global::ShareX.HelpersLib.Properties.Resources.pipette;
-            resources.ApplyResources(this.btnScreenColorPicker, "btnScreenColorPicker");
-            this.btnScreenColorPicker.Name = "btnScreenColorPicker";
-            this.ttMain.SetToolTip(this.btnScreenColorPicker, resources.GetString("btnScreenColorPicker.ToolTip"));
-            this.btnScreenColorPicker.UseVisualStyleBackColor = true;
-            this.btnScreenColorPicker.Click += new System.EventHandler(this.btnScreenColorPicker_Click);
+            btnScreenColorPicker.Image = Properties.Resources.pipette;
+            resources.ApplyResources(btnScreenColorPicker, "btnScreenColorPicker");
+            btnScreenColorPicker.Name = "btnScreenColorPicker";
+            ttMain.SetToolTip(btnScreenColorPicker, resources.GetString("btnScreenColorPicker.ToolTip"));
+            btnScreenColorPicker.UseVisualStyleBackColor = true;
+            btnScreenColorPicker.Click += btnScreenColorPicker_Click;
             // 
             // btnClipboardColorPicker
             // 
-            this.btnClipboardColorPicker.Image = global::ShareX.HelpersLib.Properties.Resources.clipboard_block;
-            resources.ApplyResources(this.btnClipboardColorPicker, "btnClipboardColorPicker");
-            this.btnClipboardColorPicker.Name = "btnClipboardColorPicker";
-            this.ttMain.SetToolTip(this.btnClipboardColorPicker, resources.GetString("btnClipboardColorPicker.ToolTip"));
-            this.btnClipboardColorPicker.UseVisualStyleBackColor = true;
-            this.btnClipboardColorPicker.Click += new System.EventHandler(this.btnClipboardColorPicker_Click);
+            btnClipboardColorPicker.Image = Properties.Resources.clipboard_block;
+            resources.ApplyResources(btnClipboardColorPicker, "btnClipboardColorPicker");
+            btnClipboardColorPicker.Name = "btnClipboardColorPicker";
+            ttMain.SetToolTip(btnClipboardColorPicker, resources.GetString("btnClipboardColorPicker.ToolTip"));
+            btnClipboardColorPicker.UseVisualStyleBackColor = true;
+            btnClipboardColorPicker.Click += btnClipboardColorPicker_Click;
             // 
             // cbTransparent
             // 
-            this.cbTransparent.Color = System.Drawing.Color.Transparent;
-            this.cbTransparent.ColorPickerOptions = null;
-            resources.ApplyResources(this.cbTransparent, "cbTransparent");
-            this.cbTransparent.ManualButtonClick = true;
-            this.cbTransparent.Name = "cbTransparent";
-            this.ttMain.SetToolTip(this.cbTransparent, resources.GetString("cbTransparent.ToolTip"));
-            this.cbTransparent.UseVisualStyleBackColor = true;
-            this.cbTransparent.Click += new System.EventHandler(this.cbTransparent_Click);
+            cbTransparent.Color = System.Drawing.Color.Transparent;
+            cbTransparent.ColorPickerOptions = null;
+            resources.ApplyResources(cbTransparent, "cbTransparent");
+            cbTransparent.ManualButtonClick = true;
+            cbTransparent.Name = "cbTransparent";
+            ttMain.SetToolTip(cbTransparent, resources.GetString("cbTransparent.ToolTip"));
+            cbTransparent.UseVisualStyleBackColor = true;
+            cbTransparent.Click += cbTransparent_Click;
             // 
             // cmsCopy
             // 
-            this.cmsCopy.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tsmiCopyAll,
-            this.tsmiCopyRGB,
-            this.tsmiCopyHexadecimal,
-            this.tsmiCopyCMYK,
-            this.tsmiCopyHSB,
-            this.tsmiCopyDecimal,
-            this.tsmiCopyPosition});
-            this.cmsCopy.Name = "cmsCopy";
-            this.cmsCopy.ShowImageMargin = false;
-            resources.ApplyResources(this.cmsCopy, "cmsCopy");
+            cmsCopy.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { tsmiCopyAll, tsmiCopyRGB, tsmiCopyHexadecimal, tsmiCopyCMYK, tsmiCopyHSB, tsmiCopyDecimal, tsmiCopyPosition });
+            cmsCopy.Name = "cmsCopy";
+            cmsCopy.ShowImageMargin = false;
+            resources.ApplyResources(cmsCopy, "cmsCopy");
             // 
             // tsmiCopyAll
             // 
-            this.tsmiCopyAll.Name = "tsmiCopyAll";
-            resources.ApplyResources(this.tsmiCopyAll, "tsmiCopyAll");
-            this.tsmiCopyAll.Click += new System.EventHandler(this.tsmiCopyAll_Click);
+            tsmiCopyAll.Name = "tsmiCopyAll";
+            resources.ApplyResources(tsmiCopyAll, "tsmiCopyAll");
+            tsmiCopyAll.Click += tsmiCopyAll_Click;
             // 
             // tsmiCopyRGB
             // 
-            this.tsmiCopyRGB.Name = "tsmiCopyRGB";
-            resources.ApplyResources(this.tsmiCopyRGB, "tsmiCopyRGB");
-            this.tsmiCopyRGB.Click += new System.EventHandler(this.tsmiCopyRGB_Click);
+            tsmiCopyRGB.Name = "tsmiCopyRGB";
+            resources.ApplyResources(tsmiCopyRGB, "tsmiCopyRGB");
+            tsmiCopyRGB.Click += tsmiCopyRGB_Click;
             // 
             // tsmiCopyHexadecimal
             // 
-            this.tsmiCopyHexadecimal.Name = "tsmiCopyHexadecimal";
-            resources.ApplyResources(this.tsmiCopyHexadecimal, "tsmiCopyHexadecimal");
-            this.tsmiCopyHexadecimal.Click += new System.EventHandler(this.tsmiCopyHexadecimal_Click);
+            tsmiCopyHexadecimal.Name = "tsmiCopyHexadecimal";
+            resources.ApplyResources(tsmiCopyHexadecimal, "tsmiCopyHexadecimal");
+            tsmiCopyHexadecimal.Click += tsmiCopyHexadecimal_Click;
             // 
             // tsmiCopyCMYK
             // 
-            this.tsmiCopyCMYK.Name = "tsmiCopyCMYK";
-            resources.ApplyResources(this.tsmiCopyCMYK, "tsmiCopyCMYK");
-            this.tsmiCopyCMYK.Click += new System.EventHandler(this.tsmiCopyCMYK_Click);
+            tsmiCopyCMYK.Name = "tsmiCopyCMYK";
+            resources.ApplyResources(tsmiCopyCMYK, "tsmiCopyCMYK");
+            tsmiCopyCMYK.Click += tsmiCopyCMYK_Click;
             // 
             // tsmiCopyHSB
             // 
-            this.tsmiCopyHSB.Name = "tsmiCopyHSB";
-            resources.ApplyResources(this.tsmiCopyHSB, "tsmiCopyHSB");
-            this.tsmiCopyHSB.Click += new System.EventHandler(this.tsmiCopyHSB_Click);
+            tsmiCopyHSB.Name = "tsmiCopyHSB";
+            resources.ApplyResources(tsmiCopyHSB, "tsmiCopyHSB");
+            tsmiCopyHSB.Click += tsmiCopyHSB_Click;
             // 
             // tsmiCopyDecimal
             // 
-            this.tsmiCopyDecimal.Name = "tsmiCopyDecimal";
-            resources.ApplyResources(this.tsmiCopyDecimal, "tsmiCopyDecimal");
-            this.tsmiCopyDecimal.Click += new System.EventHandler(this.tsmiCopyDecimal_Click);
+            tsmiCopyDecimal.Name = "tsmiCopyDecimal";
+            resources.ApplyResources(tsmiCopyDecimal, "tsmiCopyDecimal");
+            tsmiCopyDecimal.Click += tsmiCopyDecimal_Click;
             // 
             // tsmiCopyPosition
             // 
-            this.tsmiCopyPosition.Name = "tsmiCopyPosition";
-            resources.ApplyResources(this.tsmiCopyPosition, "tsmiCopyPosition");
-            this.tsmiCopyPosition.Click += new System.EventHandler(this.tsmiCopyPosition_Click);
+            tsmiCopyPosition.Name = "tsmiCopyPosition";
+            resources.ApplyResources(tsmiCopyPosition, "tsmiCopyPosition");
+            tsmiCopyPosition.Click += tsmiCopyPosition_Click;
             // 
             // pCursorPosition
             // 
-            this.pCursorPosition.Controls.Add(this.txtY);
-            this.pCursorPosition.Controls.Add(this.txtX);
-            this.pCursorPosition.Controls.Add(this.lblY);
-            this.pCursorPosition.Controls.Add(this.lblX);
-            this.pCursorPosition.Controls.Add(this.lblCursorPosition);
-            resources.ApplyResources(this.pCursorPosition, "pCursorPosition");
-            this.pCursorPosition.Name = "pCursorPosition";
+            pCursorPosition.Controls.Add(txtY);
+            pCursorPosition.Controls.Add(txtX);
+            pCursorPosition.Controls.Add(lblY);
+            pCursorPosition.Controls.Add(lblX);
+            pCursorPosition.Controls.Add(lblCursorPosition);
+            resources.ApplyResources(pCursorPosition, "pCursorPosition");
+            pCursorPosition.Name = "pCursorPosition";
             // 
             // txtY
             // 
-            resources.ApplyResources(this.txtY, "txtY");
-            this.txtY.Name = "txtY";
-            this.txtY.ReadOnly = true;
+            resources.ApplyResources(txtY, "txtY");
+            txtY.Name = "txtY";
+            txtY.ReadOnly = true;
             // 
             // txtX
             // 
-            resources.ApplyResources(this.txtX, "txtX");
-            this.txtX.Name = "txtX";
-            this.txtX.ReadOnly = true;
+            resources.ApplyResources(txtX, "txtX");
+            txtX.Name = "txtX";
+            txtX.ReadOnly = true;
             // 
             // lblY
             // 
-            resources.ApplyResources(this.lblY, "lblY");
-            this.lblY.Name = "lblY";
+            resources.ApplyResources(lblY, "lblY");
+            lblY.Name = "lblY";
             // 
             // lblX
             // 
-            resources.ApplyResources(this.lblX, "lblX");
-            this.lblX.Name = "lblX";
+            resources.ApplyResources(lblX, "lblX");
+            lblX.Name = "lblX";
             // 
             // lblCursorPosition
             // 
-            resources.ApplyResources(this.lblCursorPosition, "lblCursorPosition");
-            this.lblCursorPosition.Name = "lblCursorPosition";
+            resources.ApplyResources(lblCursorPosition, "lblCursorPosition");
+            lblCursorPosition.Name = "lblCursorPosition";
             // 
             // btnClose
             // 
-            resources.ApplyResources(this.btnClose, "btnClose");
-            this.btnClose.Name = "btnClose";
-            this.btnClose.UseVisualStyleBackColor = true;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            resources.ApplyResources(btnClose, "btnClose");
+            btnClose.Name = "btnClose";
+            btnClose.UseVisualStyleBackColor = true;
+            btnClose.Click += btnClose_Click;
             // 
             // flpColorPalette
             // 
-            resources.ApplyResources(this.flpColorPalette, "flpColorPalette");
-            this.flpColorPalette.Name = "flpColorPalette";
+            resources.ApplyResources(flpColorPalette, "flpColorPalette");
+            flpColorPalette.Name = "flpColorPalette";
             // 
             // rbRecentColors
             // 
-            resources.ApplyResources(this.rbRecentColors, "rbRecentColors");
-            this.rbRecentColors.Checked = true;
-            this.rbRecentColors.Name = "rbRecentColors";
-            this.rbRecentColors.TabStop = true;
-            this.rbRecentColors.UseVisualStyleBackColor = true;
-            this.rbRecentColors.CheckedChanged += new System.EventHandler(this.rbRecentColors_CheckedChanged);
+            resources.ApplyResources(rbRecentColors, "rbRecentColors");
+            rbRecentColors.Checked = true;
+            rbRecentColors.Name = "rbRecentColors";
+            rbRecentColors.TabStop = true;
+            rbRecentColors.UseVisualStyleBackColor = true;
+            rbRecentColors.CheckedChanged += rbRecentColors_CheckedChanged;
             // 
             // rbStandardColors
             // 
-            resources.ApplyResources(this.rbStandardColors, "rbStandardColors");
-            this.rbStandardColors.Name = "rbStandardColors";
-            this.rbStandardColors.UseVisualStyleBackColor = true;
+            resources.ApplyResources(rbStandardColors, "rbStandardColors");
+            rbStandardColors.Name = "rbStandardColors";
+            rbStandardColors.UseVisualStyleBackColor = true;
             // 
             // flpColorPaletteSelection
             // 
-            resources.ApplyResources(this.flpColorPaletteSelection, "flpColorPaletteSelection");
-            this.flpColorPaletteSelection.Controls.Add(this.rbRecentColors);
-            this.flpColorPaletteSelection.Controls.Add(this.rbStandardColors);
-            this.flpColorPaletteSelection.Name = "flpColorPaletteSelection";
+            resources.ApplyResources(flpColorPaletteSelection, "flpColorPaletteSelection");
+            flpColorPaletteSelection.Controls.Add(rbRecentColors);
+            flpColorPaletteSelection.Controls.Add(rbStandardColors);
+            flpColorPaletteSelection.Name = "flpColorPaletteSelection";
             // 
             // lblName
             // 
-            resources.ApplyResources(this.lblName, "lblName");
-            this.lblName.Name = "lblName";
+            resources.ApplyResources(lblName, "lblName");
+            lblName.Name = "lblName";
             // 
             // lblNameValue
             // 
-            resources.ApplyResources(this.lblNameValue, "lblNameValue");
-            this.lblNameValue.Name = "lblNameValue";
+            resources.ApplyResources(lblNameValue, "lblNameValue");
+            lblNameValue.Name = "lblNameValue";
             // 
             // btnClipboardStatus
             // 
-            resources.ApplyResources(this.btnClipboardStatus, "btnClipboardStatus");
-            this.btnClipboardStatus.Image = global::ShareX.HelpersLib.Properties.Resources.tick;
-            this.btnClipboardStatus.Name = "btnClipboardStatus";
-            this.btnClipboardStatus.UseVisualStyleBackColor = true;
+            resources.ApplyResources(btnClipboardStatus, "btnClipboardStatus");
+            btnClipboardStatus.Image = Properties.Resources.tick;
+            btnClipboardStatus.Name = "btnClipboardStatus";
+            btnClipboardStatus.UseVisualStyleBackColor = true;
             // 
             // mbCopy
             // 
-            resources.ApplyResources(this.mbCopy, "mbCopy");
-            this.mbCopy.Menu = this.cmsCopy;
-            this.mbCopy.Name = "mbCopy";
-            this.mbCopy.UseVisualStyleBackColor = true;
+            resources.ApplyResources(mbCopy, "mbCopy");
+            mbCopy.Menu = cmsCopy;
+            mbCopy.Name = "mbCopy";
+            mbCopy.UseVisualStyleBackColor = true;
             // 
             // pbColorPreview
             // 
-            this.pbColorPreview.BackColor = System.Drawing.SystemColors.Window;
-            this.pbColorPreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pbColorPreview.DrawCheckeredBackground = true;
-            resources.ApplyResources(this.pbColorPreview, "pbColorPreview");
-            this.pbColorPreview.Name = "pbColorPreview";
-            this.pbColorPreview.PictureBoxBackColor = System.Drawing.SystemColors.Window;
-            this.pbColorPreview.MouseClick += new System.Windows.Forms.MouseEventHandler(this.pbColorPreview_MouseClick);
+            pbColorPreview.BackColor = System.Drawing.SystemColors.Window;
+            pbColorPreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            pbColorPreview.DrawCheckeredBackground = true;
+            resources.ApplyResources(pbColorPreview, "pbColorPreview");
+            pbColorPreview.Name = "pbColorPreview";
+            pbColorPreview.PictureBoxBackColor = System.Drawing.SystemColors.Window;
+            pbColorPreview.MouseClick += pbColorPreview_MouseClick;
             // 
             // colorPicker
             // 
-            resources.ApplyResources(this.colorPicker, "colorPicker");
-            this.colorPicker.DrawStyle = ShareX.HelpersLib.DrawStyle.Hue;
-            this.colorPicker.Name = "colorPicker";
-            this.colorPicker.ColorChanged += new ShareX.HelpersLib.ColorEventHandler(this.colorPicker_ColorChanged);
+            resources.ApplyResources(colorPicker, "colorPicker");
+            colorPicker.DrawStyle = DrawStyle.Hue;
+            colorPicker.Name = "colorPicker";
+            colorPicker.ColorChanged += colorPicker_ColorChanged;
             // 
             // ColorPickerForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.btnClipboardStatus);
-            this.Controls.Add(this.btnClipboardColorPicker);
-            this.Controls.Add(this.lblName);
-            this.Controls.Add(this.lblNameValue);
-            this.Controls.Add(this.flpColorPalette);
-            this.Controls.Add(this.flpColorPaletteSelection);
-            this.Controls.Add(this.btnScreenColorPicker);
-            this.Controls.Add(this.btnClose);
-            this.Controls.Add(this.pCursorPosition);
-            this.Controls.Add(this.mbCopy);
-            this.Controls.Add(this.cbTransparent);
-            this.Controls.Add(this.nudBlue);
-            this.Controls.Add(this.nudGreen);
-            this.Controls.Add(this.nudRed);
-            this.Controls.Add(this.rbBlue);
-            this.Controls.Add(this.rbGreen);
-            this.Controls.Add(this.rbRed);
-            this.Controls.Add(this.pbColorPreview);
-            this.Controls.Add(this.lblAlpha);
-            this.Controls.Add(this.nudAlpha);
-            this.Controls.Add(this.lblKeyPerc);
-            this.Controls.Add(this.lblYellowPerc);
-            this.Controls.Add(this.lblMagentaPerc);
-            this.Controls.Add(this.lblCyanPerc);
-            this.Controls.Add(this.txtDecimal);
-            this.Controls.Add(this.lblDecimal);
-            this.Controls.Add(this.colorPicker);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.lblOld);
-            this.Controls.Add(this.lblNew);
-            this.Controls.Add(this.txtHex);
-            this.Controls.Add(this.lblHex);
-            this.Controls.Add(this.nudKey);
-            this.Controls.Add(this.nudYellow);
-            this.Controls.Add(this.nudMagenta);
-            this.Controls.Add(this.nudCyan);
-            this.Controls.Add(this.lblKey);
-            this.Controls.Add(this.lblYellow);
-            this.Controls.Add(this.lblMagenta);
-            this.Controls.Add(this.lblCyan);
-            this.Controls.Add(this.lblHue);
-            this.Controls.Add(this.lblBrightnessPerc);
-            this.Controls.Add(this.lblSaturationPerc);
-            this.Controls.Add(this.nudBrightness);
-            this.Controls.Add(this.nudSaturation);
-            this.Controls.Add(this.nudHue);
-            this.Controls.Add(this.rbBrightness);
-            this.Controls.Add(this.rbSaturation);
-            this.Controls.Add(this.rbHue);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "ColorPickerForm";
-            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
-            this.Shown += new System.EventHandler(this.ColorPickerForm_Shown);
-            ((System.ComponentModel.ISupportInitialize)(this.nudKey)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudYellow)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudMagenta)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudCyan)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudBlue)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudGreen)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudRed)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudBrightness)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudSaturation)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudHue)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudAlpha)).EndInit();
-            this.cmsCopy.ResumeLayout(false);
-            this.pCursorPosition.ResumeLayout(false);
-            this.pCursorPosition.PerformLayout();
-            this.flpColorPaletteSelection.ResumeLayout(false);
-            this.flpColorPaletteSelection.PerformLayout();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(btnClipboardStatus);
+            Controls.Add(btnClipboardColorPicker);
+            Controls.Add(lblName);
+            Controls.Add(lblNameValue);
+            Controls.Add(flpColorPalette);
+            Controls.Add(flpColorPaletteSelection);
+            Controls.Add(btnScreenColorPicker);
+            Controls.Add(btnClose);
+            Controls.Add(pCursorPosition);
+            Controls.Add(mbCopy);
+            Controls.Add(cbTransparent);
+            Controls.Add(nudBlue);
+            Controls.Add(nudGreen);
+            Controls.Add(nudRed);
+            Controls.Add(rbBlue);
+            Controls.Add(rbGreen);
+            Controls.Add(rbRed);
+            Controls.Add(pbColorPreview);
+            Controls.Add(lblAlpha);
+            Controls.Add(nudAlpha);
+            Controls.Add(lblKeyPerc);
+            Controls.Add(lblYellowPerc);
+            Controls.Add(lblMagentaPerc);
+            Controls.Add(lblCyanPerc);
+            Controls.Add(txtDecimal);
+            Controls.Add(lblDecimal);
+            Controls.Add(colorPicker);
+            Controls.Add(btnCancel);
+            Controls.Add(btnOK);
+            Controls.Add(lblOld);
+            Controls.Add(lblNew);
+            Controls.Add(txtHex);
+            Controls.Add(lblHex);
+            Controls.Add(nudKey);
+            Controls.Add(nudYellow);
+            Controls.Add(nudMagenta);
+            Controls.Add(nudCyan);
+            Controls.Add(lblKey);
+            Controls.Add(lblYellow);
+            Controls.Add(lblMagenta);
+            Controls.Add(lblCyan);
+            Controls.Add(lblHue);
+            Controls.Add(lblBrightnessPerc);
+            Controls.Add(lblSaturationPerc);
+            Controls.Add(nudBrightness);
+            Controls.Add(nudSaturation);
+            Controls.Add(nudHue);
+            Controls.Add(rbBrightness);
+            Controls.Add(rbSaturation);
+            Controls.Add(rbHue);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "ColorPickerForm";
+            SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
+            Shown += ColorPickerForm_Shown;
+            ((System.ComponentModel.ISupportInitialize)nudKey).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudYellow).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudMagenta).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudCyan).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudBlue).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudGreen).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudRed).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudBrightness).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudSaturation).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudHue).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudAlpha).EndInit();
+            cmsCopy.ResumeLayout(false);
+            pCursorPosition.ResumeLayout(false);
+            pCursorPosition.PerformLayout();
+            flpColorPaletteSelection.ResumeLayout(false);
+            flpColorPaletteSelection.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

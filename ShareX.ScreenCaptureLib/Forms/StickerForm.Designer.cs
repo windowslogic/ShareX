@@ -29,126 +29,117 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(StickerForm));
-            this.tscMain = new System.Windows.Forms.ToolStripContainer();
-            this.ilvStickers = new Manina.Windows.Forms.ImageListView();
-            this.tsMain = new System.Windows.Forms.ToolStrip();
-            this.tslSearch = new System.Windows.Forms.ToolStripLabel();
-            this.tstbSearch = new System.Windows.Forms.ToolStripTextBox();
-            this.tslStickers = new System.Windows.Forms.ToolStripLabel();
-            this.tscbStickers = new System.Windows.Forms.ToolStripComboBox();
-            this.tsbEditStickers = new System.Windows.Forms.ToolStripButton();
-            this.tslSize = new System.Windows.Forms.ToolStripLabel();
-            this.tsnudSize = new ShareX.HelpersLib.ToolStripNumericUpDown();
-            this.tscMain.ContentPanel.SuspendLayout();
-            this.tscMain.TopToolStripPanel.SuspendLayout();
-            this.tscMain.SuspendLayout();
-            this.tsMain.SuspendLayout();
-            this.SuspendLayout();
+            tscMain = new System.Windows.Forms.ToolStripContainer();
+            ilvStickers = new Manina.Windows.Forms.ImageListView();
+            tsMain = new System.Windows.Forms.ToolStrip();
+            tslSearch = new System.Windows.Forms.ToolStripLabel();
+            tstbSearch = new System.Windows.Forms.ToolStripTextBox();
+            tslStickers = new System.Windows.Forms.ToolStripLabel();
+            tscbStickers = new System.Windows.Forms.ToolStripComboBox();
+            tsbEditStickers = new System.Windows.Forms.ToolStripButton();
+            tslSize = new System.Windows.Forms.ToolStripLabel();
+            tsnudSize = new ShareX.HelpersLib.ToolStripNumericUpDown();
+            tscMain.ContentPanel.SuspendLayout();
+            tscMain.TopToolStripPanel.SuspendLayout();
+            tscMain.SuspendLayout();
+            tsMain.SuspendLayout();
+            SuspendLayout();
             // 
             // tscMain
             // 
             // 
             // tscMain.ContentPanel
             // 
-            this.tscMain.ContentPanel.Controls.Add(this.ilvStickers);
-            resources.ApplyResources(this.tscMain.ContentPanel, "tscMain.ContentPanel");
-            resources.ApplyResources(this.tscMain, "tscMain");
-            this.tscMain.Name = "tscMain";
+            tscMain.ContentPanel.Controls.Add(ilvStickers);
+            resources.ApplyResources(tscMain.ContentPanel, "tscMain.ContentPanel");
+            resources.ApplyResources(tscMain, "tscMain");
+            tscMain.Name = "tscMain";
             // 
             // tscMain.TopToolStripPanel
             // 
-            this.tscMain.TopToolStripPanel.Controls.Add(this.tsMain);
+            tscMain.TopToolStripPanel.Controls.Add(tsMain);
             // 
             // ilvStickers
             // 
-            this.ilvStickers.AllowItemReorder = false;
-            this.ilvStickers.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            resources.ApplyResources(this.ilvStickers, "ilvStickers");
-            this.ilvStickers.MultiSelect = false;
-            this.ilvStickers.Name = "ilvStickers";
-            this.ilvStickers.PersistentCacheDirectory = "";
-            this.ilvStickers.PersistentCacheSize = ((long)(100));
-            this.ilvStickers.UseWIC = true;
-            this.ilvStickers.ItemClick += new Manina.Windows.Forms.ItemClickEventHandler(this.ilvStickers_ItemClick);
+            ilvStickers.AllowItemReorder = false;
+            ilvStickers.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            resources.ApplyResources(ilvStickers, "ilvStickers");
+            ilvStickers.MultiSelect = false;
+            ilvStickers.Name = "ilvStickers";
+            ilvStickers.UseWIC = true;
+            ilvStickers.ItemClick += ilvStickers_ItemClick;
             // 
             // tsMain
             // 
-            resources.ApplyResources(this.tsMain, "tsMain");
-            this.tsMain.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden;
-            this.tsMain.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tslSearch,
-            this.tstbSearch,
-            this.tslStickers,
-            this.tscbStickers,
-            this.tsbEditStickers,
-            this.tslSize,
-            this.tsnudSize});
-            this.tsMain.Name = "tsMain";
-            this.tsMain.Stretch = true;
+            resources.ApplyResources(tsMain, "tsMain");
+            tsMain.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden;
+            tsMain.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { tslSearch, tstbSearch, tslStickers, tscbStickers, tsbEditStickers, tslSize, tsnudSize });
+            tsMain.Name = "tsMain";
+            tsMain.Stretch = true;
             // 
             // tslSearch
             // 
-            this.tslSearch.Margin = new System.Windows.Forms.Padding(2, 1, 0, 2);
-            this.tslSearch.Name = "tslSearch";
-            resources.ApplyResources(this.tslSearch, "tslSearch");
+            tslSearch.Margin = new System.Windows.Forms.Padding(2, 1, 0, 2);
+            tslSearch.Name = "tslSearch";
+            resources.ApplyResources(tslSearch, "tslSearch");
             // 
             // tstbSearch
             // 
-            this.tstbSearch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            resources.ApplyResources(this.tstbSearch, "tstbSearch");
-            this.tstbSearch.Name = "tstbSearch";
-            this.tstbSearch.KeyDown += new System.Windows.Forms.KeyEventHandler(this.tstbSearch_KeyDown);
-            this.tstbSearch.KeyUp += new System.Windows.Forms.KeyEventHandler(this.tstbSearch_KeyUp);
-            this.tstbSearch.TextChanged += new System.EventHandler(this.tstbSearch_TextChanged);
+            tstbSearch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            tstbSearch.Name = "tstbSearch";
+            resources.ApplyResources(tstbSearch, "tstbSearch");
+            tstbSearch.KeyDown += tstbSearch_KeyDown;
+            tstbSearch.KeyUp += tstbSearch_KeyUp;
+            tstbSearch.TextChanged += tstbSearch_TextChanged;
             // 
             // tslStickers
             // 
-            this.tslStickers.Margin = new System.Windows.Forms.Padding(2, 1, 0, 2);
-            this.tslStickers.Name = "tslStickers";
-            resources.ApplyResources(this.tslStickers, "tslStickers");
+            tslStickers.Margin = new System.Windows.Forms.Padding(2, 1, 0, 2);
+            tslStickers.Name = "tslStickers";
+            resources.ApplyResources(tslStickers, "tslStickers");
             // 
             // tscbStickers
             // 
-            this.tscbStickers.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            resources.ApplyResources(this.tscbStickers, "tscbStickers");
-            this.tscbStickers.Name = "tscbStickers";
-            this.tscbStickers.SelectedIndexChanged += new System.EventHandler(this.tscbStickers_SelectedIndexChanged);
+            tscbStickers.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            resources.ApplyResources(tscbStickers, "tscbStickers");
+            tscbStickers.Name = "tscbStickers";
+            tscbStickers.SelectedIndexChanged += tscbStickers_SelectedIndexChanged;
             // 
             // tsbEditStickers
             // 
-            this.tsbEditStickers.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.tsbEditStickers.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.gear;
-            resources.ApplyResources(this.tsbEditStickers, "tsbEditStickers");
-            this.tsbEditStickers.Name = "tsbEditStickers";
-            this.tsbEditStickers.Click += new System.EventHandler(this.tsbEditStickers_Click);
+            tsbEditStickers.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            tsbEditStickers.Image = Properties.Resources.gear;
+            resources.ApplyResources(tsbEditStickers, "tsbEditStickers");
+            tsbEditStickers.Name = "tsbEditStickers";
+            tsbEditStickers.Click += tsbEditStickers_Click;
             // 
             // tslSize
             // 
-            this.tslSize.Margin = new System.Windows.Forms.Padding(2, 1, 0, 2);
-            this.tslSize.Name = "tslSize";
-            resources.ApplyResources(this.tslSize, "tslSize");
+            tslSize.Margin = new System.Windows.Forms.Padding(2, 1, 0, 2);
+            tslSize.Name = "tslSize";
+            resources.ApplyResources(tslSize, "tslSize");
             // 
             // tsnudSize
             // 
-            this.tsnudSize.Name = "tsnudSize";
-            resources.ApplyResources(this.tsnudSize, "tsnudSize");
-            this.tsnudSize.ValueChanged += new System.EventHandler(this.tsnudSize_ValueChanged);
+            tsnudSize.Name = "tsnudSize";
+            resources.ApplyResources(tsnudSize, "tsnudSize");
+            tsnudSize.ValueChanged += tsnudSize_ValueChanged;
             // 
             // StickerForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.tscMain);
-            this.Name = "StickerForm";
-            this.Shown += new System.EventHandler(this.StickerForm_Shown);
-            this.tscMain.ContentPanel.ResumeLayout(false);
-            this.tscMain.TopToolStripPanel.ResumeLayout(false);
-            this.tscMain.TopToolStripPanel.PerformLayout();
-            this.tscMain.ResumeLayout(false);
-            this.tscMain.PerformLayout();
-            this.tsMain.ResumeLayout(false);
-            this.tsMain.PerformLayout();
-            this.ResumeLayout(false);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            Controls.Add(tscMain);
+            Name = "StickerForm";
+            Shown += StickerForm_Shown;
+            tscMain.ContentPanel.ResumeLayout(false);
+            tscMain.TopToolStripPanel.ResumeLayout(false);
+            tscMain.TopToolStripPanel.PerformLayout();
+            tscMain.ResumeLayout(false);
+            tscMain.PerformLayout();
+            tsMain.ResumeLayout(false);
+            tsMain.PerformLayout();
+            ResumeLayout(false);
 
         }
 

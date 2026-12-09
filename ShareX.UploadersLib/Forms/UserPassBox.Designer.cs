@@ -29,100 +29,99 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(UserPassBox));
-            this.btnOK = new System.Windows.Forms.Button();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.txtUserName = new System.Windows.Forms.TextBox();
-            this.txtPassword = new System.Windows.Forms.TextBox();
-            this.lblUserName = new System.Windows.Forms.Label();
-            this.lblPassword = new System.Windows.Forms.Label();
-            this.lblFullName = new System.Windows.Forms.Label();
-            this.txtFullName = new System.Windows.Forms.TextBox();
-            this.lblEmail = new System.Windows.Forms.Label();
-            this.txtEmail = new System.Windows.Forms.TextBox();
-            this.SuspendLayout();
+            btnOK = new System.Windows.Forms.Button();
+            btnCancel = new System.Windows.Forms.Button();
+            txtUserName = new System.Windows.Forms.TextBox();
+            txtPassword = new System.Windows.Forms.TextBox();
+            lblUserName = new System.Windows.Forms.Label();
+            lblPassword = new System.Windows.Forms.Label();
+            lblFullName = new System.Windows.Forms.Label();
+            txtFullName = new System.Windows.Forms.TextBox();
+            lblEmail = new System.Windows.Forms.Label();
+            txtEmail = new System.Windows.Forms.TextBox();
+            SuspendLayout();
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseCompatibleTextRendering = true;
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseCompatibleTextRendering = true;
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseCompatibleTextRendering = true;
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseCompatibleTextRendering = true;
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // txtUserName
             // 
-            resources.ApplyResources(this.txtUserName, "txtUserName");
-            this.txtUserName.Name = "txtUserName";
+            resources.ApplyResources(txtUserName, "txtUserName");
+            txtUserName.Name = "txtUserName";
             // 
             // txtPassword
             // 
-            resources.ApplyResources(this.txtPassword, "txtPassword");
-            this.txtPassword.Name = "txtPassword";
-            this.txtPassword.UseSystemPasswordChar = true;
+            resources.ApplyResources(txtPassword, "txtPassword");
+            txtPassword.Name = "txtPassword";
+            txtPassword.UseSystemPasswordChar = true;
             // 
             // lblUserName
             // 
-            resources.ApplyResources(this.lblUserName, "lblUserName");
-            this.lblUserName.Name = "lblUserName";
+            resources.ApplyResources(lblUserName, "lblUserName");
+            lblUserName.Name = "lblUserName";
             // 
             // lblPassword
             // 
-            resources.ApplyResources(this.lblPassword, "lblPassword");
-            this.lblPassword.Name = "lblPassword";
+            resources.ApplyResources(lblPassword, "lblPassword");
+            lblPassword.Name = "lblPassword";
             // 
             // lblFullName
             // 
-            resources.ApplyResources(this.lblFullName, "lblFullName");
-            this.lblFullName.Name = "lblFullName";
+            resources.ApplyResources(lblFullName, "lblFullName");
+            lblFullName.Name = "lblFullName";
             // 
             // txtFullName
             // 
-            resources.ApplyResources(this.txtFullName, "txtFullName");
-            this.txtFullName.Name = "txtFullName";
+            resources.ApplyResources(txtFullName, "txtFullName");
+            txtFullName.Name = "txtFullName";
             // 
             // lblEmail
             // 
-            resources.ApplyResources(this.lblEmail, "lblEmail");
-            this.lblEmail.Name = "lblEmail";
+            resources.ApplyResources(lblEmail, "lblEmail");
+            lblEmail.Name = "lblEmail";
             // 
             // txtEmail
             // 
-            resources.ApplyResources(this.txtEmail, "txtEmail");
-            this.txtEmail.Name = "txtEmail";
+            resources.ApplyResources(txtEmail, "txtEmail");
+            txtEmail.Name = "txtEmail";
             // 
             // UserPassBox
             // 
-            this.AcceptButton = this.btnOK;
+            AcceptButton = btnOK;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.lblEmail);
-            this.Controls.Add(this.txtEmail);
-            this.Controls.Add(this.lblFullName);
-            this.Controls.Add(this.txtFullName);
-            this.Controls.Add(this.lblPassword);
-            this.Controls.Add(this.lblUserName);
-            this.Controls.Add(this.txtPassword);
-            this.Controls.Add(this.txtUserName);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOK);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "UserPassBox";
-            this.TopMost = true;
-            this.Shown += new System.EventHandler(this.InputBox_Shown);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(lblEmail);
+            Controls.Add(txtEmail);
+            Controls.Add(lblFullName);
+            Controls.Add(txtFullName);
+            Controls.Add(lblPassword);
+            Controls.Add(lblUserName);
+            Controls.Add(txtPassword);
+            Controls.Add(txtUserName);
+            Controls.Add(btnCancel);
+            Controls.Add(btnOK);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "UserPassBox";
+            TopMost = true;
+            Shown += InputBox_Shown;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

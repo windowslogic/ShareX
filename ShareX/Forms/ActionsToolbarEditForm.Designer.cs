@@ -28,74 +28,72 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ActionsToolbarEditForm));
-            this.btnRemove = new System.Windows.Forms.Button();
-            this.btnAdd = new ShareX.HelpersLib.MenuButton();
-            this.cmsAction = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.lvActions = new ShareX.HelpersLib.MyListView();
-            this.chAction = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.ilMain = new System.Windows.Forms.ImageList(this.components);
-            this.SuspendLayout();
+            btnRemove = new System.Windows.Forms.Button();
+            btnAdd = new ShareX.HelpersLib.MenuButton();
+            cmsAction = new System.Windows.Forms.ContextMenuStrip(components);
+            lvActions = new ShareX.HelpersLib.MyListView();
+            chAction = new System.Windows.Forms.ColumnHeader();
+            ilMain = new System.Windows.Forms.ImageList(components);
+            SuspendLayout();
             // 
             // btnRemove
             // 
-            resources.ApplyResources(this.btnRemove, "btnRemove");
-            this.btnRemove.Name = "btnRemove";
-            this.btnRemove.UseVisualStyleBackColor = true;
-            this.btnRemove.Click += new System.EventHandler(this.btnRemove_Click);
+            resources.ApplyResources(btnRemove, "btnRemove");
+            btnRemove.Name = "btnRemove";
+            btnRemove.UseVisualStyleBackColor = true;
+            btnRemove.Click += btnRemove_Click;
             // 
             // btnAdd
             // 
-            resources.ApplyResources(this.btnAdd, "btnAdd");
-            this.btnAdd.Menu = this.cmsAction;
-            this.btnAdd.Name = "btnAdd";
-            this.btnAdd.UseVisualStyleBackColor = true;
+            resources.ApplyResources(btnAdd, "btnAdd");
+            btnAdd.Menu = cmsAction;
+            btnAdd.Name = "btnAdd";
+            btnAdd.UseVisualStyleBackColor = true;
             // 
             // cmsAction
             // 
-            this.cmsAction.Name = "cmsAction";
-            resources.ApplyResources(this.cmsAction, "cmsAction");
+            cmsAction.Name = "cmsAction";
+            resources.ApplyResources(cmsAction, "cmsAction");
             // 
             // lvActions
             // 
-            this.lvActions.AllowDrop = true;
-            this.lvActions.AllowItemDrag = true;
-            resources.ApplyResources(this.lvActions, "lvActions");
-            this.lvActions.AutoFillColumn = true;
-            this.lvActions.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.chAction});
-            this.lvActions.FullRowSelect = true;
-            this.lvActions.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
-            this.lvActions.HideSelection = false;
-            this.lvActions.MultiSelect = false;
-            this.lvActions.Name = "lvActions";
-            this.lvActions.SmallImageList = this.ilMain;
-            this.lvActions.UseCompatibleStateImageBehavior = false;
-            this.lvActions.View = System.Windows.Forms.View.Details;
-            this.lvActions.ItemMoved += new ShareX.HelpersLib.MyListView.ListViewItemMovedEventHandler(this.lvActions_ItemMoved);
+            lvActions.AllowDrop = true;
+            lvActions.AllowItemDrag = true;
+            resources.ApplyResources(lvActions, "lvActions");
+            lvActions.AutoFillColumn = true;
+            lvActions.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] { chAction });
+            lvActions.FullRowSelect = true;
+            lvActions.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
+            lvActions.MultiSelect = false;
+            lvActions.Name = "lvActions";
+            lvActions.SmallImageList = ilMain;
+            lvActions.UseCompatibleStateImageBehavior = false;
+            lvActions.View = System.Windows.Forms.View.Details;
+            lvActions.ItemMoved += lvActions_ItemMoved;
             // 
             // chAction
             // 
-            resources.ApplyResources(this.chAction, "chAction");
+            resources.ApplyResources(chAction, "chAction");
             // 
             // ilMain
             // 
-            this.ilMain.ColorDepth = System.Windows.Forms.ColorDepth.Depth32Bit;
-            resources.ApplyResources(this.ilMain, "ilMain");
-            this.ilMain.TransparentColor = System.Drawing.Color.Transparent;
+            ilMain.ColorDepth = System.Windows.Forms.ColorDepth.Depth32Bit;
+            resources.ApplyResources(ilMain, "ilMain");
+            ilMain.TransparentColor = System.Drawing.Color.Transparent;
             // 
             // ActionsToolbarEditForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.lvActions);
-            this.Controls.Add(this.btnAdd);
-            this.Controls.Add(this.btnRemove);
-            this.Name = "ActionsToolbarEditForm";
-            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
-            this.ResumeLayout(false);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(lvActions);
+            Controls.Add(btnAdd);
+            Controls.Add(btnRemove);
+            Name = "ActionsToolbarEditForm";
+            SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
+            ResumeLayout(false);
 
         }
 

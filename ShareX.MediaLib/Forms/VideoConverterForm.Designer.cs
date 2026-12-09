@@ -29,227 +29,215 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(VideoConverterForm));
-            this.lblInputFilePath = new System.Windows.Forms.Label();
-            this.txtInputFilePath = new System.Windows.Forms.TextBox();
-            this.btnInputFilePathBrowse = new System.Windows.Forms.Button();
-            this.txtOutputFolder = new System.Windows.Forms.TextBox();
-            this.lblOutputFolder = new System.Windows.Forms.Label();
-            this.btnOutputFolderBrowse = new System.Windows.Forms.Button();
-            this.lblOutputFileName = new System.Windows.Forms.Label();
-            this.txtOutputFileName = new System.Windows.Forms.TextBox();
-            this.cbVideoEncoder = new System.Windows.Forms.ComboBox();
-            this.lblVideoQuality = new System.Windows.Forms.Label();
-            this.btnEncode = new System.Windows.Forms.Button();
-            this.txtArguments = new System.Windows.Forms.TextBox();
-            this.cbAutoOpenFolder = new System.Windows.Forms.CheckBox();
-            this.pbProgress = new ShareX.HelpersLib.BlackStyleProgressBar();
-            this.cbUseCustomArguments = new System.Windows.Forms.CheckBox();
-            this.lblVideoEncoder = new System.Windows.Forms.Label();
-            this.tbVideoQuality = new System.Windows.Forms.TrackBar();
-            this.lblVideoQualityValue = new System.Windows.Forms.Label();
-            this.lblVideoQualityHigher = new System.Windows.Forms.Label();
-            this.lblVideoQualityLower = new System.Windows.Forms.Label();
-            this.nudVideoQualityBitrate = new System.Windows.Forms.NumericUpDown();
-            this.lblVideoQualityBitrateHint = new System.Windows.Forms.Label();
-            this.cbVideoQualityUseBitrate = new System.Windows.Forms.CheckBox();
-            ((System.ComponentModel.ISupportInitialize)(this.tbVideoQuality)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudVideoQualityBitrate)).BeginInit();
-            this.SuspendLayout();
+            lblInputFilePath = new System.Windows.Forms.Label();
+            txtInputFilePath = new System.Windows.Forms.TextBox();
+            btnInputFilePathBrowse = new System.Windows.Forms.Button();
+            txtOutputFolder = new System.Windows.Forms.TextBox();
+            lblOutputFolder = new System.Windows.Forms.Label();
+            btnOutputFolderBrowse = new System.Windows.Forms.Button();
+            lblOutputFileName = new System.Windows.Forms.Label();
+            txtOutputFileName = new System.Windows.Forms.TextBox();
+            cbVideoEncoder = new System.Windows.Forms.ComboBox();
+            lblVideoQuality = new System.Windows.Forms.Label();
+            btnEncode = new System.Windows.Forms.Button();
+            txtArguments = new System.Windows.Forms.TextBox();
+            cbAutoOpenFolder = new System.Windows.Forms.CheckBox();
+            pbProgress = new ShareX.HelpersLib.BlackStyleProgressBar();
+            cbUseCustomArguments = new System.Windows.Forms.CheckBox();
+            lblVideoEncoder = new System.Windows.Forms.Label();
+            tbVideoQuality = new System.Windows.Forms.TrackBar();
+            lblVideoQualityValue = new System.Windows.Forms.Label();
+            lblVideoQualityHigher = new System.Windows.Forms.Label();
+            lblVideoQualityLower = new System.Windows.Forms.Label();
+            nudVideoQualityBitrate = new System.Windows.Forms.NumericUpDown();
+            lblVideoQualityBitrateHint = new System.Windows.Forms.Label();
+            cbVideoQualityUseBitrate = new System.Windows.Forms.CheckBox();
+            ((System.ComponentModel.ISupportInitialize)tbVideoQuality).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudVideoQualityBitrate).BeginInit();
+            SuspendLayout();
             // 
             // lblInputFilePath
             // 
-            resources.ApplyResources(this.lblInputFilePath, "lblInputFilePath");
-            this.lblInputFilePath.Name = "lblInputFilePath";
+            resources.ApplyResources(lblInputFilePath, "lblInputFilePath");
+            lblInputFilePath.Name = "lblInputFilePath";
             // 
             // txtInputFilePath
             // 
-            resources.ApplyResources(this.txtInputFilePath, "txtInputFilePath");
-            this.txtInputFilePath.Name = "txtInputFilePath";
-            this.txtInputFilePath.TextChanged += new System.EventHandler(this.txtInputFilePath_TextChanged);
+            resources.ApplyResources(txtInputFilePath, "txtInputFilePath");
+            txtInputFilePath.Name = "txtInputFilePath";
+            txtInputFilePath.TextChanged += txtInputFilePath_TextChanged;
             // 
             // btnInputFilePathBrowse
             // 
-            resources.ApplyResources(this.btnInputFilePathBrowse, "btnInputFilePathBrowse");
-            this.btnInputFilePathBrowse.Name = "btnInputFilePathBrowse";
-            this.btnInputFilePathBrowse.UseVisualStyleBackColor = true;
-            this.btnInputFilePathBrowse.Click += new System.EventHandler(this.btnInputFilePathBrowse_Click);
+            resources.ApplyResources(btnInputFilePathBrowse, "btnInputFilePathBrowse");
+            btnInputFilePathBrowse.Name = "btnInputFilePathBrowse";
+            btnInputFilePathBrowse.UseVisualStyleBackColor = true;
+            btnInputFilePathBrowse.Click += btnInputFilePathBrowse_Click;
             // 
             // txtOutputFolder
             // 
-            resources.ApplyResources(this.txtOutputFolder, "txtOutputFolder");
-            this.txtOutputFolder.Name = "txtOutputFolder";
-            this.txtOutputFolder.TextChanged += new System.EventHandler(this.txtOutputFolder_TextChanged);
+            resources.ApplyResources(txtOutputFolder, "txtOutputFolder");
+            txtOutputFolder.Name = "txtOutputFolder";
+            txtOutputFolder.TextChanged += txtOutputFolder_TextChanged;
             // 
             // lblOutputFolder
             // 
-            resources.ApplyResources(this.lblOutputFolder, "lblOutputFolder");
-            this.lblOutputFolder.Name = "lblOutputFolder";
+            resources.ApplyResources(lblOutputFolder, "lblOutputFolder");
+            lblOutputFolder.Name = "lblOutputFolder";
             // 
             // btnOutputFolderBrowse
             // 
-            resources.ApplyResources(this.btnOutputFolderBrowse, "btnOutputFolderBrowse");
-            this.btnOutputFolderBrowse.Name = "btnOutputFolderBrowse";
-            this.btnOutputFolderBrowse.UseVisualStyleBackColor = true;
-            this.btnOutputFolderBrowse.Click += new System.EventHandler(this.btnOutputFolderBrowse_Click);
+            resources.ApplyResources(btnOutputFolderBrowse, "btnOutputFolderBrowse");
+            btnOutputFolderBrowse.Name = "btnOutputFolderBrowse";
+            btnOutputFolderBrowse.UseVisualStyleBackColor = true;
+            btnOutputFolderBrowse.Click += btnOutputFolderBrowse_Click;
             // 
             // lblOutputFileName
             // 
-            resources.ApplyResources(this.lblOutputFileName, "lblOutputFileName");
-            this.lblOutputFileName.Name = "lblOutputFileName";
+            resources.ApplyResources(lblOutputFileName, "lblOutputFileName");
+            lblOutputFileName.Name = "lblOutputFileName";
             // 
             // txtOutputFileName
             // 
-            resources.ApplyResources(this.txtOutputFileName, "txtOutputFileName");
-            this.txtOutputFileName.Name = "txtOutputFileName";
-            this.txtOutputFileName.TextChanged += new System.EventHandler(this.txtOutputFileName_TextChanged);
+            resources.ApplyResources(txtOutputFileName, "txtOutputFileName");
+            txtOutputFileName.Name = "txtOutputFileName";
+            txtOutputFileName.TextChanged += txtOutputFileName_TextChanged;
             // 
             // cbVideoEncoder
             // 
-            this.cbVideoEncoder.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbVideoEncoder.FormattingEnabled = true;
-            resources.ApplyResources(this.cbVideoEncoder, "cbVideoEncoder");
-            this.cbVideoEncoder.Name = "cbVideoEncoder";
-            this.cbVideoEncoder.SelectedIndexChanged += new System.EventHandler(this.cbVideoEncoder_SelectedIndexChanged);
+            cbVideoEncoder.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            cbVideoEncoder.FormattingEnabled = true;
+            resources.ApplyResources(cbVideoEncoder, "cbVideoEncoder");
+            cbVideoEncoder.Name = "cbVideoEncoder";
+            cbVideoEncoder.SelectedIndexChanged += cbVideoEncoder_SelectedIndexChanged;
             // 
             // lblVideoQuality
             // 
-            resources.ApplyResources(this.lblVideoQuality, "lblVideoQuality");
-            this.lblVideoQuality.Name = "lblVideoQuality";
+            resources.ApplyResources(lblVideoQuality, "lblVideoQuality");
+            lblVideoQuality.Name = "lblVideoQuality";
             // 
             // btnEncode
             // 
-            resources.ApplyResources(this.btnEncode, "btnEncode");
-            this.btnEncode.Name = "btnEncode";
-            this.btnEncode.UseVisualStyleBackColor = true;
-            this.btnEncode.Click += new System.EventHandler(this.btnEncode_Click);
+            resources.ApplyResources(btnEncode, "btnEncode");
+            btnEncode.Name = "btnEncode";
+            btnEncode.UseVisualStyleBackColor = true;
+            btnEncode.Click += btnEncode_Click;
             // 
             // txtArguments
             // 
-            resources.ApplyResources(this.txtArguments, "txtArguments");
-            this.txtArguments.Name = "txtArguments";
-            this.txtArguments.TextChanged += new System.EventHandler(this.txtArguments_TextChanged);
+            resources.ApplyResources(txtArguments, "txtArguments");
+            txtArguments.Name = "txtArguments";
+            txtArguments.TextChanged += txtArguments_TextChanged;
             // 
             // cbAutoOpenFolder
             // 
-            resources.ApplyResources(this.cbAutoOpenFolder, "cbAutoOpenFolder");
-            this.cbAutoOpenFolder.Name = "cbAutoOpenFolder";
-            this.cbAutoOpenFolder.UseVisualStyleBackColor = true;
-            this.cbAutoOpenFolder.CheckedChanged += new System.EventHandler(this.cbAutoOpenFolder_CheckedChanged);
+            resources.ApplyResources(cbAutoOpenFolder, "cbAutoOpenFolder");
+            cbAutoOpenFolder.Name = "cbAutoOpenFolder";
+            cbAutoOpenFolder.UseVisualStyleBackColor = true;
+            cbAutoOpenFolder.CheckedChanged += cbAutoOpenFolder_CheckedChanged;
             // 
             // pbProgress
             // 
-            resources.ApplyResources(this.pbProgress, "pbProgress");
-            this.pbProgress.ForeColor = System.Drawing.Color.White;
-            this.pbProgress.Name = "pbProgress";
-            this.pbProgress.ShowPercentageText = true;
+            resources.ApplyResources(pbProgress, "pbProgress");
+            pbProgress.ForeColor = System.Drawing.Color.White;
+            pbProgress.Name = "pbProgress";
+            pbProgress.ShowPercentageText = true;
             // 
             // cbUseCustomArguments
             // 
-            resources.ApplyResources(this.cbUseCustomArguments, "cbUseCustomArguments");
-            this.cbUseCustomArguments.Name = "cbUseCustomArguments";
-            this.cbUseCustomArguments.UseVisualStyleBackColor = true;
-            this.cbUseCustomArguments.CheckedChanged += new System.EventHandler(this.cbUseCustomArguments_CheckedChanged);
+            resources.ApplyResources(cbUseCustomArguments, "cbUseCustomArguments");
+            cbUseCustomArguments.Name = "cbUseCustomArguments";
+            cbUseCustomArguments.UseVisualStyleBackColor = true;
+            cbUseCustomArguments.CheckedChanged += cbUseCustomArguments_CheckedChanged;
             // 
             // lblVideoEncoder
             // 
-            resources.ApplyResources(this.lblVideoEncoder, "lblVideoEncoder");
-            this.lblVideoEncoder.Name = "lblVideoEncoder";
+            resources.ApplyResources(lblVideoEncoder, "lblVideoEncoder");
+            lblVideoEncoder.Name = "lblVideoEncoder";
             // 
             // tbVideoQuality
             // 
-            resources.ApplyResources(this.tbVideoQuality, "tbVideoQuality");
-            this.tbVideoQuality.BackColor = System.Drawing.SystemColors.Window;
-            this.tbVideoQuality.Name = "tbVideoQuality";
-            this.tbVideoQuality.TickStyle = System.Windows.Forms.TickStyle.None;
-            this.tbVideoQuality.ValueChanged += new System.EventHandler(this.tbVideoQuality_ValueChanged);
+            resources.ApplyResources(tbVideoQuality, "tbVideoQuality");
+            tbVideoQuality.BackColor = System.Drawing.SystemColors.Window;
+            tbVideoQuality.Name = "tbVideoQuality";
+            tbVideoQuality.TickStyle = System.Windows.Forms.TickStyle.None;
+            tbVideoQuality.ValueChanged += tbVideoQuality_ValueChanged;
             // 
             // lblVideoQualityValue
             // 
-            resources.ApplyResources(this.lblVideoQualityValue, "lblVideoQualityValue");
-            this.lblVideoQualityValue.Name = "lblVideoQualityValue";
+            resources.ApplyResources(lblVideoQualityValue, "lblVideoQualityValue");
+            lblVideoQualityValue.Name = "lblVideoQualityValue";
             // 
             // lblVideoQualityHigher
             // 
-            resources.ApplyResources(this.lblVideoQualityHigher, "lblVideoQualityHigher");
-            this.lblVideoQualityHigher.Name = "lblVideoQualityHigher";
+            resources.ApplyResources(lblVideoQualityHigher, "lblVideoQualityHigher");
+            lblVideoQualityHigher.Name = "lblVideoQualityHigher";
             // 
             // lblVideoQualityLower
             // 
-            resources.ApplyResources(this.lblVideoQualityLower, "lblVideoQualityLower");
-            this.lblVideoQualityLower.Name = "lblVideoQualityLower";
+            resources.ApplyResources(lblVideoQualityLower, "lblVideoQualityLower");
+            lblVideoQualityLower.Name = "lblVideoQualityLower";
             // 
             // nudVideoQualityBitrate
             // 
-            resources.ApplyResources(this.nudVideoQualityBitrate, "nudVideoQualityBitrate");
-            this.nudVideoQualityBitrate.Maximum = new decimal(new int[] {
-            100000,
-            0,
-            0,
-            0});
-            this.nudVideoQualityBitrate.Minimum = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            this.nudVideoQualityBitrate.Name = "nudVideoQualityBitrate";
-            this.nudVideoQualityBitrate.Value = new decimal(new int[] {
-            3000,
-            0,
-            0,
-            0});
-            this.nudVideoQualityBitrate.ValueChanged += new System.EventHandler(this.nudVideoQualityBitrate_ValueChanged);
+            resources.ApplyResources(nudVideoQualityBitrate, "nudVideoQualityBitrate");
+            nudVideoQualityBitrate.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
+            nudVideoQualityBitrate.Minimum = new decimal(new int[] { 100, 0, 0, 0 });
+            nudVideoQualityBitrate.Name = "nudVideoQualityBitrate";
+            nudVideoQualityBitrate.Value = new decimal(new int[] { 3000, 0, 0, 0 });
+            nudVideoQualityBitrate.ValueChanged += nudVideoQualityBitrate_ValueChanged;
             // 
             // lblVideoQualityBitrateHint
             // 
-            resources.ApplyResources(this.lblVideoQualityBitrateHint, "lblVideoQualityBitrateHint");
-            this.lblVideoQualityBitrateHint.Name = "lblVideoQualityBitrateHint";
+            resources.ApplyResources(lblVideoQualityBitrateHint, "lblVideoQualityBitrateHint");
+            lblVideoQualityBitrateHint.Name = "lblVideoQualityBitrateHint";
             // 
             // cbVideoQualityUseBitrate
             // 
-            resources.ApplyResources(this.cbVideoQualityUseBitrate, "cbVideoQualityUseBitrate");
-            this.cbVideoQualityUseBitrate.Name = "cbVideoQualityUseBitrate";
-            this.cbVideoQualityUseBitrate.UseVisualStyleBackColor = true;
-            this.cbVideoQualityUseBitrate.CheckedChanged += new System.EventHandler(this.cbVideoQualityUseBitrate_CheckedChanged);
+            resources.ApplyResources(cbVideoQualityUseBitrate, "cbVideoQualityUseBitrate");
+            cbVideoQualityUseBitrate.Name = "cbVideoQualityUseBitrate";
+            cbVideoQualityUseBitrate.UseVisualStyleBackColor = true;
+            cbVideoQualityUseBitrate.CheckedChanged += cbVideoQualityUseBitrate_CheckedChanged;
             // 
             // VideoConverterForm
             // 
-            this.AllowDrop = true;
+            AllowDrop = true;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.cbVideoQualityUseBitrate);
-            this.Controls.Add(this.lblVideoQualityBitrateHint);
-            this.Controls.Add(this.nudVideoQualityBitrate);
-            this.Controls.Add(this.lblVideoEncoder);
-            this.Controls.Add(this.lblVideoQualityValue);
-            this.Controls.Add(this.cbUseCustomArguments);
-            this.Controls.Add(this.cbAutoOpenFolder);
-            this.Controls.Add(this.lblVideoQualityHigher);
-            this.Controls.Add(this.lblVideoQualityLower);
-            this.Controls.Add(this.txtOutputFileName);
-            this.Controls.Add(this.lblOutputFileName);
-            this.Controls.Add(this.tbVideoQuality);
-            this.Controls.Add(this.btnOutputFolderBrowse);
-            this.Controls.Add(this.cbVideoEncoder);
-            this.Controls.Add(this.lblOutputFolder);
-            this.Controls.Add(this.lblVideoQuality);
-            this.Controls.Add(this.txtOutputFolder);
-            this.Controls.Add(this.btnInputFilePathBrowse);
-            this.Controls.Add(this.txtInputFilePath);
-            this.Controls.Add(this.lblInputFilePath);
-            this.Controls.Add(this.btnEncode);
-            this.Controls.Add(this.pbProgress);
-            this.Controls.Add(this.txtArguments);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "VideoConverterForm";
-            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.VideoConverterForm_FormClosing);
-            this.DragDrop += new System.Windows.Forms.DragEventHandler(this.VideoConverterForm_DragDrop);
-            this.DragEnter += new System.Windows.Forms.DragEventHandler(this.VideoConverterForm_DragEnter);
-            ((System.ComponentModel.ISupportInitialize)(this.tbVideoQuality)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudVideoQualityBitrate)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(cbVideoQualityUseBitrate);
+            Controls.Add(lblVideoQualityBitrateHint);
+            Controls.Add(nudVideoQualityBitrate);
+            Controls.Add(lblVideoEncoder);
+            Controls.Add(lblVideoQualityValue);
+            Controls.Add(cbUseCustomArguments);
+            Controls.Add(cbAutoOpenFolder);
+            Controls.Add(lblVideoQualityHigher);
+            Controls.Add(lblVideoQualityLower);
+            Controls.Add(txtOutputFileName);
+            Controls.Add(lblOutputFileName);
+            Controls.Add(tbVideoQuality);
+            Controls.Add(btnOutputFolderBrowse);
+            Controls.Add(cbVideoEncoder);
+            Controls.Add(lblOutputFolder);
+            Controls.Add(lblVideoQuality);
+            Controls.Add(txtOutputFolder);
+            Controls.Add(btnInputFilePathBrowse);
+            Controls.Add(txtInputFilePath);
+            Controls.Add(lblInputFilePath);
+            Controls.Add(btnEncode);
+            Controls.Add(pbProgress);
+            Controls.Add(txtArguments);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "VideoConverterForm";
+            FormClosing += VideoConverterForm_FormClosing;
+            DragDrop += VideoConverterForm_DragDrop;
+            DragEnter += VideoConverterForm_DragEnter;
+            ((System.ComponentModel.ISupportInitialize)tbVideoQuality).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudVideoQualityBitrate).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

@@ -1487,7 +1487,7 @@
     <value>5, 504</value>
   </data>
   <data name="lblResultThumbnailURL.Size" type="System.Drawing.Size, System.Drawing">
-    <value>92, 15</value>
+    <value>91, 15</value>
   </data>
   <data name="lblResultThumbnailURL.TabIndex" type="System.Int32, mscorlib">
     <value>17</value>
@@ -1832,7 +1832,7 @@
     <value>CenterScreen</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>ShareX - Custom uploader settings</value>
+    <value>ShareX - Custom Uploader Settings</value>
   </data>
   <data name="&gt;&gt;tsmiCustomUploaderGuide.Name" xml:space="preserve">
     <value>tsmiCustomUploaderGuide</value>

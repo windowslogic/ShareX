@@ -29,94 +29,92 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(QuickTaskMenuEditorForm));
-            this.lvPresets = new ShareX.HelpersLib.MyListView();
-            this.chName = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.btnAdd = new System.Windows.Forms.Button();
-            this.btnEdit = new System.Windows.Forms.Button();
-            this.btnRemove = new System.Windows.Forms.Button();
-            this.btnReset = new System.Windows.Forms.Button();
-            this.btnClose = new System.Windows.Forms.Button();
-            this.lblTip = new System.Windows.Forms.Label();
-            this.SuspendLayout();
+            lvPresets = new ShareX.HelpersLib.MyListView();
+            chName = new System.Windows.Forms.ColumnHeader();
+            btnAdd = new System.Windows.Forms.Button();
+            btnEdit = new System.Windows.Forms.Button();
+            btnRemove = new System.Windows.Forms.Button();
+            btnReset = new System.Windows.Forms.Button();
+            btnClose = new System.Windows.Forms.Button();
+            lblTip = new System.Windows.Forms.Label();
+            SuspendLayout();
             // 
             // lvPresets
             // 
-            this.lvPresets.AllowDrop = true;
-            this.lvPresets.AllowItemDrag = true;
-            resources.ApplyResources(this.lvPresets, "lvPresets");
-            this.lvPresets.AutoFillColumn = true;
-            this.lvPresets.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.chName});
-            this.lvPresets.FullRowSelect = true;
-            this.lvPresets.GridLines = true;
-            this.lvPresets.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
-            this.lvPresets.HideSelection = false;
-            this.lvPresets.Name = "lvPresets";
-            this.lvPresets.UseCompatibleStateImageBehavior = false;
-            this.lvPresets.View = System.Windows.Forms.View.Details;
-            this.lvPresets.ItemMoved += new ShareX.HelpersLib.MyListView.ListViewItemMovedEventHandler(this.lvPresets_ItemMoved);
-            this.lvPresets.MouseDoubleClick += new System.Windows.Forms.MouseEventHandler(this.lvPresets_MouseDoubleClick);
+            lvPresets.AllowDrop = true;
+            lvPresets.AllowItemDrag = true;
+            resources.ApplyResources(lvPresets, "lvPresets");
+            lvPresets.AutoFillColumn = true;
+            lvPresets.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] { chName });
+            lvPresets.FullRowSelect = true;
+            lvPresets.GridLines = true;
+            lvPresets.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
+            lvPresets.Name = "lvPresets";
+            lvPresets.UseCompatibleStateImageBehavior = false;
+            lvPresets.View = System.Windows.Forms.View.Details;
+            lvPresets.ItemMoved += lvPresets_ItemMoved;
+            lvPresets.MouseDoubleClick += lvPresets_MouseDoubleClick;
             // 
             // chName
             // 
-            resources.ApplyResources(this.chName, "chName");
+            resources.ApplyResources(chName, "chName");
             // 
             // btnAdd
             // 
-            resources.ApplyResources(this.btnAdd, "btnAdd");
-            this.btnAdd.Name = "btnAdd";
-            this.btnAdd.UseVisualStyleBackColor = true;
-            this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
+            resources.ApplyResources(btnAdd, "btnAdd");
+            btnAdd.Name = "btnAdd";
+            btnAdd.UseVisualStyleBackColor = true;
+            btnAdd.Click += btnAdd_Click;
             // 
             // btnEdit
             // 
-            resources.ApplyResources(this.btnEdit, "btnEdit");
-            this.btnEdit.Name = "btnEdit";
-            this.btnEdit.UseVisualStyleBackColor = true;
-            this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
+            resources.ApplyResources(btnEdit, "btnEdit");
+            btnEdit.Name = "btnEdit";
+            btnEdit.UseVisualStyleBackColor = true;
+            btnEdit.Click += btnEdit_Click;
             // 
             // btnRemove
             // 
-            resources.ApplyResources(this.btnRemove, "btnRemove");
-            this.btnRemove.Name = "btnRemove";
-            this.btnRemove.UseVisualStyleBackColor = true;
-            this.btnRemove.Click += new System.EventHandler(this.btnRemove_Click);
+            resources.ApplyResources(btnRemove, "btnRemove");
+            btnRemove.Name = "btnRemove";
+            btnRemove.UseVisualStyleBackColor = true;
+            btnRemove.Click += btnRemove_Click;
             // 
             // btnReset
             // 
-            resources.ApplyResources(this.btnReset, "btnReset");
-            this.btnReset.Name = "btnReset";
-            this.btnReset.UseVisualStyleBackColor = true;
-            this.btnReset.Click += new System.EventHandler(this.btnReset_Click);
+            resources.ApplyResources(btnReset, "btnReset");
+            btnReset.Name = "btnReset";
+            btnReset.UseVisualStyleBackColor = true;
+            btnReset.Click += btnReset_Click;
             // 
             // btnClose
             // 
-            resources.ApplyResources(this.btnClose, "btnClose");
-            this.btnClose.Name = "btnClose";
-            this.btnClose.UseVisualStyleBackColor = true;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            resources.ApplyResources(btnClose, "btnClose");
+            btnClose.Name = "btnClose";
+            btnClose.UseVisualStyleBackColor = true;
+            btnClose.Click += btnClose_Click;
             // 
             // lblTip
             // 
-            resources.ApplyResources(this.lblTip, "lblTip");
-            this.lblTip.Name = "lblTip";
+            resources.ApplyResources(lblTip, "lblTip");
+            lblTip.Name = "lblTip";
             // 
             // QuickTaskMenuEditorForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.lblTip);
-            this.Controls.Add(this.btnClose);
-            this.Controls.Add(this.btnReset);
-            this.Controls.Add(this.btnRemove);
-            this.Controls.Add(this.btnEdit);
-            this.Controls.Add(this.btnAdd);
-            this.Controls.Add(this.lvPresets);
-            this.Name = "QuickTaskMenuEditorForm";
-            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(lblTip);
+            Controls.Add(btnClose);
+            Controls.Add(btnReset);
+            Controls.Add(btnRemove);
+            Controls.Add(btnEdit);
+            Controls.Add(btnAdd);
+            Controls.Add(lvPresets);
+            Name = "QuickTaskMenuEditorForm";
+            SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

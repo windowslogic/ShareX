@@ -29,153 +29,121 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CanvasSizeForm));
-            this.nudLeft = new System.Windows.Forms.NumericUpDown();
-            this.lblLeft = new System.Windows.Forms.Label();
-            this.lblRight = new System.Windows.Forms.Label();
-            this.nudRight = new System.Windows.Forms.NumericUpDown();
-            this.lblTop = new System.Windows.Forms.Label();
-            this.nudTop = new System.Windows.Forms.NumericUpDown();
-            this.lblBottom = new System.Windows.Forms.Label();
-            this.nudBottom = new System.Windows.Forms.NumericUpDown();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.cbtnCanvasColor = new ShareX.HelpersLib.ColorButton();
-            ((System.ComponentModel.ISupportInitialize)(this.nudLeft)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudRight)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudTop)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudBottom)).BeginInit();
-            this.SuspendLayout();
+            nudLeft = new System.Windows.Forms.NumericUpDown();
+            lblLeft = new System.Windows.Forms.Label();
+            lblRight = new System.Windows.Forms.Label();
+            nudRight = new System.Windows.Forms.NumericUpDown();
+            lblTop = new System.Windows.Forms.Label();
+            nudTop = new System.Windows.Forms.NumericUpDown();
+            lblBottom = new System.Windows.Forms.Label();
+            nudBottom = new System.Windows.Forms.NumericUpDown();
+            btnOK = new System.Windows.Forms.Button();
+            btnCancel = new System.Windows.Forms.Button();
+            cbtnCanvasColor = new ShareX.HelpersLib.ColorButton();
+            ((System.ComponentModel.ISupportInitialize)nudLeft).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudRight).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudTop).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudBottom).BeginInit();
+            SuspendLayout();
             // 
             // nudLeft
             // 
-            resources.ApplyResources(this.nudLeft, "nudLeft");
-            this.nudLeft.Maximum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            0});
-            this.nudLeft.Minimum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            -2147483648});
-            this.nudLeft.Name = "nudLeft";
+            resources.ApplyResources(nudLeft, "nudLeft");
+            nudLeft.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            nudLeft.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
+            nudLeft.Name = "nudLeft";
             // 
             // lblLeft
             // 
-            resources.ApplyResources(this.lblLeft, "lblLeft");
-            this.lblLeft.Name = "lblLeft";
+            resources.ApplyResources(lblLeft, "lblLeft");
+            lblLeft.Name = "lblLeft";
             // 
             // lblRight
             // 
-            resources.ApplyResources(this.lblRight, "lblRight");
-            this.lblRight.Name = "lblRight";
+            resources.ApplyResources(lblRight, "lblRight");
+            lblRight.Name = "lblRight";
             // 
             // nudRight
             // 
-            resources.ApplyResources(this.nudRight, "nudRight");
-            this.nudRight.Maximum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            0});
-            this.nudRight.Minimum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            -2147483648});
-            this.nudRight.Name = "nudRight";
+            resources.ApplyResources(nudRight, "nudRight");
+            nudRight.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            nudRight.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
+            nudRight.Name = "nudRight";
             // 
             // lblTop
             // 
-            resources.ApplyResources(this.lblTop, "lblTop");
-            this.lblTop.Name = "lblTop";
+            resources.ApplyResources(lblTop, "lblTop");
+            lblTop.Name = "lblTop";
             // 
             // nudTop
             // 
-            resources.ApplyResources(this.nudTop, "nudTop");
-            this.nudTop.Maximum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            0});
-            this.nudTop.Minimum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            -2147483648});
-            this.nudTop.Name = "nudTop";
+            resources.ApplyResources(nudTop, "nudTop");
+            nudTop.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            nudTop.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
+            nudTop.Name = "nudTop";
             // 
             // lblBottom
             // 
-            resources.ApplyResources(this.lblBottom, "lblBottom");
-            this.lblBottom.Name = "lblBottom";
+            resources.ApplyResources(lblBottom, "lblBottom");
+            lblBottom.Name = "lblBottom";
             // 
             // nudBottom
             // 
-            resources.ApplyResources(this.nudBottom, "nudBottom");
-            this.nudBottom.Maximum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            0});
-            this.nudBottom.Minimum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            -2147483648});
-            this.nudBottom.Name = "nudBottom";
+            resources.ApplyResources(nudBottom, "nudBottom");
+            nudBottom.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            nudBottom.Minimum = new decimal(new int[] { 10000, 0, 0, int.MinValue });
+            nudBottom.Name = "nudBottom";
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // cbtnCanvasColor
             // 
-            this.cbtnCanvasColor.Color = System.Drawing.Color.Transparent;
-            this.cbtnCanvasColor.ColorPickerOptions = null;
-            resources.ApplyResources(this.cbtnCanvasColor, "cbtnCanvasColor");
-            this.cbtnCanvasColor.Name = "cbtnCanvasColor";
-            this.cbtnCanvasColor.UseVisualStyleBackColor = true;
+            cbtnCanvasColor.Color = System.Drawing.Color.Transparent;
+            cbtnCanvasColor.ColorPickerOptions = null;
+            resources.ApplyResources(cbtnCanvasColor, "cbtnCanvasColor");
+            cbtnCanvasColor.Name = "cbtnCanvasColor";
+            cbtnCanvasColor.UseVisualStyleBackColor = true;
             // 
             // CanvasSizeForm
             // 
-            this.AcceptButton = this.btnOK;
+            AcceptButton = btnOK;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.cbtnCanvasColor);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.lblBottom);
-            this.Controls.Add(this.nudBottom);
-            this.Controls.Add(this.lblTop);
-            this.Controls.Add(this.nudTop);
-            this.Controls.Add(this.lblRight);
-            this.Controls.Add(this.nudRight);
-            this.Controls.Add(this.lblLeft);
-            this.Controls.Add(this.nudLeft);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "CanvasSizeForm";
-            this.Shown += new System.EventHandler(this.CanvasSizeForm_Shown);
-            ((System.ComponentModel.ISupportInitialize)(this.nudLeft)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudRight)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudTop)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudBottom)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(cbtnCanvasColor);
+            Controls.Add(btnCancel);
+            Controls.Add(btnOK);
+            Controls.Add(lblBottom);
+            Controls.Add(nudBottom);
+            Controls.Add(lblTop);
+            Controls.Add(nudTop);
+            Controls.Add(lblRight);
+            Controls.Add(nudRight);
+            Controls.Add(lblLeft);
+            Controls.Add(nudLeft);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "CanvasSizeForm";
+            Shown += CanvasSizeForm_Shown;
+            ((System.ComponentModel.ISupportInitialize)nudLeft).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudRight).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudTop).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudBottom).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

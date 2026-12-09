@@ -29,146 +29,129 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ImageSplitterForm));
-            this.lblImageFilePath = new System.Windows.Forms.Label();
-            this.lblRowCount = new System.Windows.Forms.Label();
-            this.lblColumnCount = new System.Windows.Forms.Label();
-            this.nudRowCount = new System.Windows.Forms.NumericUpDown();
-            this.nudColumnCount = new System.Windows.Forms.NumericUpDown();
-            this.txtImageFilePath = new System.Windows.Forms.TextBox();
-            this.lblOutputFolder = new System.Windows.Forms.Label();
-            this.txtOutputFolder = new System.Windows.Forms.TextBox();
-            this.btnImageFilePathBrowse = new System.Windows.Forms.Button();
-            this.btnOutputFolderBrowse = new System.Windows.Forms.Button();
-            this.btnSplitImage = new System.Windows.Forms.Button();
-            this.btnCopyChatEmoji = new System.Windows.Forms.Button();
-            this.lblColumnRow = new System.Windows.Forms.Label();
-            ((System.ComponentModel.ISupportInitialize)(this.nudRowCount)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudColumnCount)).BeginInit();
-            this.SuspendLayout();
+            lblImageFilePath = new System.Windows.Forms.Label();
+            lblRowCount = new System.Windows.Forms.Label();
+            lblColumnCount = new System.Windows.Forms.Label();
+            nudRowCount = new System.Windows.Forms.NumericUpDown();
+            nudColumnCount = new System.Windows.Forms.NumericUpDown();
+            txtImageFilePath = new System.Windows.Forms.TextBox();
+            lblOutputFolder = new System.Windows.Forms.Label();
+            txtOutputFolder = new System.Windows.Forms.TextBox();
+            btnImageFilePathBrowse = new System.Windows.Forms.Button();
+            btnOutputFolderBrowse = new System.Windows.Forms.Button();
+            btnSplitImage = new System.Windows.Forms.Button();
+            btnCopyChatEmoji = new System.Windows.Forms.Button();
+            lblColumnRow = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)nudRowCount).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudColumnCount).BeginInit();
+            SuspendLayout();
             // 
             // lblImageFilePath
             // 
-            resources.ApplyResources(this.lblImageFilePath, "lblImageFilePath");
-            this.lblImageFilePath.Name = "lblImageFilePath";
+            resources.ApplyResources(lblImageFilePath, "lblImageFilePath");
+            lblImageFilePath.Name = "lblImageFilePath";
             // 
             // lblRowCount
             // 
-            resources.ApplyResources(this.lblRowCount, "lblRowCount");
-            this.lblRowCount.Name = "lblRowCount";
+            resources.ApplyResources(lblRowCount, "lblRowCount");
+            lblRowCount.Name = "lblRowCount";
             // 
             // lblColumnCount
             // 
-            resources.ApplyResources(this.lblColumnCount, "lblColumnCount");
-            this.lblColumnCount.Name = "lblColumnCount";
+            resources.ApplyResources(lblColumnCount, "lblColumnCount");
+            lblColumnCount.Name = "lblColumnCount";
             // 
             // nudRowCount
             // 
-            resources.ApplyResources(this.nudRowCount, "nudRowCount");
-            this.nudRowCount.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudRowCount.Name = "nudRowCount";
-            this.nudRowCount.Value = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudRowCount.ValueChanged += new System.EventHandler(this.nudRowCount_ValueChanged);
+            resources.ApplyResources(nudRowCount, "nudRowCount");
+            nudRowCount.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudRowCount.Name = "nudRowCount";
+            nudRowCount.Value = new decimal(new int[] { 1, 0, 0, 0 });
+            nudRowCount.ValueChanged += nudRowCount_ValueChanged;
             // 
             // nudColumnCount
             // 
-            resources.ApplyResources(this.nudColumnCount, "nudColumnCount");
-            this.nudColumnCount.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudColumnCount.Name = "nudColumnCount";
-            this.nudColumnCount.Value = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudColumnCount.ValueChanged += new System.EventHandler(this.nudColumnCount_ValueChanged);
+            resources.ApplyResources(nudColumnCount, "nudColumnCount");
+            nudColumnCount.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudColumnCount.Name = "nudColumnCount";
+            nudColumnCount.Value = new decimal(new int[] { 1, 0, 0, 0 });
+            nudColumnCount.ValueChanged += nudColumnCount_ValueChanged;
             // 
             // txtImageFilePath
             // 
-            resources.ApplyResources(this.txtImageFilePath, "txtImageFilePath");
-            this.txtImageFilePath.Name = "txtImageFilePath";
-            this.txtImageFilePath.TextChanged += new System.EventHandler(this.txtImageFilePath_TextChanged);
+            resources.ApplyResources(txtImageFilePath, "txtImageFilePath");
+            txtImageFilePath.Name = "txtImageFilePath";
+            txtImageFilePath.TextChanged += txtImageFilePath_TextChanged;
             // 
             // lblOutputFolder
             // 
-            resources.ApplyResources(this.lblOutputFolder, "lblOutputFolder");
-            this.lblOutputFolder.Name = "lblOutputFolder";
+            resources.ApplyResources(lblOutputFolder, "lblOutputFolder");
+            lblOutputFolder.Name = "lblOutputFolder";
             // 
             // txtOutputFolder
             // 
-            resources.ApplyResources(this.txtOutputFolder, "txtOutputFolder");
-            this.txtOutputFolder.Name = "txtOutputFolder";
-            this.txtOutputFolder.TextChanged += new System.EventHandler(this.txtOutputFolder_TextChanged);
+            resources.ApplyResources(txtOutputFolder, "txtOutputFolder");
+            txtOutputFolder.Name = "txtOutputFolder";
+            txtOutputFolder.TextChanged += txtOutputFolder_TextChanged;
             // 
             // btnImageFilePathBrowse
             // 
-            resources.ApplyResources(this.btnImageFilePathBrowse, "btnImageFilePathBrowse");
-            this.btnImageFilePathBrowse.Name = "btnImageFilePathBrowse";
-            this.btnImageFilePathBrowse.UseVisualStyleBackColor = true;
-            this.btnImageFilePathBrowse.Click += new System.EventHandler(this.BtnImageFilePathBrowse_Click);
+            resources.ApplyResources(btnImageFilePathBrowse, "btnImageFilePathBrowse");
+            btnImageFilePathBrowse.Name = "btnImageFilePathBrowse";
+            btnImageFilePathBrowse.UseVisualStyleBackColor = true;
+            btnImageFilePathBrowse.Click += BtnImageFilePathBrowse_Click;
             // 
             // btnOutputFolderBrowse
             // 
-            resources.ApplyResources(this.btnOutputFolderBrowse, "btnOutputFolderBrowse");
-            this.btnOutputFolderBrowse.Name = "btnOutputFolderBrowse";
-            this.btnOutputFolderBrowse.UseVisualStyleBackColor = true;
-            this.btnOutputFolderBrowse.Click += new System.EventHandler(this.BtnOutputFolderBrowse_Click);
+            resources.ApplyResources(btnOutputFolderBrowse, "btnOutputFolderBrowse");
+            btnOutputFolderBrowse.Name = "btnOutputFolderBrowse";
+            btnOutputFolderBrowse.UseVisualStyleBackColor = true;
+            btnOutputFolderBrowse.Click += BtnOutputFolderBrowse_Click;
             // 
             // btnSplitImage
             // 
-            resources.ApplyResources(this.btnSplitImage, "btnSplitImage");
-            this.btnSplitImage.Name = "btnSplitImage";
-            this.btnSplitImage.UseVisualStyleBackColor = true;
-            this.btnSplitImage.Click += new System.EventHandler(this.BtnSplitImage_Click);
+            resources.ApplyResources(btnSplitImage, "btnSplitImage");
+            btnSplitImage.Name = "btnSplitImage";
+            btnSplitImage.UseVisualStyleBackColor = true;
+            btnSplitImage.Click += BtnSplitImage_Click;
             // 
             // btnCopyChatEmoji
             // 
-            resources.ApplyResources(this.btnCopyChatEmoji, "btnCopyChatEmoji");
-            this.btnCopyChatEmoji.Name = "btnCopyChatEmoji";
-            this.btnCopyChatEmoji.UseVisualStyleBackColor = true;
-            this.btnCopyChatEmoji.Click += new System.EventHandler(this.btnCopyChatEmoji_Click);
+            resources.ApplyResources(btnCopyChatEmoji, "btnCopyChatEmoji");
+            btnCopyChatEmoji.Name = "btnCopyChatEmoji";
+            btnCopyChatEmoji.UseVisualStyleBackColor = true;
+            btnCopyChatEmoji.Click += btnCopyChatEmoji_Click;
             // 
             // lblColumnRow
             // 
-            resources.ApplyResources(this.lblColumnRow, "lblColumnRow");
-            this.lblColumnRow.Name = "lblColumnRow";
+            resources.ApplyResources(lblColumnRow, "lblColumnRow");
+            lblColumnRow.Name = "lblColumnRow";
             // 
             // ImageSplitterForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.lblColumnRow);
-            this.Controls.Add(this.btnCopyChatEmoji);
-            this.Controls.Add(this.btnSplitImage);
-            this.Controls.Add(this.btnOutputFolderBrowse);
-            this.Controls.Add(this.btnImageFilePathBrowse);
-            this.Controls.Add(this.txtOutputFolder);
-            this.Controls.Add(this.lblOutputFolder);
-            this.Controls.Add(this.txtImageFilePath);
-            this.Controls.Add(this.nudColumnCount);
-            this.Controls.Add(this.nudRowCount);
-            this.Controls.Add(this.lblColumnCount);
-            this.Controls.Add(this.lblRowCount);
-            this.Controls.Add(this.lblImageFilePath);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "ImageSplitterForm";
-            ((System.ComponentModel.ISupportInitialize)(this.nudRowCount)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudColumnCount)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(lblColumnRow);
+            Controls.Add(btnCopyChatEmoji);
+            Controls.Add(btnSplitImage);
+            Controls.Add(btnOutputFolderBrowse);
+            Controls.Add(btnImageFilePathBrowse);
+            Controls.Add(txtOutputFolder);
+            Controls.Add(lblOutputFolder);
+            Controls.Add(txtImageFilePath);
+            Controls.Add(nudColumnCount);
+            Controls.Add(nudRowCount);
+            Controls.Add(lblColumnCount);
+            Controls.Add(lblRowCount);
+            Controls.Add(lblImageFilePath);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "ImageSplitterForm";
+            ((System.ComponentModel.ISupportInitialize)nudRowCount).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudColumnCount).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

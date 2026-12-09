@@ -28,353 +28,328 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TextDrawingInputBox));
-            this.txtInput = new System.Windows.Forms.TextBox();
-            this.flpProperties = new System.Windows.Forms.FlowLayoutPanel();
-            this.lblFont = new System.Windows.Forms.Label();
-            this.cbFonts = new System.Windows.Forms.ComboBox();
-            this.lblTextSize = new System.Windows.Forms.Label();
-            this.nudTextSize = new System.Windows.Forms.NumericUpDown();
-            this.btnTextColor = new ShareX.HelpersLib.ColorButton();
-            this.btnGradient = new System.Windows.Forms.Button();
-            this.cbBold = new System.Windows.Forms.CheckBox();
-            this.cbItalic = new System.Windows.Forms.CheckBox();
-            this.cbUnderline = new System.Windows.Forms.CheckBox();
-            this.btnAlignmentHorizontal = new System.Windows.Forms.Button();
-            this.btnAlignmentVertical = new System.Windows.Forms.Button();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.cmsAlignmentHorizontal = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.tsmiAlignmentLeft = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiAlignmentCenter = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiAlignmentRight = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsAlignmentVertical = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.tsmiAlignmentTop = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiAlignmentMiddle = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiAlignmentBottom = new System.Windows.Forms.ToolStripMenuItem();
-            this.lblTip = new System.Windows.Forms.Label();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.cmsGradient = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.tsmiEnableGradient = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiSecondColor = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiGradientMode = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsrbmiGradientHorizontal = new ShareX.HelpersLib.ToolStripRadioButtonMenuItem();
-            this.tsrbmiGradientVertical = new ShareX.HelpersLib.ToolStripRadioButtonMenuItem();
-            this.tsrbmiGradientForwardDiagonal = new ShareX.HelpersLib.ToolStripRadioButtonMenuItem();
-            this.tsrbmiGradientBackwardDiagonal = new ShareX.HelpersLib.ToolStripRadioButtonMenuItem();
-            this.ttTextInput = new System.Windows.Forms.ToolTip(this.components);
-            this.btnSwapEnterKey = new System.Windows.Forms.Button();
-            this.flpProperties.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudTextSize)).BeginInit();
-            this.cmsAlignmentHorizontal.SuspendLayout();
-            this.cmsAlignmentVertical.SuspendLayout();
-            this.cmsGradient.SuspendLayout();
-            this.SuspendLayout();
+            txtInput = new System.Windows.Forms.TextBox();
+            flpProperties = new System.Windows.Forms.FlowLayoutPanel();
+            lblFont = new System.Windows.Forms.Label();
+            cbFonts = new System.Windows.Forms.ComboBox();
+            lblTextSize = new System.Windows.Forms.Label();
+            nudTextSize = new System.Windows.Forms.NumericUpDown();
+            btnTextColor = new ShareX.HelpersLib.ColorButton();
+            btnGradient = new System.Windows.Forms.Button();
+            cbBold = new System.Windows.Forms.CheckBox();
+            cbItalic = new System.Windows.Forms.CheckBox();
+            cbUnderline = new System.Windows.Forms.CheckBox();
+            btnAlignmentHorizontal = new System.Windows.Forms.Button();
+            btnAlignmentVertical = new System.Windows.Forms.Button();
+            btnOK = new System.Windows.Forms.Button();
+            cmsAlignmentHorizontal = new System.Windows.Forms.ContextMenuStrip(components);
+            tsmiAlignmentLeft = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiAlignmentCenter = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiAlignmentRight = new System.Windows.Forms.ToolStripMenuItem();
+            cmsAlignmentVertical = new System.Windows.Forms.ContextMenuStrip(components);
+            tsmiAlignmentTop = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiAlignmentMiddle = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiAlignmentBottom = new System.Windows.Forms.ToolStripMenuItem();
+            lblTip = new System.Windows.Forms.Label();
+            btnCancel = new System.Windows.Forms.Button();
+            cmsGradient = new System.Windows.Forms.ContextMenuStrip(components);
+            tsmiEnableGradient = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiSecondColor = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiGradientMode = new System.Windows.Forms.ToolStripMenuItem();
+            tsrbmiGradientHorizontal = new ShareX.HelpersLib.ToolStripRadioButtonMenuItem();
+            tsrbmiGradientVertical = new ShareX.HelpersLib.ToolStripRadioButtonMenuItem();
+            tsrbmiGradientForwardDiagonal = new ShareX.HelpersLib.ToolStripRadioButtonMenuItem();
+            tsrbmiGradientBackwardDiagonal = new ShareX.HelpersLib.ToolStripRadioButtonMenuItem();
+            ttTextInput = new System.Windows.Forms.ToolTip(components);
+            btnSwapEnterKey = new System.Windows.Forms.Button();
+            flpProperties.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)nudTextSize).BeginInit();
+            cmsAlignmentHorizontal.SuspendLayout();
+            cmsAlignmentVertical.SuspendLayout();
+            cmsGradient.SuspendLayout();
+            SuspendLayout();
             // 
             // txtInput
             // 
-            resources.ApplyResources(this.txtInput, "txtInput");
-            this.txtInput.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtInput.Name = "txtInput";
-            this.txtInput.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtInput_KeyDown);
-            this.txtInput.KeyUp += new System.Windows.Forms.KeyEventHandler(this.txtInput_KeyUp);
+            resources.ApplyResources(txtInput, "txtInput");
+            txtInput.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            txtInput.Name = "txtInput";
+            txtInput.KeyDown += txtInput_KeyDown;
+            txtInput.KeyUp += txtInput_KeyUp;
             // 
             // flpProperties
             // 
-            resources.ApplyResources(this.flpProperties, "flpProperties");
-            this.flpProperties.Controls.Add(this.lblFont);
-            this.flpProperties.Controls.Add(this.cbFonts);
-            this.flpProperties.Controls.Add(this.lblTextSize);
-            this.flpProperties.Controls.Add(this.nudTextSize);
-            this.flpProperties.Controls.Add(this.btnTextColor);
-            this.flpProperties.Controls.Add(this.btnGradient);
-            this.flpProperties.Controls.Add(this.cbBold);
-            this.flpProperties.Controls.Add(this.cbItalic);
-            this.flpProperties.Controls.Add(this.cbUnderline);
-            this.flpProperties.Controls.Add(this.btnAlignmentHorizontal);
-            this.flpProperties.Controls.Add(this.btnAlignmentVertical);
-            this.flpProperties.Name = "flpProperties";
+            resources.ApplyResources(flpProperties, "flpProperties");
+            flpProperties.Controls.Add(lblFont);
+            flpProperties.Controls.Add(cbFonts);
+            flpProperties.Controls.Add(lblTextSize);
+            flpProperties.Controls.Add(nudTextSize);
+            flpProperties.Controls.Add(btnTextColor);
+            flpProperties.Controls.Add(btnGradient);
+            flpProperties.Controls.Add(cbBold);
+            flpProperties.Controls.Add(cbItalic);
+            flpProperties.Controls.Add(cbUnderline);
+            flpProperties.Controls.Add(btnAlignmentHorizontal);
+            flpProperties.Controls.Add(btnAlignmentVertical);
+            flpProperties.Name = "flpProperties";
             // 
             // lblFont
             // 
-            resources.ApplyResources(this.lblFont, "lblFont");
-            this.lblFont.Name = "lblFont";
+            resources.ApplyResources(lblFont, "lblFont");
+            lblFont.Name = "lblFont";
             // 
             // cbFonts
             // 
-            resources.ApplyResources(this.cbFonts, "cbFonts");
-            this.cbFonts.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbFonts.FormattingEnabled = true;
-            this.cbFonts.Name = "cbFonts";
-            this.cbFonts.SelectedIndexChanged += new System.EventHandler(this.cbFonts_SelectedIndexChanged);
+            resources.ApplyResources(cbFonts, "cbFonts");
+            cbFonts.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            cbFonts.FormattingEnabled = true;
+            cbFonts.Name = "cbFonts";
+            cbFonts.SelectedIndexChanged += cbFonts_SelectedIndexChanged;
             // 
             // lblTextSize
             // 
-            resources.ApplyResources(this.lblTextSize, "lblTextSize");
-            this.lblTextSize.Name = "lblTextSize";
+            resources.ApplyResources(lblTextSize, "lblTextSize");
+            lblTextSize.Name = "lblTextSize";
             // 
             // nudTextSize
             // 
-            resources.ApplyResources(this.nudTextSize, "nudTextSize");
-            this.nudTextSize.Maximum = new decimal(new int[] {
-            300,
-            0,
-            0,
-            0});
-            this.nudTextSize.Minimum = new decimal(new int[] {
-            5,
-            0,
-            0,
-            0});
-            this.nudTextSize.Name = "nudTextSize";
-            this.nudTextSize.Value = new decimal(new int[] {
-            10,
-            0,
-            0,
-            0});
-            this.nudTextSize.ValueChanged += new System.EventHandler(this.nudTextSize_ValueChanged);
+            resources.ApplyResources(nudTextSize, "nudTextSize");
+            nudTextSize.Maximum = new decimal(new int[] { 300, 0, 0, 0 });
+            nudTextSize.Minimum = new decimal(new int[] { 5, 0, 0, 0 });
+            nudTextSize.Name = "nudTextSize";
+            nudTextSize.Value = new decimal(new int[] { 10, 0, 0, 0 });
+            nudTextSize.ValueChanged += nudTextSize_ValueChanged;
             // 
             // btnTextColor
             // 
-            resources.ApplyResources(this.btnTextColor, "btnTextColor");
-            this.btnTextColor.Color = System.Drawing.Color.Empty;
-            this.btnTextColor.ColorPickerOptions = null;
-            this.btnTextColor.Name = "btnTextColor";
-            this.ttTextInput.SetToolTip(this.btnTextColor, resources.GetString("btnTextColor.ToolTip"));
-            this.btnTextColor.UseVisualStyleBackColor = true;
-            this.btnTextColor.ColorChanged += new ShareX.HelpersLib.ColorButton.ColorChangedEventHandler(this.btnTextColor_ColorChanged);
+            resources.ApplyResources(btnTextColor, "btnTextColor");
+            btnTextColor.Color = System.Drawing.Color.Empty;
+            btnTextColor.ColorPickerOptions = null;
+            btnTextColor.Name = "btnTextColor";
+            ttTextInput.SetToolTip(btnTextColor, resources.GetString("btnTextColor.ToolTip"));
+            btnTextColor.UseVisualStyleBackColor = true;
+            btnTextColor.ColorChanged += btnTextColor_ColorChanged;
             // 
             // btnGradient
             // 
-            this.btnGradient.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.gradient;
-            resources.ApplyResources(this.btnGradient, "btnGradient");
-            this.btnGradient.Name = "btnGradient";
-            this.ttTextInput.SetToolTip(this.btnGradient, resources.GetString("btnGradient.ToolTip"));
-            this.btnGradient.UseVisualStyleBackColor = true;
-            this.btnGradient.Click += new System.EventHandler(this.btnGradient_Click);
+            btnGradient.Image = Properties.Resources.gradient;
+            resources.ApplyResources(btnGradient, "btnGradient");
+            btnGradient.Name = "btnGradient";
+            ttTextInput.SetToolTip(btnGradient, resources.GetString("btnGradient.ToolTip"));
+            btnGradient.UseVisualStyleBackColor = true;
+            btnGradient.Click += btnGradient_Click;
             // 
             // cbBold
             // 
-            resources.ApplyResources(this.cbBold, "cbBold");
-            this.cbBold.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_bold;
-            this.cbBold.Name = "cbBold";
-            this.ttTextInput.SetToolTip(this.cbBold, resources.GetString("cbBold.ToolTip"));
-            this.cbBold.UseVisualStyleBackColor = true;
-            this.cbBold.CheckedChanged += new System.EventHandler(this.cbBold_CheckedChanged);
+            resources.ApplyResources(cbBold, "cbBold");
+            cbBold.Image = Properties.Resources.edit_bold;
+            cbBold.Name = "cbBold";
+            ttTextInput.SetToolTip(cbBold, resources.GetString("cbBold.ToolTip"));
+            cbBold.UseVisualStyleBackColor = true;
+            cbBold.CheckedChanged += cbBold_CheckedChanged;
             // 
             // cbItalic
             // 
-            resources.ApplyResources(this.cbItalic, "cbItalic");
-            this.cbItalic.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_italic;
-            this.cbItalic.Name = "cbItalic";
-            this.ttTextInput.SetToolTip(this.cbItalic, resources.GetString("cbItalic.ToolTip"));
-            this.cbItalic.UseVisualStyleBackColor = true;
-            this.cbItalic.CheckedChanged += new System.EventHandler(this.cbItalic_CheckedChanged);
+            resources.ApplyResources(cbItalic, "cbItalic");
+            cbItalic.Image = Properties.Resources.edit_italic;
+            cbItalic.Name = "cbItalic";
+            ttTextInput.SetToolTip(cbItalic, resources.GetString("cbItalic.ToolTip"));
+            cbItalic.UseVisualStyleBackColor = true;
+            cbItalic.CheckedChanged += cbItalic_CheckedChanged;
             // 
             // cbUnderline
             // 
-            resources.ApplyResources(this.cbUnderline, "cbUnderline");
-            this.cbUnderline.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_underline;
-            this.cbUnderline.Name = "cbUnderline";
-            this.ttTextInput.SetToolTip(this.cbUnderline, resources.GetString("cbUnderline.ToolTip"));
-            this.cbUnderline.UseVisualStyleBackColor = true;
-            this.cbUnderline.CheckedChanged += new System.EventHandler(this.cbUnderline_CheckedChanged);
+            resources.ApplyResources(cbUnderline, "cbUnderline");
+            cbUnderline.Image = Properties.Resources.edit_underline;
+            cbUnderline.Name = "cbUnderline";
+            ttTextInput.SetToolTip(cbUnderline, resources.GetString("cbUnderline.ToolTip"));
+            cbUnderline.UseVisualStyleBackColor = true;
+            cbUnderline.CheckedChanged += cbUnderline_CheckedChanged;
             // 
             // btnAlignmentHorizontal
             // 
-            resources.ApplyResources(this.btnAlignmentHorizontal, "btnAlignmentHorizontal");
-            this.btnAlignmentHorizontal.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_alignment_center;
-            this.btnAlignmentHorizontal.Name = "btnAlignmentHorizontal";
-            this.ttTextInput.SetToolTip(this.btnAlignmentHorizontal, resources.GetString("btnAlignmentHorizontal.ToolTip"));
-            this.btnAlignmentHorizontal.UseVisualStyleBackColor = true;
-            this.btnAlignmentHorizontal.Click += new System.EventHandler(this.btnAlignmentHorizontal_Click);
+            resources.ApplyResources(btnAlignmentHorizontal, "btnAlignmentHorizontal");
+            btnAlignmentHorizontal.Image = Properties.Resources.edit_alignment_center;
+            btnAlignmentHorizontal.Name = "btnAlignmentHorizontal";
+            ttTextInput.SetToolTip(btnAlignmentHorizontal, resources.GetString("btnAlignmentHorizontal.ToolTip"));
+            btnAlignmentHorizontal.UseVisualStyleBackColor = true;
+            btnAlignmentHorizontal.Click += btnAlignmentHorizontal_Click;
             // 
             // btnAlignmentVertical
             // 
-            resources.ApplyResources(this.btnAlignmentVertical, "btnAlignmentVertical");
-            this.btnAlignmentVertical.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_vertical_alignment_middle;
-            this.btnAlignmentVertical.Name = "btnAlignmentVertical";
-            this.ttTextInput.SetToolTip(this.btnAlignmentVertical, resources.GetString("btnAlignmentVertical.ToolTip"));
-            this.btnAlignmentVertical.UseVisualStyleBackColor = true;
-            this.btnAlignmentVertical.Click += new System.EventHandler(this.btnAlignmentVertical_Click);
+            resources.ApplyResources(btnAlignmentVertical, "btnAlignmentVertical");
+            btnAlignmentVertical.Image = Properties.Resources.edit_vertical_alignment_middle;
+            btnAlignmentVertical.Name = "btnAlignmentVertical";
+            ttTextInput.SetToolTip(btnAlignmentVertical, resources.GetString("btnAlignmentVertical.ToolTip"));
+            btnAlignmentVertical.UseVisualStyleBackColor = true;
+            btnAlignmentVertical.Click += btnAlignmentVertical_Click;
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // cmsAlignmentHorizontal
             // 
-            this.cmsAlignmentHorizontal.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tsmiAlignmentLeft,
-            this.tsmiAlignmentCenter,
-            this.tsmiAlignmentRight});
-            this.cmsAlignmentHorizontal.Name = "cmsAlignmentHorizontal";
-            resources.ApplyResources(this.cmsAlignmentHorizontal, "cmsAlignmentHorizontal");
+            cmsAlignmentHorizontal.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { tsmiAlignmentLeft, tsmiAlignmentCenter, tsmiAlignmentRight });
+            cmsAlignmentHorizontal.Name = "cmsAlignmentHorizontal";
+            resources.ApplyResources(cmsAlignmentHorizontal, "cmsAlignmentHorizontal");
             // 
             // tsmiAlignmentLeft
             // 
-            this.tsmiAlignmentLeft.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_alignment;
-            this.tsmiAlignmentLeft.Name = "tsmiAlignmentLeft";
-            resources.ApplyResources(this.tsmiAlignmentLeft, "tsmiAlignmentLeft");
-            this.tsmiAlignmentLeft.Click += new System.EventHandler(this.tsmiAlignmentLeft_Click);
+            tsmiAlignmentLeft.Image = Properties.Resources.edit_alignment;
+            tsmiAlignmentLeft.Name = "tsmiAlignmentLeft";
+            resources.ApplyResources(tsmiAlignmentLeft, "tsmiAlignmentLeft");
+            tsmiAlignmentLeft.Click += tsmiAlignmentLeft_Click;
             // 
             // tsmiAlignmentCenter
             // 
-            this.tsmiAlignmentCenter.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_alignment_center;
-            this.tsmiAlignmentCenter.Name = "tsmiAlignmentCenter";
-            resources.ApplyResources(this.tsmiAlignmentCenter, "tsmiAlignmentCenter");
-            this.tsmiAlignmentCenter.Click += new System.EventHandler(this.tsmiAlignmentCenter_Click);
+            tsmiAlignmentCenter.Image = Properties.Resources.edit_alignment_center;
+            tsmiAlignmentCenter.Name = "tsmiAlignmentCenter";
+            resources.ApplyResources(tsmiAlignmentCenter, "tsmiAlignmentCenter");
+            tsmiAlignmentCenter.Click += tsmiAlignmentCenter_Click;
             // 
             // tsmiAlignmentRight
             // 
-            this.tsmiAlignmentRight.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_alignment_right;
-            this.tsmiAlignmentRight.Name = "tsmiAlignmentRight";
-            resources.ApplyResources(this.tsmiAlignmentRight, "tsmiAlignmentRight");
-            this.tsmiAlignmentRight.Click += new System.EventHandler(this.tsmiAlignmentRight_Click);
+            tsmiAlignmentRight.Image = Properties.Resources.edit_alignment_right;
+            tsmiAlignmentRight.Name = "tsmiAlignmentRight";
+            resources.ApplyResources(tsmiAlignmentRight, "tsmiAlignmentRight");
+            tsmiAlignmentRight.Click += tsmiAlignmentRight_Click;
             // 
             // cmsAlignmentVertical
             // 
-            this.cmsAlignmentVertical.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tsmiAlignmentTop,
-            this.tsmiAlignmentMiddle,
-            this.tsmiAlignmentBottom});
-            this.cmsAlignmentVertical.Name = "cmsAlignmentVertical";
-            resources.ApplyResources(this.cmsAlignmentVertical, "cmsAlignmentVertical");
+            cmsAlignmentVertical.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { tsmiAlignmentTop, tsmiAlignmentMiddle, tsmiAlignmentBottom });
+            cmsAlignmentVertical.Name = "cmsAlignmentVertical";
+            resources.ApplyResources(cmsAlignmentVertical, "cmsAlignmentVertical");
             // 
             // tsmiAlignmentTop
             // 
-            this.tsmiAlignmentTop.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_vertical_alignment_top;
-            this.tsmiAlignmentTop.Name = "tsmiAlignmentTop";
-            resources.ApplyResources(this.tsmiAlignmentTop, "tsmiAlignmentTop");
-            this.tsmiAlignmentTop.Click += new System.EventHandler(this.tsmiAlignmentTop_Click);
+            tsmiAlignmentTop.Image = Properties.Resources.edit_vertical_alignment_top;
+            tsmiAlignmentTop.Name = "tsmiAlignmentTop";
+            resources.ApplyResources(tsmiAlignmentTop, "tsmiAlignmentTop");
+            tsmiAlignmentTop.Click += tsmiAlignmentTop_Click;
             // 
             // tsmiAlignmentMiddle
             // 
-            this.tsmiAlignmentMiddle.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_vertical_alignment_middle;
-            this.tsmiAlignmentMiddle.Name = "tsmiAlignmentMiddle";
-            resources.ApplyResources(this.tsmiAlignmentMiddle, "tsmiAlignmentMiddle");
-            this.tsmiAlignmentMiddle.Click += new System.EventHandler(this.tsmiAlignmentMiddle_Click);
+            tsmiAlignmentMiddle.Image = Properties.Resources.edit_vertical_alignment_middle;
+            tsmiAlignmentMiddle.Name = "tsmiAlignmentMiddle";
+            resources.ApplyResources(tsmiAlignmentMiddle, "tsmiAlignmentMiddle");
+            tsmiAlignmentMiddle.Click += tsmiAlignmentMiddle_Click;
             // 
             // tsmiAlignmentBottom
             // 
-            this.tsmiAlignmentBottom.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.edit_vertical_alignment;
-            this.tsmiAlignmentBottom.Name = "tsmiAlignmentBottom";
-            resources.ApplyResources(this.tsmiAlignmentBottom, "tsmiAlignmentBottom");
-            this.tsmiAlignmentBottom.Click += new System.EventHandler(this.tsmiAlignmentBottom_Click);
+            tsmiAlignmentBottom.Image = Properties.Resources.edit_vertical_alignment;
+            tsmiAlignmentBottom.Name = "tsmiAlignmentBottom";
+            resources.ApplyResources(tsmiAlignmentBottom, "tsmiAlignmentBottom");
+            tsmiAlignmentBottom.Click += tsmiAlignmentBottom_Click;
             // 
             // lblTip
             // 
-            resources.ApplyResources(this.lblTip, "lblTip");
-            this.lblTip.Name = "lblTip";
+            resources.ApplyResources(lblTip, "lblTip");
+            lblTip.Name = "lblTip";
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // cmsGradient
             // 
-            this.cmsGradient.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tsmiEnableGradient,
-            this.tsmiSecondColor,
-            this.tsmiGradientMode});
-            this.cmsGradient.Name = "cmsGradient";
-            resources.ApplyResources(this.cmsGradient, "cmsGradient");
+            cmsGradient.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { tsmiEnableGradient, tsmiSecondColor, tsmiGradientMode });
+            cmsGradient.Name = "cmsGradient";
+            resources.ApplyResources(cmsGradient, "cmsGradient");
             // 
             // tsmiEnableGradient
             // 
-            this.tsmiEnableGradient.CheckOnClick = true;
-            this.tsmiEnableGradient.Name = "tsmiEnableGradient";
-            resources.ApplyResources(this.tsmiEnableGradient, "tsmiEnableGradient");
-            this.tsmiEnableGradient.Click += new System.EventHandler(this.tsmiEnableGradient_Click);
+            tsmiEnableGradient.CheckOnClick = true;
+            tsmiEnableGradient.Name = "tsmiEnableGradient";
+            resources.ApplyResources(tsmiEnableGradient, "tsmiEnableGradient");
+            tsmiEnableGradient.Click += tsmiEnableGradient_Click;
             // 
             // tsmiSecondColor
             // 
-            this.tsmiSecondColor.Name = "tsmiSecondColor";
-            resources.ApplyResources(this.tsmiSecondColor, "tsmiSecondColor");
-            this.tsmiSecondColor.Click += new System.EventHandler(this.tsmiSecondColor_Click);
+            tsmiSecondColor.Name = "tsmiSecondColor";
+            resources.ApplyResources(tsmiSecondColor, "tsmiSecondColor");
+            tsmiSecondColor.Click += tsmiSecondColor_Click;
             // 
             // tsmiGradientMode
             // 
-            this.tsmiGradientMode.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tsrbmiGradientHorizontal,
-            this.tsrbmiGradientVertical,
-            this.tsrbmiGradientForwardDiagonal,
-            this.tsrbmiGradientBackwardDiagonal});
-            this.tsmiGradientMode.Name = "tsmiGradientMode";
-            resources.ApplyResources(this.tsmiGradientMode, "tsmiGradientMode");
+            tsmiGradientMode.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { tsrbmiGradientHorizontal, tsrbmiGradientVertical, tsrbmiGradientForwardDiagonal, tsrbmiGradientBackwardDiagonal });
+            tsmiGradientMode.Name = "tsmiGradientMode";
+            resources.ApplyResources(tsmiGradientMode, "tsmiGradientMode");
             // 
             // tsrbmiGradientHorizontal
             // 
-            this.tsrbmiGradientHorizontal.CheckOnClick = true;
-            this.tsrbmiGradientHorizontal.Name = "tsrbmiGradientHorizontal";
-            resources.ApplyResources(this.tsrbmiGradientHorizontal, "tsrbmiGradientHorizontal");
-            this.tsrbmiGradientHorizontal.Click += new System.EventHandler(this.tsrbmiGradientHorizontal_Click);
+            tsrbmiGradientHorizontal.CheckOnClick = true;
+            tsrbmiGradientHorizontal.Name = "tsrbmiGradientHorizontal";
+            resources.ApplyResources(tsrbmiGradientHorizontal, "tsrbmiGradientHorizontal");
+            tsrbmiGradientHorizontal.Click += tsrbmiGradientHorizontal_Click;
             // 
             // tsrbmiGradientVertical
             // 
-            this.tsrbmiGradientVertical.CheckOnClick = true;
-            this.tsrbmiGradientVertical.Name = "tsrbmiGradientVertical";
-            resources.ApplyResources(this.tsrbmiGradientVertical, "tsrbmiGradientVertical");
-            this.tsrbmiGradientVertical.Click += new System.EventHandler(this.tsrbmiGradientVertical_Click);
+            tsrbmiGradientVertical.CheckOnClick = true;
+            tsrbmiGradientVertical.Name = "tsrbmiGradientVertical";
+            resources.ApplyResources(tsrbmiGradientVertical, "tsrbmiGradientVertical");
+            tsrbmiGradientVertical.Click += tsrbmiGradientVertical_Click;
             // 
             // tsrbmiGradientForwardDiagonal
             // 
-            this.tsrbmiGradientForwardDiagonal.CheckOnClick = true;
-            this.tsrbmiGradientForwardDiagonal.Name = "tsrbmiGradientForwardDiagonal";
-            resources.ApplyResources(this.tsrbmiGradientForwardDiagonal, "tsrbmiGradientForwardDiagonal");
-            this.tsrbmiGradientForwardDiagonal.Click += new System.EventHandler(this.tsrbmiGradientForwardDiagonal_Click);
+            tsrbmiGradientForwardDiagonal.CheckOnClick = true;
+            tsrbmiGradientForwardDiagonal.Name = "tsrbmiGradientForwardDiagonal";
+            resources.ApplyResources(tsrbmiGradientForwardDiagonal, "tsrbmiGradientForwardDiagonal");
+            tsrbmiGradientForwardDiagonal.Click += tsrbmiGradientForwardDiagonal_Click;
             // 
             // tsrbmiGradientBackwardDiagonal
             // 
-            this.tsrbmiGradientBackwardDiagonal.CheckOnClick = true;
-            this.tsrbmiGradientBackwardDiagonal.Name = "tsrbmiGradientBackwardDiagonal";
-            resources.ApplyResources(this.tsrbmiGradientBackwardDiagonal, "tsrbmiGradientBackwardDiagonal");
-            this.tsrbmiGradientBackwardDiagonal.Click += new System.EventHandler(this.tsrbmiGradientBackwardDiagonal_Click);
+            tsrbmiGradientBackwardDiagonal.CheckOnClick = true;
+            tsrbmiGradientBackwardDiagonal.Name = "tsrbmiGradientBackwardDiagonal";
+            resources.ApplyResources(tsrbmiGradientBackwardDiagonal, "tsrbmiGradientBackwardDiagonal");
+            tsrbmiGradientBackwardDiagonal.Click += tsrbmiGradientBackwardDiagonal_Click;
             // 
             // ttTextInput
             // 
-            this.ttTextInput.AutoPopDelay = 5000;
-            this.ttTextInput.InitialDelay = 200;
-            this.ttTextInput.ReshowDelay = 100;
+            ttTextInput.AutoPopDelay = 5000;
+            ttTextInput.InitialDelay = 200;
+            ttTextInput.ReshowDelay = 100;
             // 
             // btnSwapEnterKey
             // 
-            resources.ApplyResources(this.btnSwapEnterKey, "btnSwapEnterKey");
-            this.btnSwapEnterKey.Image = global::ShareX.ScreenCaptureLib.Properties.Resources.keyboard_enter;
-            this.btnSwapEnterKey.Name = "btnSwapEnterKey";
-            this.btnSwapEnterKey.UseVisualStyleBackColor = true;
-            this.btnSwapEnterKey.Click += new System.EventHandler(this.btnSwapEnterKey_Click);
+            resources.ApplyResources(btnSwapEnterKey, "btnSwapEnterKey");
+            btnSwapEnterKey.Image = Properties.Resources.keyboard_enter;
+            btnSwapEnterKey.Name = "btnSwapEnterKey";
+            btnSwapEnterKey.UseVisualStyleBackColor = true;
+            btnSwapEnterKey.Click += btnSwapEnterKey_Click;
             // 
             // TextDrawingInputBox
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.btnSwapEnterKey);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.lblTip);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.flpProperties);
-            this.Controls.Add(this.txtInput);
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "TextDrawingInputBox";
-            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
-            this.Shown += new System.EventHandler(this.TextDrawingInputBox_Shown);
-            this.flpProperties.ResumeLayout(false);
-            this.flpProperties.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudTextSize)).EndInit();
-            this.cmsAlignmentHorizontal.ResumeLayout(false);
-            this.cmsAlignmentVertical.ResumeLayout(false);
-            this.cmsGradient.ResumeLayout(false);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(btnSwapEnterKey);
+            Controls.Add(btnCancel);
+            Controls.Add(lblTip);
+            Controls.Add(btnOK);
+            Controls.Add(flpProperties);
+            Controls.Add(txtInput);
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "TextDrawingInputBox";
+            SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
+            Shown += TextDrawingInputBox_Shown;
+            flpProperties.ResumeLayout(false);
+            flpProperties.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)nudTextSize).EndInit();
+            cmsAlignmentHorizontal.ResumeLayout(false);
+            cmsAlignmentVertical.ResumeLayout(false);
+            cmsGradient.ResumeLayout(false);
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

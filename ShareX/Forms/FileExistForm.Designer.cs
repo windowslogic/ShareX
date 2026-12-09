@@ -29,73 +29,72 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FileExistForm));
-            this.lblTitle = new System.Windows.Forms.Label();
-            this.btnOverwrite = new System.Windows.Forms.Button();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.btnUniqueName = new System.Windows.Forms.Button();
-            this.btnNewName = new System.Windows.Forms.Button();
-            this.txtNewName = new System.Windows.Forms.TextBox();
-            this.SuspendLayout();
+            lblTitle = new System.Windows.Forms.Label();
+            btnOverwrite = new System.Windows.Forms.Button();
+            btnCancel = new System.Windows.Forms.Button();
+            btnUniqueName = new System.Windows.Forms.Button();
+            btnNewName = new System.Windows.Forms.Button();
+            txtNewName = new System.Windows.Forms.TextBox();
+            SuspendLayout();
             // 
             // lblTitle
             // 
-            resources.ApplyResources(this.lblTitle, "lblTitle");
-            this.lblTitle.Name = "lblTitle";
+            resources.ApplyResources(lblTitle, "lblTitle");
+            lblTitle.Name = "lblTitle";
             // 
             // btnOverwrite
             // 
-            resources.ApplyResources(this.btnOverwrite, "btnOverwrite");
-            this.btnOverwrite.Name = "btnOverwrite";
-            this.btnOverwrite.UseVisualStyleBackColor = true;
-            this.btnOverwrite.Click += new System.EventHandler(this.btnOverwrite_Click);
+            resources.ApplyResources(btnOverwrite, "btnOverwrite");
+            btnOverwrite.Name = "btnOverwrite";
+            btnOverwrite.UseVisualStyleBackColor = true;
+            btnOverwrite.Click += btnOverwrite_Click;
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // btnUniqueName
             // 
-            resources.ApplyResources(this.btnUniqueName, "btnUniqueName");
-            this.btnUniqueName.Name = "btnUniqueName";
-            this.btnUniqueName.UseVisualStyleBackColor = true;
-            this.btnUniqueName.Click += new System.EventHandler(this.btnUniqueName_Click);
+            resources.ApplyResources(btnUniqueName, "btnUniqueName");
+            btnUniqueName.Name = "btnUniqueName";
+            btnUniqueName.UseVisualStyleBackColor = true;
+            btnUniqueName.Click += btnUniqueName_Click;
             // 
             // btnNewName
             // 
-            resources.ApplyResources(this.btnNewName, "btnNewName");
-            this.btnNewName.Name = "btnNewName";
-            this.btnNewName.UseVisualStyleBackColor = true;
-            this.btnNewName.Click += new System.EventHandler(this.btnNewName_Click);
+            resources.ApplyResources(btnNewName, "btnNewName");
+            btnNewName.Name = "btnNewName";
+            btnNewName.UseVisualStyleBackColor = true;
+            btnNewName.Click += btnNewName_Click;
             // 
             // txtNewName
             // 
-            resources.ApplyResources(this.txtNewName, "txtNewName");
-            this.txtNewName.Name = "txtNewName";
-            this.txtNewName.TextChanged += new System.EventHandler(this.txtNewName_TextChanged);
-            this.txtNewName.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtNewName_KeyDown);
-            this.txtNewName.KeyUp += new System.Windows.Forms.KeyEventHandler(this.txtNewName_KeyUp);
+            resources.ApplyResources(txtNewName, "txtNewName");
+            txtNewName.Name = "txtNewName";
+            txtNewName.TextChanged += txtNewName_TextChanged;
+            txtNewName.KeyDown += txtNewName_KeyDown;
+            txtNewName.KeyUp += txtNewName_KeyUp;
             // 
             // FileExistForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.txtNewName);
-            this.Controls.Add(this.btnNewName);
-            this.Controls.Add(this.btnUniqueName);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOverwrite);
-            this.Controls.Add(this.lblTitle);
-            this.MaximizeBox = false;
-            this.Name = "FileExistForm";
-            this.TopMost = true;
-            this.Shown += new System.EventHandler(this.FileExistForm_Shown);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(txtNewName);
+            Controls.Add(btnNewName);
+            Controls.Add(btnUniqueName);
+            Controls.Add(btnCancel);
+            Controls.Add(btnOverwrite);
+            Controls.Add(lblTitle);
+            MaximizeBox = false;
+            Name = "FileExistForm";
+            TopMost = true;
+            Shown += FileExistForm_Shown;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

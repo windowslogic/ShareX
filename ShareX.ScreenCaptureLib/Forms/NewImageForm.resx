@@ -1,17 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
+  <!--
+    Microsoft ResX Schema
+
     Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
     associated with the data types.
-    
+
     Example:
-    
+
     ... ado.net/XML headers & schema ...
     <resheader name="resmimetype">text/microsoft-resx</resheader>
     <resheader name="version">2.0</resheader>
@@ -26,36 +26,36 @@
         <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
         <comment>This is a comment</comment>
     </data>
-                
-    There are any number of "resheader" rows that contain simple 
+
+    There are any number of "resheader" rows that contain simple
     name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
     mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
     extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
     read any of the formats listed below.
-    
+
     mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
             : and then encoded with base64 encoding.
-    
+
     mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
             : and then encoded with base64 encoding.
 
     mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
+    value   : The object must be serialized into a byte array
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
@@ -121,16 +121,20 @@
   <data name="lblHeightPixels.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="lblHeightPixels.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
   </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
   <data name="lblHeightPixels.Location" type="System.Drawing.Point, System.Drawing">
-    <value>168, 48</value>
+    <value>196, 55</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="lblHeightPixels.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
   </data>
   <data name="lblHeightPixels.Size" type="System.Drawing.Size, System.Drawing">
-    <value>33, 13</value>
+    <value>37, 15</value>
   </data>
   <data name="lblHeightPixels.TabIndex" type="System.Int32, mscorlib">
     <value>5</value>
@@ -142,7 +146,7 @@
     <value>lblHeightPixels</value>
   </data>
   <data name="&gt;&gt;lblHeightPixels.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lblHeightPixels.Parent" xml:space="preserve">
     <value>$this</value>
@@ -157,10 +161,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblWidthPixels.Location" type="System.Drawing.Point, System.Drawing">
-    <value>168, 16</value>
+    <value>196, 18</value>
+  </data>
+  <data name="lblWidthPixels.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
   </data>
   <data name="lblWidthPixels.Size" type="System.Drawing.Size, System.Drawing">
-    <value>33, 13</value>
+    <value>37, 15</value>
   </data>
   <data name="lblWidthPixels.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
@@ -172,7 +179,7 @@
     <value>lblWidthPixels</value>
   </data>
   <data name="&gt;&gt;lblWidthPixels.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lblWidthPixels.Parent" xml:space="preserve">
     <value>$this</value>
@@ -187,10 +194,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblHeight.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 48</value>
+    <value>15, 55</value>
+  </data>
+  <data name="lblHeight.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
   </data>
   <data name="lblHeight.Size" type="System.Drawing.Size, System.Drawing">
-    <value>41, 13</value>
+    <value>46, 15</value>
   </data>
   <data name="lblHeight.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
@@ -202,7 +212,7 @@
     <value>lblHeight</value>
   </data>
   <data name="&gt;&gt;lblHeight.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lblHeight.Parent" xml:space="preserve">
     <value>$this</value>
@@ -217,10 +227,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblWidth.Location" type="System.Drawing.Point, System.Drawing">
-    <value>13, 16</value>
+    <value>15, 18</value>
+  </data>
+  <data name="lblWidth.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 0, 4, 0</value>
   </data>
   <data name="lblWidth.Size" type="System.Drawing.Size, System.Drawing">
-    <value>38, 13</value>
+    <value>42, 15</value>
   </data>
   <data name="lblWidth.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -232,7 +245,7 @@
     <value>lblWidth</value>
   </data>
   <data name="&gt;&gt;lblWidth.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;lblWidth.Parent" xml:space="preserve">
     <value>$this</value>
@@ -241,10 +254,13 @@
     <value>6</value>
   </data>
   <data name="nudHeight.Location" type="System.Drawing.Point, System.Drawing">
-    <value>96, 44</value>
+    <value>112, 51</value>
+  </data>
+  <data name="nudHeight.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
   </data>
   <data name="nudHeight.Size" type="System.Drawing.Size, System.Drawing">
-    <value>64, 20</value>
+    <value>75, 23</value>
   </data>
   <data name="nudHeight.TabIndex" type="System.Int32, mscorlib">
     <value>4</value>
@@ -256,7 +272,7 @@
     <value>nudHeight</value>
   </data>
   <data name="&gt;&gt;nudHeight.Type" xml:space="preserve">
-    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;nudHeight.Parent" xml:space="preserve">
     <value>$this</value>
@@ -265,10 +281,13 @@
     <value>7</value>
   </data>
   <data name="nudWidth.Location" type="System.Drawing.Point, System.Drawing">
-    <value>96, 12</value>
+    <value>112, 14</value>
+  </data>
+  <data name="nudWidth.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
   </data>
   <data name="nudWidth.Size" type="System.Drawing.Size, System.Drawing">
-    <value>64, 20</value>
+    <value>75, 23</value>
   </data>
   <data name="nudWidth.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -280,7 +299,7 @@
     <value>nudWidth</value>
   </data>
   <data name="&gt;&gt;nudWidth.Type" xml:space="preserve">
-    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.NumericUpDown, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;nudWidth.Parent" xml:space="preserve">
     <value>$this</value>
@@ -292,10 +311,13 @@
     <value>True</value>
   </data>
   <data name="cbTransparent.Location" type="System.Drawing.Point, System.Drawing">
-    <value>16, 24</value>
+    <value>19, 28</value>
+  </data>
+  <data name="cbTransparent.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
   </data>
   <data name="cbTransparent.Size" type="System.Drawing.Size, System.Drawing">
-    <value>83, 17</value>
+    <value>87, 19</value>
   </data>
   <data name="cbTransparent.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -307,7 +329,7 @@
     <value>cbTransparent</value>
   </data>
   <data name="&gt;&gt;cbTransparent.Type" xml:space="preserve">
-    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;cbTransparent.Parent" xml:space="preserve">
     <value>gbBackgroundColor</value>
@@ -316,10 +338,13 @@
     <value>0</value>
   </data>
   <data name="btnChangeColor.Location" type="System.Drawing.Point, System.Drawing">
-    <value>16, 48</value>
+    <value>19, 55</value>
+  </data>
+  <data name="btnChangeColor.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
   </data>
   <data name="btnChangeColor.Size" type="System.Drawing.Size, System.Drawing">
-    <value>200, 24</value>
+    <value>233, 28</value>
   </data>
   <data name="btnChangeColor.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -334,7 +359,7 @@
     <value>btnChangeColor</value>
   </data>
   <data name="&gt;&gt;btnChangeColor.Type" xml:space="preserve">
-    <value>ShareX.HelpersLib.ColorButton, ShareX.HelpersLib, Version=15.0.1.0, Culture=neutral, PublicKeyToken=null</value>
+    <value>ShareX.HelpersLib.ColorButton, ShareX.HelpersLib, Culture=neutral, PublicKeyToken=null</value>
   </data>
   <data name="&gt;&gt;btnChangeColor.Parent" xml:space="preserve">
     <value>gbBackgroundColor</value>
@@ -343,10 +368,13 @@
     <value>1</value>
   </data>
   <data name="btnOK.Location" type="System.Drawing.Point, System.Drawing">
-    <value>16, 176</value>
+    <value>19, 203</value>
+  </data>
+  <data name="btnOK.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
   </data>
   <data name="btnOK.Size" type="System.Drawing.Size, System.Drawing">
-    <value>112, 23</value>
+    <value>131, 27</value>
   </data>
   <data name="btnOK.TabIndex" type="System.Int32, mscorlib">
     <value>7</value>
@@ -358,7 +386,7 @@
     <value>btnOK</value>
   </data>
   <data name="&gt;&gt;btnOK.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;btnOK.Parent" xml:space="preserve">
     <value>$this</value>
@@ -367,10 +395,13 @@
     <value>2</value>
   </data>
   <data name="btnCancel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>136, 176</value>
+    <value>159, 203</value>
+  </data>
+  <data name="btnCancel.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
   </data>
   <data name="btnCancel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>112, 23</value>
+    <value>131, 27</value>
   </data>
   <data name="btnCancel.TabIndex" type="System.Int32, mscorlib">
     <value>8</value>
@@ -382,7 +413,7 @@
     <value>btnCancel</value>
   </data>
   <data name="&gt;&gt;btnCancel.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;btnCancel.Parent" xml:space="preserve">
     <value>$this</value>
@@ -391,10 +422,16 @@
     <value>1</value>
   </data>
   <data name="gbBackgroundColor.Location" type="System.Drawing.Point, System.Drawing">
-    <value>16, 80</value>
+    <value>19, 92</value>
+  </data>
+  <data name="gbBackgroundColor.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
+  </data>
+  <data name="gbBackgroundColor.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
   </data>
   <data name="gbBackgroundColor.Size" type="System.Drawing.Size, System.Drawing">
-    <value>232, 88</value>
+    <value>271, 102</value>
   </data>
   <data name="gbBackgroundColor.TabIndex" type="System.Int32, mscorlib">
     <value>6</value>
@@ -406,7 +443,7 @@
     <value>gbBackgroundColor</value>
   </data>
   <data name="&gt;&gt;gbBackgroundColor.Type" xml:space="preserve">
-    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;gbBackgroundColor.Parent" xml:space="preserve">
     <value>$this</value>
@@ -418,21 +455,24 @@
     <value>True</value>
   </metadata>
   <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
-    <value>6, 13</value>
+    <value>7, 15</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>262, 209</value>
+    <value>306, 241</value>
+  </data>
+  <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>4, 3, 4, 3</value>
   </data>
   <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
     <value>CenterScreen</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>ShareX - New image</value>
+    <value>ShareX - New Image</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>NewImageForm</value>
   </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
 </root>

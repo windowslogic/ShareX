@@ -29,59 +29,59 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(VideoThumbnailerForm));
-            this.txtMediaPath = new System.Windows.Forms.TextBox();
-            this.btnStart = new System.Windows.Forms.Button();
-            this.pgOptions = new System.Windows.Forms.PropertyGrid();
-            this.btnBrowse = new System.Windows.Forms.Button();
-            this.pbProgress = new System.Windows.Forms.ProgressBar();
-            this.SuspendLayout();
+            txtMediaPath = new System.Windows.Forms.TextBox();
+            btnStart = new System.Windows.Forms.Button();
+            pgOptions = new System.Windows.Forms.PropertyGrid();
+            btnBrowse = new System.Windows.Forms.Button();
+            pbProgress = new System.Windows.Forms.ProgressBar();
+            SuspendLayout();
             // 
             // txtMediaPath
             // 
-            resources.ApplyResources(this.txtMediaPath, "txtMediaPath");
-            this.txtMediaPath.Name = "txtMediaPath";
+            resources.ApplyResources(txtMediaPath, "txtMediaPath");
+            txtMediaPath.Name = "txtMediaPath";
             // 
             // btnStart
             // 
-            resources.ApplyResources(this.btnStart, "btnStart");
-            this.btnStart.Name = "btnStart";
-            this.btnStart.UseVisualStyleBackColor = true;
-            this.btnStart.Click += new System.EventHandler(this.btnStart_Click);
+            resources.ApplyResources(btnStart, "btnStart");
+            btnStart.Name = "btnStart";
+            btnStart.UseVisualStyleBackColor = true;
+            btnStart.Click += btnStart_Click;
             // 
             // pgOptions
             // 
-            resources.ApplyResources(this.pgOptions, "pgOptions");
-            this.pgOptions.Name = "pgOptions";
-            this.pgOptions.PropertySort = System.Windows.Forms.PropertySort.Categorized;
-            this.pgOptions.ToolbarVisible = false;
+            resources.ApplyResources(pgOptions, "pgOptions");
+            pgOptions.BackColor = System.Drawing.SystemColors.Window;
+            pgOptions.Name = "pgOptions";
+            pgOptions.PropertySort = System.Windows.Forms.PropertySort.Categorized;
+            pgOptions.ToolbarVisible = false;
             // 
             // btnBrowse
             // 
-            resources.ApplyResources(this.btnBrowse, "btnBrowse");
-            this.btnBrowse.Name = "btnBrowse";
-            this.btnBrowse.UseVisualStyleBackColor = true;
-            this.btnBrowse.Click += new System.EventHandler(this.btnBrowse_Click);
+            resources.ApplyResources(btnBrowse, "btnBrowse");
+            btnBrowse.Name = "btnBrowse";
+            btnBrowse.UseVisualStyleBackColor = true;
+            btnBrowse.Click += btnBrowse_Click;
             // 
             // pbProgress
             // 
-            resources.ApplyResources(this.pbProgress, "pbProgress");
-            this.pbProgress.Name = "pbProgress";
+            resources.ApplyResources(pbProgress, "pbProgress");
+            pbProgress.Name = "pbProgress";
             // 
             // VideoThumbnailerForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.btnBrowse);
-            this.Controls.Add(this.pgOptions);
-            this.Controls.Add(this.txtMediaPath);
-            this.Controls.Add(this.btnStart);
-            this.Controls.Add(this.pbProgress);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.Name = "VideoThumbnailerForm";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(btnBrowse);
+            Controls.Add(pgOptions);
+            Controls.Add(txtMediaPath);
+            Controls.Add(btnStart);
+            Controls.Add(pbProgress);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            Name = "VideoThumbnailerForm";
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

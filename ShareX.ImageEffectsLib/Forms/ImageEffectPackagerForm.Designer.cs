@@ -29,83 +29,83 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ImageEffectPackagerForm));
-            this.btnPackage = new System.Windows.Forms.Button();
-            this.lblAssetsFolderPath = new System.Windows.Forms.Label();
-            this.lblPackageFilePath = new System.Windows.Forms.Label();
-            this.txtPackageFilePath = new System.Windows.Forms.TextBox();
-            this.btnPackageFilePathBrowse = new System.Windows.Forms.Button();
-            this.txtAssetsFolderPath = new System.Windows.Forms.TextBox();
-            this.btnAssetsFolderPathBrowse = new System.Windows.Forms.Button();
-            this.btnOpenImageEffectsFolder = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            btnPackage = new System.Windows.Forms.Button();
+            lblAssetsFolderPath = new System.Windows.Forms.Label();
+            lblPackageFilePath = new System.Windows.Forms.Label();
+            txtPackageFilePath = new System.Windows.Forms.TextBox();
+            btnPackageFilePathBrowse = new System.Windows.Forms.Button();
+            txtAssetsFolderPath = new System.Windows.Forms.TextBox();
+            btnAssetsFolderPathBrowse = new System.Windows.Forms.Button();
+            btnOpenImageEffectsFolder = new System.Windows.Forms.Button();
+            SuspendLayout();
             // 
             // btnPackage
             // 
-            resources.ApplyResources(this.btnPackage, "btnPackage");
-            this.btnPackage.Name = "btnPackage";
-            this.btnPackage.UseVisualStyleBackColor = true;
-            this.btnPackage.Click += new System.EventHandler(this.btnPackage_Click);
+            resources.ApplyResources(btnPackage, "btnPackage");
+            btnPackage.Name = "btnPackage";
+            btnPackage.UseVisualStyleBackColor = true;
+            btnPackage.Click += btnPackage_Click;
             // 
             // lblAssetsFolderPath
             // 
-            resources.ApplyResources(this.lblAssetsFolderPath, "lblAssetsFolderPath");
-            this.lblAssetsFolderPath.Name = "lblAssetsFolderPath";
+            resources.ApplyResources(lblAssetsFolderPath, "lblAssetsFolderPath");
+            lblAssetsFolderPath.Name = "lblAssetsFolderPath";
             // 
             // lblPackageFilePath
             // 
-            resources.ApplyResources(this.lblPackageFilePath, "lblPackageFilePath");
-            this.lblPackageFilePath.Name = "lblPackageFilePath";
+            resources.ApplyResources(lblPackageFilePath, "lblPackageFilePath");
+            lblPackageFilePath.Name = "lblPackageFilePath";
             // 
             // txtPackageFilePath
             // 
-            resources.ApplyResources(this.txtPackageFilePath, "txtPackageFilePath");
-            this.txtPackageFilePath.Name = "txtPackageFilePath";
-            this.txtPackageFilePath.TextChanged += new System.EventHandler(this.txtPackageFilePath_TextChanged);
+            resources.ApplyResources(txtPackageFilePath, "txtPackageFilePath");
+            txtPackageFilePath.Name = "txtPackageFilePath";
+            txtPackageFilePath.TextChanged += txtPackageFilePath_TextChanged;
             // 
             // btnPackageFilePathBrowse
             // 
-            resources.ApplyResources(this.btnPackageFilePathBrowse, "btnPackageFilePathBrowse");
-            this.btnPackageFilePathBrowse.Name = "btnPackageFilePathBrowse";
-            this.btnPackageFilePathBrowse.UseVisualStyleBackColor = true;
-            this.btnPackageFilePathBrowse.Click += new System.EventHandler(this.btnPackageFilePathBrowse_Click);
+            resources.ApplyResources(btnPackageFilePathBrowse, "btnPackageFilePathBrowse");
+            btnPackageFilePathBrowse.Name = "btnPackageFilePathBrowse";
+            btnPackageFilePathBrowse.UseVisualStyleBackColor = true;
+            btnPackageFilePathBrowse.Click += btnPackageFilePathBrowse_Click;
             // 
             // txtAssetsFolderPath
             // 
-            resources.ApplyResources(this.txtAssetsFolderPath, "txtAssetsFolderPath");
-            this.txtAssetsFolderPath.Name = "txtAssetsFolderPath";
-            this.txtAssetsFolderPath.TextChanged += new System.EventHandler(this.txtAssetsFolderPath_TextChanged);
+            resources.ApplyResources(txtAssetsFolderPath, "txtAssetsFolderPath");
+            txtAssetsFolderPath.Name = "txtAssetsFolderPath";
+            txtAssetsFolderPath.TextChanged += txtAssetsFolderPath_TextChanged;
             // 
             // btnAssetsFolderPathBrowse
             // 
-            resources.ApplyResources(this.btnAssetsFolderPathBrowse, "btnAssetsFolderPathBrowse");
-            this.btnAssetsFolderPathBrowse.Name = "btnAssetsFolderPathBrowse";
-            this.btnAssetsFolderPathBrowse.UseVisualStyleBackColor = true;
-            this.btnAssetsFolderPathBrowse.Click += new System.EventHandler(this.btnAssetsFolderPathBrowse_Click);
+            resources.ApplyResources(btnAssetsFolderPathBrowse, "btnAssetsFolderPathBrowse");
+            btnAssetsFolderPathBrowse.Name = "btnAssetsFolderPathBrowse";
+            btnAssetsFolderPathBrowse.UseVisualStyleBackColor = true;
+            btnAssetsFolderPathBrowse.Click += btnAssetsFolderPathBrowse_Click;
             // 
             // btnOpenImageEffectsFolder
             // 
-            resources.ApplyResources(this.btnOpenImageEffectsFolder, "btnOpenImageEffectsFolder");
-            this.btnOpenImageEffectsFolder.Name = "btnOpenImageEffectsFolder";
-            this.btnOpenImageEffectsFolder.UseVisualStyleBackColor = true;
-            this.btnOpenImageEffectsFolder.Click += new System.EventHandler(this.btnOpenImageEffectsFolder_Click);
+            resources.ApplyResources(btnOpenImageEffectsFolder, "btnOpenImageEffectsFolder");
+            btnOpenImageEffectsFolder.Name = "btnOpenImageEffectsFolder";
+            btnOpenImageEffectsFolder.UseVisualStyleBackColor = true;
+            btnOpenImageEffectsFolder.Click += btnOpenImageEffectsFolder_Click;
             // 
             // ImageEffectPackagerForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.Controls.Add(this.btnOpenImageEffectsFolder);
-            this.Controls.Add(this.btnAssetsFolderPathBrowse);
-            this.Controls.Add(this.txtAssetsFolderPath);
-            this.Controls.Add(this.btnPackageFilePathBrowse);
-            this.Controls.Add(this.txtPackageFilePath);
-            this.Controls.Add(this.lblPackageFilePath);
-            this.Controls.Add(this.lblAssetsFolderPath);
-            this.Controls.Add(this.btnPackage);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "ImageEffectPackagerForm";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            Controls.Add(btnOpenImageEffectsFolder);
+            Controls.Add(btnAssetsFolderPathBrowse);
+            Controls.Add(txtAssetsFolderPath);
+            Controls.Add(btnPackageFilePathBrowse);
+            Controls.Add(txtPackageFilePath);
+            Controls.Add(lblPackageFilePath);
+            Controls.Add(lblAssetsFolderPath);
+            Controls.Add(btnPackage);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "ImageEffectPackagerForm";
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

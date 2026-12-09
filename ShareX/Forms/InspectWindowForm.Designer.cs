@@ -29,128 +29,116 @@ namespace ShareX
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(InspectWindowForm));
-            this.rtbInfo = new System.Windows.Forms.RichTextBox();
-            this.pInfo = new System.Windows.Forms.Panel();
-            this.btnInspectWindow = new System.Windows.Forms.Button();
-            this.btnInspectControl = new System.Windows.Forms.Button();
-            this.btnRefresh = new System.Windows.Forms.Button();
-            this.cmsWindowList = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.cbTopMost = new System.Windows.Forms.CheckBox();
-            this.lblOpacity = new System.Windows.Forms.Label();
-            this.nudOpacity = new System.Windows.Forms.NumericUpDown();
-            this.lblOpacityTip = new System.Windows.Forms.Label();
-            this.mbWindowList = new ShareX.HelpersLib.MenuButton();
-            this.pInfo.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudOpacity)).BeginInit();
-            this.SuspendLayout();
+            rtbInfo = new System.Windows.Forms.RichTextBox();
+            pInfo = new System.Windows.Forms.Panel();
+            btnInspectWindow = new System.Windows.Forms.Button();
+            btnInspectControl = new System.Windows.Forms.Button();
+            btnRefresh = new System.Windows.Forms.Button();
+            cmsWindowList = new System.Windows.Forms.ContextMenuStrip(components);
+            cbTopMost = new System.Windows.Forms.CheckBox();
+            lblOpacity = new System.Windows.Forms.Label();
+            nudOpacity = new System.Windows.Forms.NumericUpDown();
+            lblOpacityTip = new System.Windows.Forms.Label();
+            mbWindowList = new ShareX.HelpersLib.MenuButton();
+            pInfo.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)nudOpacity).BeginInit();
+            SuspendLayout();
             // 
             // rtbInfo
             // 
-            this.rtbInfo.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.rtbInfo.DetectUrls = false;
-            resources.ApplyResources(this.rtbInfo, "rtbInfo");
-            this.rtbInfo.Name = "rtbInfo";
-            this.rtbInfo.ReadOnly = true;
+            rtbInfo.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            rtbInfo.DetectUrls = false;
+            resources.ApplyResources(rtbInfo, "rtbInfo");
+            rtbInfo.Name = "rtbInfo";
+            rtbInfo.ReadOnly = true;
             // 
             // pInfo
             // 
-            resources.ApplyResources(this.pInfo, "pInfo");
-            this.pInfo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pInfo.Controls.Add(this.rtbInfo);
-            this.pInfo.Name = "pInfo";
+            resources.ApplyResources(pInfo, "pInfo");
+            pInfo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            pInfo.Controls.Add(rtbInfo);
+            pInfo.Name = "pInfo";
             // 
             // btnInspectWindow
             // 
-            resources.ApplyResources(this.btnInspectWindow, "btnInspectWindow");
-            this.btnInspectWindow.Name = "btnInspectWindow";
-            this.btnInspectWindow.UseVisualStyleBackColor = true;
-            this.btnInspectWindow.Click += new System.EventHandler(this.btnInspectWindow_Click);
+            resources.ApplyResources(btnInspectWindow, "btnInspectWindow");
+            btnInspectWindow.Name = "btnInspectWindow";
+            btnInspectWindow.UseVisualStyleBackColor = true;
+            btnInspectWindow.Click += btnInspectWindow_Click;
             // 
             // btnInspectControl
             // 
-            resources.ApplyResources(this.btnInspectControl, "btnInspectControl");
-            this.btnInspectControl.Name = "btnInspectControl";
-            this.btnInspectControl.UseVisualStyleBackColor = true;
-            this.btnInspectControl.Click += new System.EventHandler(this.btnInspectControl_Click);
+            resources.ApplyResources(btnInspectControl, "btnInspectControl");
+            btnInspectControl.Name = "btnInspectControl";
+            btnInspectControl.UseVisualStyleBackColor = true;
+            btnInspectControl.Click += btnInspectControl_Click;
             // 
             // btnRefresh
             // 
-            resources.ApplyResources(this.btnRefresh, "btnRefresh");
-            this.btnRefresh.Name = "btnRefresh";
-            this.btnRefresh.UseVisualStyleBackColor = true;
-            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click);
+            resources.ApplyResources(btnRefresh, "btnRefresh");
+            btnRefresh.Name = "btnRefresh";
+            btnRefresh.UseVisualStyleBackColor = true;
+            btnRefresh.Click += btnRefresh_Click;
             // 
             // cmsWindowList
             // 
-            this.cmsWindowList.Name = "cmsWindowList";
-            resources.ApplyResources(this.cmsWindowList, "cmsWindowList");
+            cmsWindowList.Name = "cmsWindowList";
+            resources.ApplyResources(cmsWindowList, "cmsWindowList");
             // 
             // cbTopMost
             // 
-            resources.ApplyResources(this.cbTopMost, "cbTopMost");
-            this.cbTopMost.Name = "cbTopMost";
-            this.cbTopMost.UseVisualStyleBackColor = true;
-            this.cbTopMost.CheckedChanged += new System.EventHandler(this.cbTopMost_CheckedChanged);
+            resources.ApplyResources(cbTopMost, "cbTopMost");
+            cbTopMost.Name = "cbTopMost";
+            cbTopMost.UseVisualStyleBackColor = true;
+            cbTopMost.CheckedChanged += cbTopMost_CheckedChanged;
             // 
             // lblOpacity
             // 
-            resources.ApplyResources(this.lblOpacity, "lblOpacity");
-            this.lblOpacity.Name = "lblOpacity";
+            resources.ApplyResources(lblOpacity, "lblOpacity");
+            lblOpacity.Name = "lblOpacity";
             // 
             // nudOpacity
             // 
-            this.nudOpacity.Increment = new decimal(new int[] {
-            10,
-            0,
-            0,
-            0});
-            resources.ApplyResources(this.nudOpacity, "nudOpacity");
-            this.nudOpacity.Minimum = new decimal(new int[] {
-            10,
-            0,
-            0,
-            0});
-            this.nudOpacity.Name = "nudOpacity";
-            this.nudOpacity.Value = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            this.nudOpacity.ValueChanged += new System.EventHandler(this.nudOpacity_ValueChanged);
+            nudOpacity.Increment = new decimal(new int[] { 10, 0, 0, 0 });
+            resources.ApplyResources(nudOpacity, "nudOpacity");
+            nudOpacity.Minimum = new decimal(new int[] { 10, 0, 0, 0 });
+            nudOpacity.Name = "nudOpacity";
+            nudOpacity.Value = new decimal(new int[] { 100, 0, 0, 0 });
+            nudOpacity.ValueChanged += nudOpacity_ValueChanged;
             // 
             // lblOpacityTip
             // 
-            resources.ApplyResources(this.lblOpacityTip, "lblOpacityTip");
-            this.lblOpacityTip.Name = "lblOpacityTip";
+            resources.ApplyResources(lblOpacityTip, "lblOpacityTip");
+            lblOpacityTip.Name = "lblOpacityTip";
             // 
             // mbWindowList
             // 
-            resources.ApplyResources(this.mbWindowList, "mbWindowList");
-            this.mbWindowList.Menu = this.cmsWindowList;
-            this.mbWindowList.Name = "mbWindowList";
-            this.mbWindowList.UseVisualStyleBackColor = true;
-            this.mbWindowList.MouseDown += new System.Windows.Forms.MouseEventHandler(this.mbWindowList_MouseDown);
+            resources.ApplyResources(mbWindowList, "mbWindowList");
+            mbWindowList.Menu = cmsWindowList;
+            mbWindowList.Name = "mbWindowList";
+            mbWindowList.UseVisualStyleBackColor = true;
+            mbWindowList.MouseDown += mbWindowList_MouseDown;
             // 
             // InspectWindowForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.lblOpacityTip);
-            this.Controls.Add(this.nudOpacity);
-            this.Controls.Add(this.lblOpacity);
-            this.Controls.Add(this.cbTopMost);
-            this.Controls.Add(this.mbWindowList);
-            this.Controls.Add(this.btnRefresh);
-            this.Controls.Add(this.btnInspectControl);
-            this.Controls.Add(this.btnInspectWindow);
-            this.Controls.Add(this.pInfo);
-            this.Name = "InspectWindowForm";
-            this.pInfo.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.nudOpacity)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            Controls.Add(lblOpacityTip);
+            Controls.Add(nudOpacity);
+            Controls.Add(lblOpacity);
+            Controls.Add(cbTopMost);
+            Controls.Add(mbWindowList);
+            Controls.Add(btnRefresh);
+            Controls.Add(btnInspectControl);
+            Controls.Add(btnInspectWindow);
+            Controls.Add(pInfo);
+            Name = "InspectWindowForm";
+            pInfo.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)nudOpacity).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

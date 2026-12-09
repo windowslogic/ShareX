@@ -28,339 +28,334 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ImageEffectsForm));
-            this.btnSaveImage = new System.Windows.Forms.Button();
-            this.cmsEffects = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.cmsLoadImage = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.tsmiLoadImageFromFile = new System.Windows.Forms.ToolStripMenuItem();
-            this.tsmiLoadImageFromClipboard = new System.Windows.Forms.ToolStripMenuItem();
-            this.lblPresetName = new System.Windows.Forms.Label();
-            this.txtPresetName = new System.Windows.Forms.TextBox();
-            this.btnClose = new System.Windows.Forms.Button();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.btnUploadImage = new System.Windows.Forms.Button();
-            this.lblPresets = new System.Windows.Forms.Label();
-            this.btnPackager = new System.Windows.Forms.Button();
-            this.btnPresetNew = new System.Windows.Forms.Button();
-            this.btnPresetRemove = new System.Windows.Forms.Button();
-            this.btnPresetDuplicate = new System.Windows.Forms.Button();
-            this.lblEffects = new System.Windows.Forms.Label();
-            this.btnEffectAdd = new System.Windows.Forms.Button();
-            this.btnEffectRemove = new System.Windows.Forms.Button();
-            this.btnEffectDuplicate = new System.Windows.Forms.Button();
-            this.btnEffectClear = new System.Windows.Forms.Button();
-            this.btnEffectRefresh = new System.Windows.Forms.Button();
-            this.ttMain = new System.Windows.Forms.ToolTip(this.components);
-            this.pgSettings = new System.Windows.Forms.PropertyGrid();
-            this.btnImageEffects = new System.Windows.Forms.Button();
-            this.lblEffectName = new System.Windows.Forms.Label();
-            this.txtEffectName = new System.Windows.Forms.TextBox();
-            this.pbResult = new ShareX.HelpersLib.MyPictureBox();
-            this.lvPresets = new ShareX.HelpersLib.MyListView();
-            this.chPreset = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.mbLoadImage = new ShareX.HelpersLib.MenuButton();
-            this.lvEffects = new ShareX.HelpersLib.MyListView();
-            this.chEffect = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.cmsLoadImage.SuspendLayout();
-            this.SuspendLayout();
+            btnSaveImage = new System.Windows.Forms.Button();
+            cmsEffects = new System.Windows.Forms.ContextMenuStrip(components);
+            cmsLoadImage = new System.Windows.Forms.ContextMenuStrip(components);
+            tsmiLoadImageFromFile = new System.Windows.Forms.ToolStripMenuItem();
+            tsmiLoadImageFromClipboard = new System.Windows.Forms.ToolStripMenuItem();
+            lblPresetName = new System.Windows.Forms.Label();
+            txtPresetName = new System.Windows.Forms.TextBox();
+            btnClose = new System.Windows.Forms.Button();
+            btnOK = new System.Windows.Forms.Button();
+            btnUploadImage = new System.Windows.Forms.Button();
+            lblPresets = new System.Windows.Forms.Label();
+            btnPackager = new System.Windows.Forms.Button();
+            btnPresetNew = new System.Windows.Forms.Button();
+            btnPresetRemove = new System.Windows.Forms.Button();
+            btnPresetDuplicate = new System.Windows.Forms.Button();
+            lblEffects = new System.Windows.Forms.Label();
+            btnEffectAdd = new System.Windows.Forms.Button();
+            btnEffectRemove = new System.Windows.Forms.Button();
+            btnEffectDuplicate = new System.Windows.Forms.Button();
+            btnEffectClear = new System.Windows.Forms.Button();
+            btnEffectRefresh = new System.Windows.Forms.Button();
+            ttMain = new System.Windows.Forms.ToolTip(components);
+            pgSettings = new System.Windows.Forms.PropertyGrid();
+            btnImageEffects = new System.Windows.Forms.Button();
+            lblEffectName = new System.Windows.Forms.Label();
+            txtEffectName = new System.Windows.Forms.TextBox();
+            pbResult = new ShareX.HelpersLib.MyPictureBox();
+            lvPresets = new ShareX.HelpersLib.MyListView();
+            chPreset = new System.Windows.Forms.ColumnHeader();
+            mbLoadImage = new ShareX.HelpersLib.MenuButton();
+            lvEffects = new ShareX.HelpersLib.MyListView();
+            chEffect = new System.Windows.Forms.ColumnHeader();
+            cmsLoadImage.SuspendLayout();
+            SuspendLayout();
             // 
             // btnSaveImage
             // 
-            resources.ApplyResources(this.btnSaveImage, "btnSaveImage");
-            this.btnSaveImage.Name = "btnSaveImage";
-            this.btnSaveImage.UseVisualStyleBackColor = true;
-            this.btnSaveImage.Click += new System.EventHandler(this.btnSaveImage_Click);
+            resources.ApplyResources(btnSaveImage, "btnSaveImage");
+            btnSaveImage.Name = "btnSaveImage";
+            btnSaveImage.UseVisualStyleBackColor = true;
+            btnSaveImage.Click += btnSaveImage_Click;
             // 
             // cmsEffects
             // 
-            this.cmsEffects.Name = "cmsEffects";
-            this.cmsEffects.ShowImageMargin = false;
-            resources.ApplyResources(this.cmsEffects, "cmsEffects");
+            cmsEffects.Name = "cmsEffects";
+            cmsEffects.ShowImageMargin = false;
+            resources.ApplyResources(cmsEffects, "cmsEffects");
             // 
             // cmsLoadImage
             // 
-            this.cmsLoadImage.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tsmiLoadImageFromFile,
-            this.tsmiLoadImageFromClipboard});
-            this.cmsLoadImage.Name = "cmsLoadImage";
-            this.cmsLoadImage.ShowImageMargin = false;
-            resources.ApplyResources(this.cmsLoadImage, "cmsLoadImage");
+            cmsLoadImage.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { tsmiLoadImageFromFile, tsmiLoadImageFromClipboard });
+            cmsLoadImage.Name = "cmsLoadImage";
+            cmsLoadImage.ShowImageMargin = false;
+            resources.ApplyResources(cmsLoadImage, "cmsLoadImage");
             // 
             // tsmiLoadImageFromFile
             // 
-            this.tsmiLoadImageFromFile.Name = "tsmiLoadImageFromFile";
-            resources.ApplyResources(this.tsmiLoadImageFromFile, "tsmiLoadImageFromFile");
-            this.tsmiLoadImageFromFile.Click += new System.EventHandler(this.tsmiLoadImageFromFile_Click);
+            tsmiLoadImageFromFile.Name = "tsmiLoadImageFromFile";
+            resources.ApplyResources(tsmiLoadImageFromFile, "tsmiLoadImageFromFile");
+            tsmiLoadImageFromFile.Click += tsmiLoadImageFromFile_Click;
             // 
             // tsmiLoadImageFromClipboard
             // 
-            this.tsmiLoadImageFromClipboard.Name = "tsmiLoadImageFromClipboard";
-            resources.ApplyResources(this.tsmiLoadImageFromClipboard, "tsmiLoadImageFromClipboard");
-            this.tsmiLoadImageFromClipboard.Click += new System.EventHandler(this.tsmiLoadImageFromClipboard_Click);
+            tsmiLoadImageFromClipboard.Name = "tsmiLoadImageFromClipboard";
+            resources.ApplyResources(tsmiLoadImageFromClipboard, "tsmiLoadImageFromClipboard");
+            tsmiLoadImageFromClipboard.Click += tsmiLoadImageFromClipboard_Click;
             // 
             // lblPresetName
             // 
-            resources.ApplyResources(this.lblPresetName, "lblPresetName");
-            this.lblPresetName.Name = "lblPresetName";
+            resources.ApplyResources(lblPresetName, "lblPresetName");
+            lblPresetName.Name = "lblPresetName";
             // 
             // txtPresetName
             // 
-            resources.ApplyResources(this.txtPresetName, "txtPresetName");
-            this.txtPresetName.Name = "txtPresetName";
-            this.txtPresetName.TextChanged += new System.EventHandler(this.txtPresetName_TextChanged);
+            resources.ApplyResources(txtPresetName, "txtPresetName");
+            txtPresetName.Name = "txtPresetName";
+            txtPresetName.TextChanged += txtPresetName_TextChanged;
             // 
             // btnClose
             // 
-            resources.ApplyResources(this.btnClose, "btnClose");
-            this.btnClose.Name = "btnClose";
-            this.btnClose.UseVisualStyleBackColor = true;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            resources.ApplyResources(btnClose, "btnClose");
+            btnClose.Name = "btnClose";
+            btnClose.UseVisualStyleBackColor = true;
+            btnClose.Click += btnClose_Click;
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // btnUploadImage
             // 
-            resources.ApplyResources(this.btnUploadImage, "btnUploadImage");
-            this.btnUploadImage.Name = "btnUploadImage";
-            this.btnUploadImage.UseVisualStyleBackColor = true;
-            this.btnUploadImage.Click += new System.EventHandler(this.btnUploadImage_Click);
+            resources.ApplyResources(btnUploadImage, "btnUploadImage");
+            btnUploadImage.Name = "btnUploadImage";
+            btnUploadImage.UseVisualStyleBackColor = true;
+            btnUploadImage.Click += btnUploadImage_Click;
             // 
             // lblPresets
             // 
-            resources.ApplyResources(this.lblPresets, "lblPresets");
-            this.lblPresets.Name = "lblPresets";
+            resources.ApplyResources(lblPresets, "lblPresets");
+            lblPresets.Name = "lblPresets";
             // 
             // btnPackager
             // 
-            resources.ApplyResources(this.btnPackager, "btnPackager");
-            this.btnPackager.Name = "btnPackager";
-            this.btnPackager.UseVisualStyleBackColor = true;
-            this.btnPackager.Click += new System.EventHandler(this.btnPackager_Click);
+            resources.ApplyResources(btnPackager, "btnPackager");
+            btnPackager.Name = "btnPackager";
+            btnPackager.UseVisualStyleBackColor = true;
+            btnPackager.Click += btnPackager_Click;
             // 
             // btnPresetNew
             // 
-            this.btnPresetNew.Image = global::ShareX.ImageEffectsLib.Properties.Resources.plus;
-            resources.ApplyResources(this.btnPresetNew, "btnPresetNew");
-            this.btnPresetNew.Name = "btnPresetNew";
-            this.ttMain.SetToolTip(this.btnPresetNew, resources.GetString("btnPresetNew.ToolTip"));
-            this.btnPresetNew.UseVisualStyleBackColor = true;
-            this.btnPresetNew.Click += new System.EventHandler(this.btnPresetNew_Click);
+            btnPresetNew.Image = Properties.Resources.plus;
+            resources.ApplyResources(btnPresetNew, "btnPresetNew");
+            btnPresetNew.Name = "btnPresetNew";
+            ttMain.SetToolTip(btnPresetNew, resources.GetString("btnPresetNew.ToolTip"));
+            btnPresetNew.UseVisualStyleBackColor = true;
+            btnPresetNew.Click += btnPresetNew_Click;
             // 
             // btnPresetRemove
             // 
-            this.btnPresetRemove.Image = global::ShareX.ImageEffectsLib.Properties.Resources.minus;
-            resources.ApplyResources(this.btnPresetRemove, "btnPresetRemove");
-            this.btnPresetRemove.Name = "btnPresetRemove";
-            this.ttMain.SetToolTip(this.btnPresetRemove, resources.GetString("btnPresetRemove.ToolTip"));
-            this.btnPresetRemove.UseVisualStyleBackColor = true;
-            this.btnPresetRemove.Click += new System.EventHandler(this.btnPresetRemove_Click);
+            btnPresetRemove.Image = Properties.Resources.minus;
+            resources.ApplyResources(btnPresetRemove, "btnPresetRemove");
+            btnPresetRemove.Name = "btnPresetRemove";
+            ttMain.SetToolTip(btnPresetRemove, resources.GetString("btnPresetRemove.ToolTip"));
+            btnPresetRemove.UseVisualStyleBackColor = true;
+            btnPresetRemove.Click += btnPresetRemove_Click;
             // 
             // btnPresetDuplicate
             // 
-            this.btnPresetDuplicate.Image = global::ShareX.ImageEffectsLib.Properties.Resources.document_copy;
-            resources.ApplyResources(this.btnPresetDuplicate, "btnPresetDuplicate");
-            this.btnPresetDuplicate.Name = "btnPresetDuplicate";
-            this.ttMain.SetToolTip(this.btnPresetDuplicate, resources.GetString("btnPresetDuplicate.ToolTip"));
-            this.btnPresetDuplicate.UseVisualStyleBackColor = true;
-            this.btnPresetDuplicate.Click += new System.EventHandler(this.btnPresetDuplicate_Click);
+            btnPresetDuplicate.Image = Properties.Resources.document_copy;
+            resources.ApplyResources(btnPresetDuplicate, "btnPresetDuplicate");
+            btnPresetDuplicate.Name = "btnPresetDuplicate";
+            ttMain.SetToolTip(btnPresetDuplicate, resources.GetString("btnPresetDuplicate.ToolTip"));
+            btnPresetDuplicate.UseVisualStyleBackColor = true;
+            btnPresetDuplicate.Click += btnPresetDuplicate_Click;
             // 
             // lblEffects
             // 
-            resources.ApplyResources(this.lblEffects, "lblEffects");
-            this.lblEffects.Name = "lblEffects";
+            resources.ApplyResources(lblEffects, "lblEffects");
+            lblEffects.Name = "lblEffects";
             // 
             // btnEffectAdd
             // 
-            this.btnEffectAdd.Image = global::ShareX.ImageEffectsLib.Properties.Resources.plus;
-            resources.ApplyResources(this.btnEffectAdd, "btnEffectAdd");
-            this.btnEffectAdd.Name = "btnEffectAdd";
-            this.ttMain.SetToolTip(this.btnEffectAdd, resources.GetString("btnEffectAdd.ToolTip"));
-            this.btnEffectAdd.UseVisualStyleBackColor = true;
-            this.btnEffectAdd.Click += new System.EventHandler(this.btnEffectAdd_Click);
+            btnEffectAdd.Image = Properties.Resources.plus;
+            resources.ApplyResources(btnEffectAdd, "btnEffectAdd");
+            btnEffectAdd.Name = "btnEffectAdd";
+            ttMain.SetToolTip(btnEffectAdd, resources.GetString("btnEffectAdd.ToolTip"));
+            btnEffectAdd.UseVisualStyleBackColor = true;
+            btnEffectAdd.Click += btnEffectAdd_Click;
             // 
             // btnEffectRemove
             // 
-            this.btnEffectRemove.Image = global::ShareX.ImageEffectsLib.Properties.Resources.minus;
-            resources.ApplyResources(this.btnEffectRemove, "btnEffectRemove");
-            this.btnEffectRemove.Name = "btnEffectRemove";
-            this.ttMain.SetToolTip(this.btnEffectRemove, resources.GetString("btnEffectRemove.ToolTip"));
-            this.btnEffectRemove.UseVisualStyleBackColor = true;
-            this.btnEffectRemove.Click += new System.EventHandler(this.btnEffectRemove_Click);
+            btnEffectRemove.Image = Properties.Resources.minus;
+            resources.ApplyResources(btnEffectRemove, "btnEffectRemove");
+            btnEffectRemove.Name = "btnEffectRemove";
+            ttMain.SetToolTip(btnEffectRemove, resources.GetString("btnEffectRemove.ToolTip"));
+            btnEffectRemove.UseVisualStyleBackColor = true;
+            btnEffectRemove.Click += btnEffectRemove_Click;
             // 
             // btnEffectDuplicate
             // 
-            this.btnEffectDuplicate.Image = global::ShareX.ImageEffectsLib.Properties.Resources.document_copy;
-            resources.ApplyResources(this.btnEffectDuplicate, "btnEffectDuplicate");
-            this.btnEffectDuplicate.Name = "btnEffectDuplicate";
-            this.ttMain.SetToolTip(this.btnEffectDuplicate, resources.GetString("btnEffectDuplicate.ToolTip"));
-            this.btnEffectDuplicate.UseVisualStyleBackColor = true;
-            this.btnEffectDuplicate.Click += new System.EventHandler(this.btnEffectDuplicate_Click);
+            btnEffectDuplicate.Image = Properties.Resources.document_copy;
+            resources.ApplyResources(btnEffectDuplicate, "btnEffectDuplicate");
+            btnEffectDuplicate.Name = "btnEffectDuplicate";
+            ttMain.SetToolTip(btnEffectDuplicate, resources.GetString("btnEffectDuplicate.ToolTip"));
+            btnEffectDuplicate.UseVisualStyleBackColor = true;
+            btnEffectDuplicate.Click += btnEffectDuplicate_Click;
             // 
             // btnEffectClear
             // 
-            this.btnEffectClear.Image = global::ShareX.ImageEffectsLib.Properties.Resources.eraser;
-            resources.ApplyResources(this.btnEffectClear, "btnEffectClear");
-            this.btnEffectClear.Name = "btnEffectClear";
-            this.ttMain.SetToolTip(this.btnEffectClear, resources.GetString("btnEffectClear.ToolTip"));
-            this.btnEffectClear.UseVisualStyleBackColor = true;
-            this.btnEffectClear.Click += new System.EventHandler(this.btnEffectClear_Click);
+            btnEffectClear.Image = Properties.Resources.eraser;
+            resources.ApplyResources(btnEffectClear, "btnEffectClear");
+            btnEffectClear.Name = "btnEffectClear";
+            ttMain.SetToolTip(btnEffectClear, resources.GetString("btnEffectClear.ToolTip"));
+            btnEffectClear.UseVisualStyleBackColor = true;
+            btnEffectClear.Click += btnEffectClear_Click;
             // 
             // btnEffectRefresh
             // 
-            this.btnEffectRefresh.Image = global::ShareX.ImageEffectsLib.Properties.Resources.arrow_circle_double_135;
-            resources.ApplyResources(this.btnEffectRefresh, "btnEffectRefresh");
-            this.btnEffectRefresh.Name = "btnEffectRefresh";
-            this.ttMain.SetToolTip(this.btnEffectRefresh, resources.GetString("btnEffectRefresh.ToolTip"));
-            this.btnEffectRefresh.UseVisualStyleBackColor = true;
-            this.btnEffectRefresh.Click += new System.EventHandler(this.btnEffectRefresh_Click);
+            btnEffectRefresh.Image = Properties.Resources.arrow_circle_double_135;
+            resources.ApplyResources(btnEffectRefresh, "btnEffectRefresh");
+            btnEffectRefresh.Name = "btnEffectRefresh";
+            ttMain.SetToolTip(btnEffectRefresh, resources.GetString("btnEffectRefresh.ToolTip"));
+            btnEffectRefresh.UseVisualStyleBackColor = true;
+            btnEffectRefresh.Click += btnEffectRefresh_Click;
             // 
             // ttMain
             // 
-            this.ttMain.AutoPopDelay = 5000;
-            this.ttMain.InitialDelay = 200;
-            this.ttMain.ReshowDelay = 100;
+            ttMain.AutoPopDelay = 5000;
+            ttMain.InitialDelay = 200;
+            ttMain.ReshowDelay = 100;
             // 
             // pgSettings
             // 
-            resources.ApplyResources(this.pgSettings, "pgSettings");
-            this.pgSettings.Name = "pgSettings";
-            this.pgSettings.PropertySort = System.Windows.Forms.PropertySort.NoSort;
-            this.pgSettings.ToolbarVisible = false;
-            this.pgSettings.PropertyValueChanged += new System.Windows.Forms.PropertyValueChangedEventHandler(this.pgSettings_PropertyValueChanged);
+            resources.ApplyResources(pgSettings, "pgSettings");
+            pgSettings.BackColor = System.Drawing.SystemColors.Window;
+            pgSettings.Name = "pgSettings";
+            pgSettings.PropertySort = System.Windows.Forms.PropertySort.NoSort;
+            pgSettings.ToolbarVisible = false;
+            pgSettings.PropertyValueChanged += pgSettings_PropertyValueChanged;
             // 
             // btnImageEffects
             // 
-            resources.ApplyResources(this.btnImageEffects, "btnImageEffects");
-            this.btnImageEffects.Name = "btnImageEffects";
-            this.btnImageEffects.UseVisualStyleBackColor = true;
-            this.btnImageEffects.Click += new System.EventHandler(this.btnImageEffects_Click);
+            resources.ApplyResources(btnImageEffects, "btnImageEffects");
+            btnImageEffects.Name = "btnImageEffects";
+            btnImageEffects.UseVisualStyleBackColor = true;
+            btnImageEffects.Click += btnImageEffects_Click;
             // 
             // lblEffectName
             // 
-            resources.ApplyResources(this.lblEffectName, "lblEffectName");
-            this.lblEffectName.Name = "lblEffectName";
+            resources.ApplyResources(lblEffectName, "lblEffectName");
+            lblEffectName.Name = "lblEffectName";
             // 
             // txtEffectName
             // 
-            resources.ApplyResources(this.txtEffectName, "txtEffectName");
-            this.txtEffectName.Name = "txtEffectName";
-            this.txtEffectName.TextChanged += new System.EventHandler(this.txtEffectName_TextChanged);
+            resources.ApplyResources(txtEffectName, "txtEffectName");
+            txtEffectName.Name = "txtEffectName";
+            txtEffectName.TextChanged += txtEffectName_TextChanged;
             // 
             // pbResult
             // 
-            resources.ApplyResources(this.pbResult, "pbResult");
-            this.pbResult.BackColor = System.Drawing.SystemColors.Window;
-            this.pbResult.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pbResult.DrawCheckeredBackground = true;
-            this.pbResult.EnableRightClickMenu = true;
-            this.pbResult.FullscreenOnClick = true;
-            this.pbResult.Name = "pbResult";
-            this.pbResult.PictureBoxBackColor = System.Drawing.SystemColors.Control;
-            this.pbResult.ShowImageSizeLabel = true;
-            this.pbResult.DragDrop += new System.Windows.Forms.DragEventHandler(this.pbResult_DragDrop);
-            this.pbResult.DragEnter += new System.Windows.Forms.DragEventHandler(this.pbResult_DragEnter);
+            resources.ApplyResources(pbResult, "pbResult");
+            pbResult.BackColor = System.Drawing.SystemColors.Window;
+            pbResult.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            pbResult.DrawCheckeredBackground = true;
+            pbResult.EnableRightClickMenu = true;
+            pbResult.FullscreenOnClick = true;
+            pbResult.Name = "pbResult";
+            pbResult.PictureBoxBackColor = System.Drawing.SystemColors.Control;
+            pbResult.ShowImageSizeLabel = true;
+            pbResult.DragDrop += pbResult_DragDrop;
+            pbResult.DragEnter += pbResult_DragEnter;
             // 
             // lvPresets
             // 
-            this.lvPresets.AllowDrop = true;
-            this.lvPresets.AllowItemDrag = true;
-            resources.ApplyResources(this.lvPresets, "lvPresets");
-            this.lvPresets.AutoFillColumn = true;
-            this.lvPresets.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.chPreset});
-            this.lvPresets.DisableDeselect = true;
-            this.lvPresets.FullRowSelect = true;
-            this.lvPresets.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
-            this.lvPresets.HideSelection = false;
-            this.lvPresets.MultiSelect = false;
-            this.lvPresets.Name = "lvPresets";
-            this.lvPresets.UseCompatibleStateImageBehavior = false;
-            this.lvPresets.View = System.Windows.Forms.View.Details;
-            this.lvPresets.ItemMoving += new ShareX.HelpersLib.MyListView.ListViewItemMovedEventHandler(this.lvPresets_ItemMoving);
-            this.lvPresets.SelectedIndexChanged += new System.EventHandler(this.lvPresets_SelectedIndexChanged);
+            lvPresets.AllowDrop = true;
+            lvPresets.AllowItemDrag = true;
+            resources.ApplyResources(lvPresets, "lvPresets");
+            lvPresets.AutoFillColumn = true;
+            lvPresets.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] { chPreset });
+            lvPresets.DisableDeselect = true;
+            lvPresets.FullRowSelect = true;
+            lvPresets.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
+            lvPresets.MultiSelect = false;
+            lvPresets.Name = "lvPresets";
+            lvPresets.UseCompatibleStateImageBehavior = false;
+            lvPresets.View = System.Windows.Forms.View.Details;
+            lvPresets.ItemMoving += lvPresets_ItemMoving;
+            lvPresets.SelectedIndexChanged += lvPresets_SelectedIndexChanged;
             // 
             // chPreset
             // 
-            resources.ApplyResources(this.chPreset, "chPreset");
+            resources.ApplyResources(chPreset, "chPreset");
             // 
             // mbLoadImage
             // 
-            resources.ApplyResources(this.mbLoadImage, "mbLoadImage");
-            this.mbLoadImage.Menu = this.cmsLoadImage;
-            this.mbLoadImage.Name = "mbLoadImage";
-            this.mbLoadImage.UseVisualStyleBackColor = true;
+            resources.ApplyResources(mbLoadImage, "mbLoadImage");
+            mbLoadImage.Menu = cmsLoadImage;
+            mbLoadImage.Name = "mbLoadImage";
+            mbLoadImage.UseVisualStyleBackColor = true;
             // 
             // lvEffects
             // 
-            this.lvEffects.AllowDrop = true;
-            this.lvEffects.AllowItemDrag = true;
-            resources.ApplyResources(this.lvEffects, "lvEffects");
-            this.lvEffects.AutoFillColumn = true;
-            this.lvEffects.CheckBoxes = true;
-            this.lvEffects.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.chEffect});
-            this.lvEffects.DisableDeselect = true;
-            this.lvEffects.FullRowSelect = true;
-            this.lvEffects.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
-            this.lvEffects.HideSelection = false;
-            this.lvEffects.MultiSelect = false;
-            this.lvEffects.Name = "lvEffects";
-            this.lvEffects.UseCompatibleStateImageBehavior = false;
-            this.lvEffects.View = System.Windows.Forms.View.Details;
-            this.lvEffects.ItemMoved += new ShareX.HelpersLib.MyListView.ListViewItemMovedEventHandler(this.lvEffects_ItemMoved);
-            this.lvEffects.ItemChecked += new System.Windows.Forms.ItemCheckedEventHandler(this.lvEffects_ItemChecked);
-            this.lvEffects.SelectedIndexChanged += new System.EventHandler(this.lvEffects_SelectedIndexChanged);
-            this.lvEffects.KeyDown += new System.Windows.Forms.KeyEventHandler(this.lvEffects_KeyDown);
+            lvEffects.AllowDrop = true;
+            lvEffects.AllowItemDrag = true;
+            resources.ApplyResources(lvEffects, "lvEffects");
+            lvEffects.AutoFillColumn = true;
+            lvEffects.CheckBoxes = true;
+            lvEffects.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] { chEffect });
+            lvEffects.DisableDeselect = true;
+            lvEffects.FullRowSelect = true;
+            lvEffects.HeaderStyle = System.Windows.Forms.ColumnHeaderStyle.None;
+            lvEffects.MultiSelect = false;
+            lvEffects.Name = "lvEffects";
+            lvEffects.UseCompatibleStateImageBehavior = false;
+            lvEffects.View = System.Windows.Forms.View.Details;
+            lvEffects.ItemMoved += lvEffects_ItemMoved;
+            lvEffects.ItemChecked += lvEffects_ItemChecked;
+            lvEffects.SelectedIndexChanged += lvEffects_SelectedIndexChanged;
+            lvEffects.KeyDown += lvEffects_KeyDown;
             // 
             // chEffect
             // 
-            resources.ApplyResources(this.chEffect, "chEffect");
+            resources.ApplyResources(chEffect, "chEffect");
             // 
             // ImageEffectsForm
             // 
-            this.AllowDrop = true;
+            AllowDrop = true;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.txtEffectName);
-            this.Controls.Add(this.lblEffectName);
-            this.Controls.Add(this.btnImageEffects);
-            this.Controls.Add(this.pbResult);
-            this.Controls.Add(this.pgSettings);
-            this.Controls.Add(this.btnEffectRefresh);
-            this.Controls.Add(this.btnEffectClear);
-            this.Controls.Add(this.btnEffectDuplicate);
-            this.Controls.Add(this.btnEffectRemove);
-            this.Controls.Add(this.btnEffectAdd);
-            this.Controls.Add(this.lblEffects);
-            this.Controls.Add(this.lvPresets);
-            this.Controls.Add(this.btnPresetDuplicate);
-            this.Controls.Add(this.btnPresetRemove);
-            this.Controls.Add(this.btnPresetNew);
-            this.Controls.Add(this.btnPackager);
-            this.Controls.Add(this.lblPresets);
-            this.Controls.Add(this.btnUploadImage);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.btnClose);
-            this.Controls.Add(this.txtPresetName);
-            this.Controls.Add(this.lblPresetName);
-            this.Controls.Add(this.mbLoadImage);
-            this.Controls.Add(this.btnSaveImage);
-            this.Controls.Add(this.lvEffects);
-            this.Name = "ImageEffectsForm";
-            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
-            this.Shown += new System.EventHandler(this.ImageEffectsForm_Shown);
-            this.DragDrop += new System.Windows.Forms.DragEventHandler(this.ImageEffectsForm_DragDrop);
-            this.DragEnter += new System.Windows.Forms.DragEventHandler(this.ImageEffectsForm_DragEnter);
-            this.cmsLoadImage.ResumeLayout(false);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(txtEffectName);
+            Controls.Add(lblEffectName);
+            Controls.Add(btnImageEffects);
+            Controls.Add(pbResult);
+            Controls.Add(pgSettings);
+            Controls.Add(btnEffectRefresh);
+            Controls.Add(btnEffectClear);
+            Controls.Add(btnEffectDuplicate);
+            Controls.Add(btnEffectRemove);
+            Controls.Add(btnEffectAdd);
+            Controls.Add(lblEffects);
+            Controls.Add(lvPresets);
+            Controls.Add(btnPresetDuplicate);
+            Controls.Add(btnPresetRemove);
+            Controls.Add(btnPresetNew);
+            Controls.Add(btnPackager);
+            Controls.Add(lblPresets);
+            Controls.Add(btnUploadImage);
+            Controls.Add(btnOK);
+            Controls.Add(btnClose);
+            Controls.Add(txtPresetName);
+            Controls.Add(lblPresetName);
+            Controls.Add(mbLoadImage);
+            Controls.Add(btnSaveImage);
+            Controls.Add(lvEffects);
+            Name = "ImageEffectsForm";
+            SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
+            Shown += ImageEffectsForm_Shown;
+            DragDrop += ImageEffectsForm_DragDrop;
+            DragEnter += ImageEffectsForm_DragEnter;
+            cmsLoadImage.ResumeLayout(false);
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

@@ -28,89 +28,89 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(QuickTaskInfoEditForm));
-            this.mbAfterCaptureTasks = new ShareX.HelpersLib.MenuButton();
-            this.cmsAfterCapture = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.mbAfterUploadTasks = new ShareX.HelpersLib.MenuButton();
-            this.cmsAfterUpload = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.lblAfterCaptureTasks = new System.Windows.Forms.Label();
-            this.lblAfterUploadTasks = new System.Windows.Forms.Label();
-            this.lblName = new System.Windows.Forms.Label();
-            this.txtName = new System.Windows.Forms.TextBox();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            mbAfterCaptureTasks = new ShareX.HelpersLib.MenuButton();
+            cmsAfterCapture = new System.Windows.Forms.ContextMenuStrip(components);
+            mbAfterUploadTasks = new ShareX.HelpersLib.MenuButton();
+            cmsAfterUpload = new System.Windows.Forms.ContextMenuStrip(components);
+            lblAfterCaptureTasks = new System.Windows.Forms.Label();
+            lblAfterUploadTasks = new System.Windows.Forms.Label();
+            lblName = new System.Windows.Forms.Label();
+            txtName = new System.Windows.Forms.TextBox();
+            btnOK = new System.Windows.Forms.Button();
+            SuspendLayout();
             // 
             // mbAfterCaptureTasks
             // 
-            resources.ApplyResources(this.mbAfterCaptureTasks, "mbAfterCaptureTasks");
-            this.mbAfterCaptureTasks.Menu = this.cmsAfterCapture;
-            this.mbAfterCaptureTasks.Name = "mbAfterCaptureTasks";
-            this.mbAfterCaptureTasks.UseVisualStyleBackColor = true;
+            resources.ApplyResources(mbAfterCaptureTasks, "mbAfterCaptureTasks");
+            mbAfterCaptureTasks.Menu = cmsAfterCapture;
+            mbAfterCaptureTasks.Name = "mbAfterCaptureTasks";
+            mbAfterCaptureTasks.UseVisualStyleBackColor = true;
             // 
             // cmsAfterCapture
             // 
-            this.cmsAfterCapture.Name = "cmsAfterCapture";
-            resources.ApplyResources(this.cmsAfterCapture, "cmsAfterCapture");
+            cmsAfterCapture.Name = "cmsAfterCapture";
+            resources.ApplyResources(cmsAfterCapture, "cmsAfterCapture");
             // 
             // mbAfterUploadTasks
             // 
-            resources.ApplyResources(this.mbAfterUploadTasks, "mbAfterUploadTasks");
-            this.mbAfterUploadTasks.Menu = this.cmsAfterUpload;
-            this.mbAfterUploadTasks.Name = "mbAfterUploadTasks";
-            this.mbAfterUploadTasks.UseVisualStyleBackColor = true;
+            resources.ApplyResources(mbAfterUploadTasks, "mbAfterUploadTasks");
+            mbAfterUploadTasks.Menu = cmsAfterUpload;
+            mbAfterUploadTasks.Name = "mbAfterUploadTasks";
+            mbAfterUploadTasks.UseVisualStyleBackColor = true;
             // 
             // cmsAfterUpload
             // 
-            this.cmsAfterUpload.Name = "cmsAfterUpload";
-            resources.ApplyResources(this.cmsAfterUpload, "cmsAfterUpload");
+            cmsAfterUpload.Name = "cmsAfterUpload";
+            resources.ApplyResources(cmsAfterUpload, "cmsAfterUpload");
             // 
             // lblAfterCaptureTasks
             // 
-            resources.ApplyResources(this.lblAfterCaptureTasks, "lblAfterCaptureTasks");
-            this.lblAfterCaptureTasks.Name = "lblAfterCaptureTasks";
+            resources.ApplyResources(lblAfterCaptureTasks, "lblAfterCaptureTasks");
+            lblAfterCaptureTasks.Name = "lblAfterCaptureTasks";
             // 
             // lblAfterUploadTasks
             // 
-            resources.ApplyResources(this.lblAfterUploadTasks, "lblAfterUploadTasks");
-            this.lblAfterUploadTasks.Name = "lblAfterUploadTasks";
+            resources.ApplyResources(lblAfterUploadTasks, "lblAfterUploadTasks");
+            lblAfterUploadTasks.Name = "lblAfterUploadTasks";
             // 
             // lblName
             // 
-            resources.ApplyResources(this.lblName, "lblName");
-            this.lblName.Name = "lblName";
+            resources.ApplyResources(lblName, "lblName");
+            lblName.Name = "lblName";
             // 
             // txtName
             // 
-            resources.ApplyResources(this.txtName, "txtName");
-            this.txtName.Name = "txtName";
-            this.txtName.TextChanged += new System.EventHandler(this.txtName_TextChanged);
+            resources.ApplyResources(txtName, "txtName");
+            txtName.Name = "txtName";
+            txtName.TextChanged += txtName_TextChanged;
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // QuickTaskInfoEditForm
             // 
-            this.AcceptButton = this.btnOK;
+            AcceptButton = btnOK;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.txtName);
-            this.Controls.Add(this.lblName);
-            this.Controls.Add(this.lblAfterUploadTasks);
-            this.Controls.Add(this.lblAfterCaptureTasks);
-            this.Controls.Add(this.mbAfterUploadTasks);
-            this.Controls.Add(this.mbAfterCaptureTasks);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "QuickTaskInfoEditForm";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(btnOK);
+            Controls.Add(txtName);
+            Controls.Add(lblName);
+            Controls.Add(lblAfterUploadTasks);
+            Controls.Add(lblAfterCaptureTasks);
+            Controls.Add(mbAfterUploadTasks);
+            Controls.Add(mbAfterCaptureTasks);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "QuickTaskInfoEditForm";
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

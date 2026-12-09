@@ -39,169 +39,155 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AutoCaptureForm));
-            this.ssBar = new System.Windows.Forms.StatusStrip();
-            this.tspbBar = new System.Windows.Forms.ToolStripProgressBar();
-            this.tsslStatus = new System.Windows.Forms.ToolStripStatusLabel();
-            this.btnExecute = new System.Windows.Forms.Button();
-            this.cbWaitUploads = new System.Windows.Forms.CheckBox();
-            this.cbAutoMinimize = new System.Windows.Forms.CheckBox();
-            this.lblRegion = new System.Windows.Forms.Label();
-            this.btnRegion = new System.Windows.Forms.Button();
-            this.nudRepeatTime = new System.Windows.Forms.NumericUpDown();
-            this.lblDuration = new System.Windows.Forms.Label();
-            this.niTray = new System.Windows.Forms.NotifyIcon(this.components);
-            this.lblDurationSeconds = new System.Windows.Forms.Label();
-            this.gbRegion = new System.Windows.Forms.GroupBox();
-            this.rbFullscreen = new System.Windows.Forms.RadioButton();
-            this.rbCustomRegion = new System.Windows.Forms.RadioButton();
-            this.ssBar.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudRepeatTime)).BeginInit();
-            this.gbRegion.SuspendLayout();
-            this.SuspendLayout();
+            ssBar = new System.Windows.Forms.StatusStrip();
+            tspbBar = new System.Windows.Forms.ToolStripProgressBar();
+            tsslStatus = new System.Windows.Forms.ToolStripStatusLabel();
+            btnExecute = new System.Windows.Forms.Button();
+            cbWaitUploads = new System.Windows.Forms.CheckBox();
+            cbAutoMinimize = new System.Windows.Forms.CheckBox();
+            lblRegion = new System.Windows.Forms.Label();
+            btnRegion = new System.Windows.Forms.Button();
+            nudRepeatTime = new System.Windows.Forms.NumericUpDown();
+            lblDuration = new System.Windows.Forms.Label();
+            niTray = new System.Windows.Forms.NotifyIcon(components);
+            lblDurationSeconds = new System.Windows.Forms.Label();
+            gbRegion = new System.Windows.Forms.GroupBox();
+            rbFullscreen = new System.Windows.Forms.RadioButton();
+            rbCustomRegion = new System.Windows.Forms.RadioButton();
+            ssBar.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)nudRepeatTime).BeginInit();
+            gbRegion.SuspendLayout();
+            SuspendLayout();
             // 
             // ssBar
             // 
-            this.ssBar.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.tspbBar,
-            this.tsslStatus});
-            resources.ApplyResources(this.ssBar, "ssBar");
-            this.ssBar.Name = "ssBar";
-            this.ssBar.SizingGrip = false;
+            ssBar.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { tspbBar, tsslStatus });
+            resources.ApplyResources(ssBar, "ssBar");
+            ssBar.Name = "ssBar";
+            ssBar.SizingGrip = false;
             // 
             // tspbBar
             // 
-            this.tspbBar.Name = "tspbBar";
-            resources.ApplyResources(this.tspbBar, "tspbBar");
+            tspbBar.Name = "tspbBar";
+            resources.ApplyResources(tspbBar, "tspbBar");
             // 
             // tsslStatus
             // 
-            this.tsslStatus.BackColor = System.Drawing.Color.Transparent;
-            this.tsslStatus.Name = "tsslStatus";
-            resources.ApplyResources(this.tsslStatus, "tsslStatus");
+            tsslStatus.BackColor = System.Drawing.Color.Transparent;
+            tsslStatus.Name = "tsslStatus";
+            resources.ApplyResources(tsslStatus, "tsslStatus");
             // 
             // btnExecute
             // 
-            resources.ApplyResources(this.btnExecute, "btnExecute");
-            this.btnExecute.Name = "btnExecute";
-            this.btnExecute.UseVisualStyleBackColor = true;
-            this.btnExecute.Click += new System.EventHandler(this.btnExecute_Click);
+            resources.ApplyResources(btnExecute, "btnExecute");
+            btnExecute.Name = "btnExecute";
+            btnExecute.UseVisualStyleBackColor = true;
+            btnExecute.Click += btnExecute_Click;
             // 
             // cbWaitUploads
             // 
-            resources.ApplyResources(this.cbWaitUploads, "cbWaitUploads");
-            this.cbWaitUploads.Name = "cbWaitUploads";
-            this.cbWaitUploads.UseVisualStyleBackColor = true;
-            this.cbWaitUploads.CheckedChanged += new System.EventHandler(this.cbWaitUploads_CheckedChanged);
+            resources.ApplyResources(cbWaitUploads, "cbWaitUploads");
+            cbWaitUploads.Name = "cbWaitUploads";
+            cbWaitUploads.UseVisualStyleBackColor = true;
+            cbWaitUploads.CheckedChanged += cbWaitUploads_CheckedChanged;
             // 
             // cbAutoMinimize
             // 
-            resources.ApplyResources(this.cbAutoMinimize, "cbAutoMinimize");
-            this.cbAutoMinimize.Name = "cbAutoMinimize";
-            this.cbAutoMinimize.UseVisualStyleBackColor = true;
-            this.cbAutoMinimize.CheckedChanged += new System.EventHandler(this.cbAutoMinimize_CheckedChanged);
+            resources.ApplyResources(cbAutoMinimize, "cbAutoMinimize");
+            cbAutoMinimize.Name = "cbAutoMinimize";
+            cbAutoMinimize.UseVisualStyleBackColor = true;
+            cbAutoMinimize.CheckedChanged += cbAutoMinimize_CheckedChanged;
             // 
             // lblRegion
             // 
-            resources.ApplyResources(this.lblRegion, "lblRegion");
-            this.lblRegion.Name = "lblRegion";
+            resources.ApplyResources(lblRegion, "lblRegion");
+            lblRegion.Name = "lblRegion";
             // 
             // btnRegion
             // 
-            resources.ApplyResources(this.btnRegion, "btnRegion");
-            this.btnRegion.Name = "btnRegion";
-            this.btnRegion.UseVisualStyleBackColor = true;
-            this.btnRegion.Click += new System.EventHandler(this.btnRegion_Click);
+            resources.ApplyResources(btnRegion, "btnRegion");
+            btnRegion.Name = "btnRegion";
+            btnRegion.UseVisualStyleBackColor = true;
+            btnRegion.Click += btnRegion_Click;
             // 
             // nudRepeatTime
             // 
-            this.nudRepeatTime.DecimalPlaces = 1;
-            resources.ApplyResources(this.nudRepeatTime, "nudRepeatTime");
-            this.nudRepeatTime.Maximum = new decimal(new int[] {
-            86400,
-            0,
-            0,
-            0});
-            this.nudRepeatTime.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudRepeatTime.Name = "nudRepeatTime";
-            this.nudRepeatTime.Value = new decimal(new int[] {
-            3,
-            0,
-            0,
-            0});
-            this.nudRepeatTime.ValueChanged += new System.EventHandler(this.nudDuration_ValueChanged);
+            nudRepeatTime.DecimalPlaces = 1;
+            resources.ApplyResources(nudRepeatTime, "nudRepeatTime");
+            nudRepeatTime.Maximum = new decimal(new int[] { 86400, 0, 0, 0 });
+            nudRepeatTime.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudRepeatTime.Name = "nudRepeatTime";
+            nudRepeatTime.Value = new decimal(new int[] { 3, 0, 0, 0 });
+            nudRepeatTime.ValueChanged += nudDuration_ValueChanged;
             // 
             // lblDuration
             // 
-            resources.ApplyResources(this.lblDuration, "lblDuration");
-            this.lblDuration.Name = "lblDuration";
+            resources.ApplyResources(lblDuration, "lblDuration");
+            lblDuration.Name = "lblDuration";
             // 
             // niTray
             // 
-            resources.ApplyResources(this.niTray, "niTray");
-            this.niTray.MouseClick += new System.Windows.Forms.MouseEventHandler(this.niTray_MouseClick);
+            resources.ApplyResources(niTray, "niTray");
+            niTray.MouseClick += niTray_MouseClick;
             // 
             // lblDurationSeconds
             // 
-            resources.ApplyResources(this.lblDurationSeconds, "lblDurationSeconds");
-            this.lblDurationSeconds.Name = "lblDurationSeconds";
+            resources.ApplyResources(lblDurationSeconds, "lblDurationSeconds");
+            lblDurationSeconds.Name = "lblDurationSeconds";
             // 
             // gbRegion
             // 
-            this.gbRegion.Controls.Add(this.rbFullscreen);
-            this.gbRegion.Controls.Add(this.rbCustomRegion);
-            this.gbRegion.Controls.Add(this.btnRegion);
-            this.gbRegion.Controls.Add(this.lblRegion);
-            resources.ApplyResources(this.gbRegion, "gbRegion");
-            this.gbRegion.Name = "gbRegion";
-            this.gbRegion.TabStop = false;
+            gbRegion.Controls.Add(rbFullscreen);
+            gbRegion.Controls.Add(rbCustomRegion);
+            gbRegion.Controls.Add(btnRegion);
+            gbRegion.Controls.Add(lblRegion);
+            resources.ApplyResources(gbRegion, "gbRegion");
+            gbRegion.Name = "gbRegion";
+            gbRegion.TabStop = false;
             // 
             // rbFullscreen
             // 
-            resources.ApplyResources(this.rbFullscreen, "rbFullscreen");
-            this.rbFullscreen.Name = "rbFullscreen";
-            this.rbFullscreen.UseVisualStyleBackColor = true;
-            this.rbFullscreen.CheckedChanged += new System.EventHandler(this.rbFullscreen_CheckedChanged);
+            resources.ApplyResources(rbFullscreen, "rbFullscreen");
+            rbFullscreen.Name = "rbFullscreen";
+            rbFullscreen.UseVisualStyleBackColor = true;
+            rbFullscreen.CheckedChanged += rbFullscreen_CheckedChanged;
             // 
             // rbCustomRegion
             // 
-            resources.ApplyResources(this.rbCustomRegion, "rbCustomRegion");
-            this.rbCustomRegion.Checked = true;
-            this.rbCustomRegion.Name = "rbCustomRegion";
-            this.rbCustomRegion.TabStop = true;
-            this.rbCustomRegion.UseVisualStyleBackColor = true;
-            this.rbCustomRegion.CheckedChanged += new System.EventHandler(this.rbCustomRegion_CheckedChanged);
+            resources.ApplyResources(rbCustomRegion, "rbCustomRegion");
+            rbCustomRegion.Checked = true;
+            rbCustomRegion.Name = "rbCustomRegion";
+            rbCustomRegion.TabStop = true;
+            rbCustomRegion.UseVisualStyleBackColor = true;
+            rbCustomRegion.CheckedChanged += rbCustomRegion_CheckedChanged;
             // 
             // AutoCaptureForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.gbRegion);
-            this.Controls.Add(this.lblDurationSeconds);
-            this.Controls.Add(this.nudRepeatTime);
-            this.Controls.Add(this.lblDuration);
-            this.Controls.Add(this.cbAutoMinimize);
-            this.Controls.Add(this.cbWaitUploads);
-            this.Controls.Add(this.btnExecute);
-            this.Controls.Add(this.ssBar);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "AutoCaptureForm";
-            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.AutoCapture_FormClosing);
-            this.Resize += new System.EventHandler(this.AutoCapture_Resize);
-            this.ssBar.ResumeLayout(false);
-            this.ssBar.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nudRepeatTime)).EndInit();
-            this.gbRegion.ResumeLayout(false);
-            this.gbRegion.PerformLayout();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(gbRegion);
+            Controls.Add(lblDurationSeconds);
+            Controls.Add(nudRepeatTime);
+            Controls.Add(lblDuration);
+            Controls.Add(cbAutoMinimize);
+            Controls.Add(cbWaitUploads);
+            Controls.Add(btnExecute);
+            Controls.Add(ssBar);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "AutoCaptureForm";
+            FormClosing += AutoCapture_FormClosing;
+            Resize += AutoCapture_Resize;
+            ssBar.ResumeLayout(false);
+            ssBar.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)nudRepeatTime).EndInit();
+            gbRegion.ResumeLayout(false);
+            gbRegion.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

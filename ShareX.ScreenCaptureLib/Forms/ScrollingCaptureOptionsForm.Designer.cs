@@ -29,208 +29,164 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ScrollingCaptureOptionsForm));
-            this.lblStartDelay = new System.Windows.Forms.Label();
-            this.nudStartDelay = new System.Windows.Forms.NumericUpDown();
-            this.lblScrollDelay = new System.Windows.Forms.Label();
-            this.nudScrollDelay = new System.Windows.Forms.NumericUpDown();
-            this.cbAutoScrollTop = new System.Windows.Forms.CheckBox();
-            this.lblScrollAmount = new System.Windows.Forms.Label();
-            this.nudScrollAmount = new System.Windows.Forms.NumericUpDown();
-            this.cbAutoUpload = new System.Windows.Forms.CheckBox();
-            this.lblStartDelayHint = new System.Windows.Forms.Label();
-            this.lblScrollDelayHint = new System.Windows.Forms.Label();
-            this.lblScrollAmountHint = new System.Windows.Forms.Label();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.cbShowRegion = new System.Windows.Forms.CheckBox();
-            this.cbAutoIgnoreBottomEdge = new System.Windows.Forms.CheckBox();
-            this.cbScrollMethod = new System.Windows.Forms.ComboBox();
-            this.lblScrollMethod = new System.Windows.Forms.Label();
-            ((System.ComponentModel.ISupportInitialize)(this.nudStartDelay)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudScrollDelay)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudScrollAmount)).BeginInit();
-            this.SuspendLayout();
+            lblStartDelay = new System.Windows.Forms.Label();
+            nudStartDelay = new System.Windows.Forms.NumericUpDown();
+            lblScrollDelay = new System.Windows.Forms.Label();
+            nudScrollDelay = new System.Windows.Forms.NumericUpDown();
+            cbAutoScrollTop = new System.Windows.Forms.CheckBox();
+            lblScrollAmount = new System.Windows.Forms.Label();
+            nudScrollAmount = new System.Windows.Forms.NumericUpDown();
+            cbAutoUpload = new System.Windows.Forms.CheckBox();
+            lblStartDelayHint = new System.Windows.Forms.Label();
+            lblScrollDelayHint = new System.Windows.Forms.Label();
+            lblScrollAmountHint = new System.Windows.Forms.Label();
+            btnOK = new System.Windows.Forms.Button();
+            btnCancel = new System.Windows.Forms.Button();
+            cbShowRegion = new System.Windows.Forms.CheckBox();
+            cbAutoIgnoreBottomEdge = new System.Windows.Forms.CheckBox();
+            cbScrollMethod = new System.Windows.Forms.ComboBox();
+            lblScrollMethod = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)nudStartDelay).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudScrollDelay).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudScrollAmount).BeginInit();
+            SuspendLayout();
             // 
             // lblStartDelay
             // 
-            resources.ApplyResources(this.lblStartDelay, "lblStartDelay");
-            this.lblStartDelay.Name = "lblStartDelay";
+            resources.ApplyResources(lblStartDelay, "lblStartDelay");
+            lblStartDelay.Name = "lblStartDelay";
             // 
             // nudStartDelay
             // 
-            this.nudStartDelay.Increment = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            resources.ApplyResources(this.nudStartDelay, "nudStartDelay");
-            this.nudStartDelay.Maximum = new decimal(new int[] {
-            5000,
-            0,
-            0,
-            0});
-            this.nudStartDelay.Minimum = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            this.nudStartDelay.Name = "nudStartDelay";
-            this.nudStartDelay.Value = new decimal(new int[] {
-            500,
-            0,
-            0,
-            0});
+            nudStartDelay.Increment = new decimal(new int[] { 100, 0, 0, 0 });
+            resources.ApplyResources(nudStartDelay, "nudStartDelay");
+            nudStartDelay.Maximum = new decimal(new int[] { 5000, 0, 0, 0 });
+            nudStartDelay.Minimum = new decimal(new int[] { 100, 0, 0, 0 });
+            nudStartDelay.Name = "nudStartDelay";
+            nudStartDelay.Value = new decimal(new int[] { 500, 0, 0, 0 });
             // 
             // lblScrollDelay
             // 
-            resources.ApplyResources(this.lblScrollDelay, "lblScrollDelay");
-            this.lblScrollDelay.Name = "lblScrollDelay";
+            resources.ApplyResources(lblScrollDelay, "lblScrollDelay");
+            lblScrollDelay.Name = "lblScrollDelay";
             // 
             // nudScrollDelay
             // 
-            this.nudScrollDelay.Increment = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            resources.ApplyResources(this.nudScrollDelay, "nudScrollDelay");
-            this.nudScrollDelay.Maximum = new decimal(new int[] {
-            5000,
-            0,
-            0,
-            0});
-            this.nudScrollDelay.Minimum = new decimal(new int[] {
-            100,
-            0,
-            0,
-            0});
-            this.nudScrollDelay.Name = "nudScrollDelay";
-            this.nudScrollDelay.Value = new decimal(new int[] {
-            500,
-            0,
-            0,
-            0});
+            nudScrollDelay.Increment = new decimal(new int[] { 100, 0, 0, 0 });
+            resources.ApplyResources(nudScrollDelay, "nudScrollDelay");
+            nudScrollDelay.Maximum = new decimal(new int[] { 5000, 0, 0, 0 });
+            nudScrollDelay.Minimum = new decimal(new int[] { 100, 0, 0, 0 });
+            nudScrollDelay.Name = "nudScrollDelay";
+            nudScrollDelay.Value = new decimal(new int[] { 500, 0, 0, 0 });
             // 
             // cbAutoScrollTop
             // 
-            resources.ApplyResources(this.cbAutoScrollTop, "cbAutoScrollTop");
-            this.cbAutoScrollTop.Name = "cbAutoScrollTop";
-            this.cbAutoScrollTop.UseVisualStyleBackColor = true;
+            resources.ApplyResources(cbAutoScrollTop, "cbAutoScrollTop");
+            cbAutoScrollTop.Name = "cbAutoScrollTop";
+            cbAutoScrollTop.UseVisualStyleBackColor = true;
             // 
             // lblScrollAmount
             // 
-            resources.ApplyResources(this.lblScrollAmount, "lblScrollAmount");
-            this.lblScrollAmount.Name = "lblScrollAmount";
+            resources.ApplyResources(lblScrollAmount, "lblScrollAmount");
+            lblScrollAmount.Name = "lblScrollAmount";
             // 
             // nudScrollAmount
             // 
-            resources.ApplyResources(this.nudScrollAmount, "nudScrollAmount");
-            this.nudScrollAmount.Maximum = new decimal(new int[] {
-            6,
-            0,
-            0,
-            0});
-            this.nudScrollAmount.Minimum = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
-            this.nudScrollAmount.Name = "nudScrollAmount";
-            this.nudScrollAmount.Value = new decimal(new int[] {
-            1,
-            0,
-            0,
-            0});
+            resources.ApplyResources(nudScrollAmount, "nudScrollAmount");
+            nudScrollAmount.Maximum = new decimal(new int[] { 6, 0, 0, 0 });
+            nudScrollAmount.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
+            nudScrollAmount.Name = "nudScrollAmount";
+            nudScrollAmount.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
             // cbAutoUpload
             // 
-            resources.ApplyResources(this.cbAutoUpload, "cbAutoUpload");
-            this.cbAutoUpload.Name = "cbAutoUpload";
-            this.cbAutoUpload.UseVisualStyleBackColor = true;
+            resources.ApplyResources(cbAutoUpload, "cbAutoUpload");
+            cbAutoUpload.Name = "cbAutoUpload";
+            cbAutoUpload.UseVisualStyleBackColor = true;
             // 
             // lblStartDelayHint
             // 
-            resources.ApplyResources(this.lblStartDelayHint, "lblStartDelayHint");
-            this.lblStartDelayHint.Name = "lblStartDelayHint";
+            resources.ApplyResources(lblStartDelayHint, "lblStartDelayHint");
+            lblStartDelayHint.Name = "lblStartDelayHint";
             // 
             // lblScrollDelayHint
             // 
-            resources.ApplyResources(this.lblScrollDelayHint, "lblScrollDelayHint");
-            this.lblScrollDelayHint.Name = "lblScrollDelayHint";
+            resources.ApplyResources(lblScrollDelayHint, "lblScrollDelayHint");
+            lblScrollDelayHint.Name = "lblScrollDelayHint";
             // 
             // lblScrollAmountHint
             // 
-            resources.ApplyResources(this.lblScrollAmountHint, "lblScrollAmountHint");
-            this.lblScrollAmountHint.Name = "lblScrollAmountHint";
+            resources.ApplyResources(lblScrollAmountHint, "lblScrollAmountHint");
+            lblScrollAmountHint.Name = "lblScrollAmountHint";
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // cbShowRegion
             // 
-            resources.ApplyResources(this.cbShowRegion, "cbShowRegion");
-            this.cbShowRegion.Name = "cbShowRegion";
-            this.cbShowRegion.UseVisualStyleBackColor = true;
+            resources.ApplyResources(cbShowRegion, "cbShowRegion");
+            cbShowRegion.Name = "cbShowRegion";
+            cbShowRegion.UseVisualStyleBackColor = true;
             // 
             // cbAutoIgnoreBottomEdge
             // 
-            resources.ApplyResources(this.cbAutoIgnoreBottomEdge, "cbAutoIgnoreBottomEdge");
-            this.cbAutoIgnoreBottomEdge.Name = "cbAutoIgnoreBottomEdge";
-            this.cbAutoIgnoreBottomEdge.UseVisualStyleBackColor = true;
+            resources.ApplyResources(cbAutoIgnoreBottomEdge, "cbAutoIgnoreBottomEdge");
+            cbAutoIgnoreBottomEdge.Name = "cbAutoIgnoreBottomEdge";
+            cbAutoIgnoreBottomEdge.UseVisualStyleBackColor = true;
             // 
             // cbScrollMethod
             // 
-            this.cbScrollMethod.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbScrollMethod.FormattingEnabled = true;
-            resources.ApplyResources(this.cbScrollMethod, "cbScrollMethod");
-            this.cbScrollMethod.Name = "cbScrollMethod";
-            this.cbScrollMethod.SelectedIndexChanged += new System.EventHandler(this.cbScrollMethod_SelectedIndexChanged);
+            cbScrollMethod.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            cbScrollMethod.FormattingEnabled = true;
+            resources.ApplyResources(cbScrollMethod, "cbScrollMethod");
+            cbScrollMethod.Name = "cbScrollMethod";
+            cbScrollMethod.SelectedIndexChanged += cbScrollMethod_SelectedIndexChanged;
             // 
             // lblScrollMethod
             // 
-            resources.ApplyResources(this.lblScrollMethod, "lblScrollMethod");
-            this.lblScrollMethod.Name = "lblScrollMethod";
+            resources.ApplyResources(lblScrollMethod, "lblScrollMethod");
+            lblScrollMethod.Name = "lblScrollMethod";
             // 
             // ScrollingCaptureOptionsForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.Controls.Add(this.lblScrollMethod);
-            this.Controls.Add(this.cbScrollMethod);
-            this.Controls.Add(this.cbAutoIgnoreBottomEdge);
-            this.Controls.Add(this.cbShowRegion);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.lblScrollAmountHint);
-            this.Controls.Add(this.lblScrollDelayHint);
-            this.Controls.Add(this.lblStartDelayHint);
-            this.Controls.Add(this.cbAutoUpload);
-            this.Controls.Add(this.nudScrollAmount);
-            this.Controls.Add(this.lblScrollAmount);
-            this.Controls.Add(this.cbAutoScrollTop);
-            this.Controls.Add(this.nudScrollDelay);
-            this.Controls.Add(this.lblScrollDelay);
-            this.Controls.Add(this.nudStartDelay);
-            this.Controls.Add(this.lblStartDelay);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "ScrollingCaptureOptionsForm";
-            ((System.ComponentModel.ISupportInitialize)(this.nudStartDelay)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudScrollDelay)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudScrollAmount)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            Controls.Add(lblScrollMethod);
+            Controls.Add(cbScrollMethod);
+            Controls.Add(cbAutoIgnoreBottomEdge);
+            Controls.Add(cbShowRegion);
+            Controls.Add(btnCancel);
+            Controls.Add(btnOK);
+            Controls.Add(lblScrollAmountHint);
+            Controls.Add(lblScrollDelayHint);
+            Controls.Add(lblStartDelayHint);
+            Controls.Add(cbAutoUpload);
+            Controls.Add(nudScrollAmount);
+            Controls.Add(lblScrollAmount);
+            Controls.Add(cbAutoScrollTop);
+            Controls.Add(nudScrollDelay);
+            Controls.Add(lblScrollDelay);
+            Controls.Add(nudStartDelay);
+            Controls.Add(lblStartDelay);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "ScrollingCaptureOptionsForm";
+            ((System.ComponentModel.ISupportInitialize)nudStartDelay).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudScrollDelay).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudScrollAmount).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

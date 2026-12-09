@@ -29,73 +29,73 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ClipboardFormatForm));
-            this.txtFormat = new System.Windows.Forms.TextBox();
-            this.txtDescription = new System.Windows.Forms.TextBox();
-            this.lblFilter = new System.Windows.Forms.Label();
-            this.lblFolderPath = new System.Windows.Forms.Label();
-            this.lblExample = new System.Windows.Forms.Label();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            txtFormat = new System.Windows.Forms.TextBox();
+            txtDescription = new System.Windows.Forms.TextBox();
+            lblFilter = new System.Windows.Forms.Label();
+            lblFolderPath = new System.Windows.Forms.Label();
+            lblExample = new System.Windows.Forms.Label();
+            btnCancel = new System.Windows.Forms.Button();
+            btnOK = new System.Windows.Forms.Button();
+            SuspendLayout();
             // 
             // txtFormat
             // 
-            resources.ApplyResources(this.txtFormat, "txtFormat");
-            this.txtFormat.Name = "txtFormat";
+            resources.ApplyResources(txtFormat, "txtFormat");
+            txtFormat.Name = "txtFormat";
             // 
             // txtDescription
             // 
-            resources.ApplyResources(this.txtDescription, "txtDescription");
-            this.txtDescription.Name = "txtDescription";
+            resources.ApplyResources(txtDescription, "txtDescription");
+            txtDescription.Name = "txtDescription";
             // 
             // lblFilter
             // 
-            resources.ApplyResources(this.lblFilter, "lblFilter");
-            this.lblFilter.Name = "lblFilter";
+            resources.ApplyResources(lblFilter, "lblFilter");
+            lblFilter.Name = "lblFilter";
             // 
             // lblFolderPath
             // 
-            resources.ApplyResources(this.lblFolderPath, "lblFolderPath");
-            this.lblFolderPath.Name = "lblFolderPath";
+            resources.ApplyResources(lblFolderPath, "lblFolderPath");
+            lblFolderPath.Name = "lblFolderPath";
             // 
             // lblExample
             // 
-            resources.ApplyResources(this.lblExample, "lblExample");
-            this.lblExample.Name = "lblExample";
+            resources.ApplyResources(lblExample, "lblExample");
+            lblExample.Name = "lblExample";
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // ClipboardFormatForm
             // 
-            this.AcceptButton = this.btnOK;
+            AcceptButton = btnOK;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.lblExample);
-            this.Controls.Add(this.txtFormat);
-            this.Controls.Add(this.txtDescription);
-            this.Controls.Add(this.lblFilter);
-            this.Controls.Add(this.lblFolderPath);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "ClipboardFormatForm";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(btnCancel);
+            Controls.Add(btnOK);
+            Controls.Add(lblExample);
+            Controls.Add(txtFormat);
+            Controls.Add(txtDescription);
+            Controls.Add(lblFilter);
+            Controls.Add(lblFolderPath);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "ClipboardFormatForm";
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

@@ -29,123 +29,115 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ImageSizeForm));
-            this.nudWidth = new System.Windows.Forms.NumericUpDown();
-            this.nudHeight = new System.Windows.Forms.NumericUpDown();
-            this.lblWidth = new System.Windows.Forms.Label();
-            this.lblHeight = new System.Windows.Forms.Label();
-            this.cbAspectRatio = new System.Windows.Forms.CheckBox();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.lblWidthPixels = new System.Windows.Forms.Label();
-            this.lblHeightPixels = new System.Windows.Forms.Label();
-            this.lblResampling = new System.Windows.Forms.Label();
-            this.cbResampling = new System.Windows.Forms.ComboBox();
-            ((System.ComponentModel.ISupportInitialize)(this.nudWidth)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudHeight)).BeginInit();
-            this.SuspendLayout();
+            nudWidth = new System.Windows.Forms.NumericUpDown();
+            nudHeight = new System.Windows.Forms.NumericUpDown();
+            lblWidth = new System.Windows.Forms.Label();
+            lblHeight = new System.Windows.Forms.Label();
+            cbAspectRatio = new System.Windows.Forms.CheckBox();
+            btnOK = new System.Windows.Forms.Button();
+            btnCancel = new System.Windows.Forms.Button();
+            lblWidthPixels = new System.Windows.Forms.Label();
+            lblHeightPixels = new System.Windows.Forms.Label();
+            lblResampling = new System.Windows.Forms.Label();
+            cbResampling = new System.Windows.Forms.ComboBox();
+            ((System.ComponentModel.ISupportInitialize)nudWidth).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudHeight).BeginInit();
+            SuspendLayout();
             // 
             // nudWidth
             // 
-            resources.ApplyResources(this.nudWidth, "nudWidth");
-            this.nudWidth.Maximum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            0});
-            this.nudWidth.Name = "nudWidth";
+            resources.ApplyResources(nudWidth, "nudWidth");
+            nudWidth.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            nudWidth.Name = "nudWidth";
             // 
             // nudHeight
             // 
-            resources.ApplyResources(this.nudHeight, "nudHeight");
-            this.nudHeight.Maximum = new decimal(new int[] {
-            10000,
-            0,
-            0,
-            0});
-            this.nudHeight.Name = "nudHeight";
+            resources.ApplyResources(nudHeight, "nudHeight");
+            nudHeight.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
+            nudHeight.Name = "nudHeight";
             // 
             // lblWidth
             // 
-            resources.ApplyResources(this.lblWidth, "lblWidth");
-            this.lblWidth.Name = "lblWidth";
+            resources.ApplyResources(lblWidth, "lblWidth");
+            lblWidth.Name = "lblWidth";
             // 
             // lblHeight
             // 
-            resources.ApplyResources(this.lblHeight, "lblHeight");
-            this.lblHeight.Name = "lblHeight";
+            resources.ApplyResources(lblHeight, "lblHeight");
+            lblHeight.Name = "lblHeight";
             // 
             // cbAspectRatio
             // 
-            resources.ApplyResources(this.cbAspectRatio, "cbAspectRatio");
-            this.cbAspectRatio.Checked = true;
-            this.cbAspectRatio.CheckState = System.Windows.Forms.CheckState.Checked;
-            this.cbAspectRatio.Name = "cbAspectRatio";
-            this.cbAspectRatio.UseVisualStyleBackColor = true;
-            this.cbAspectRatio.CheckedChanged += new System.EventHandler(this.cbAspectRatio_CheckedChanged);
+            resources.ApplyResources(cbAspectRatio, "cbAspectRatio");
+            cbAspectRatio.Checked = true;
+            cbAspectRatio.CheckState = System.Windows.Forms.CheckState.Checked;
+            cbAspectRatio.Name = "cbAspectRatio";
+            cbAspectRatio.UseVisualStyleBackColor = true;
+            cbAspectRatio.CheckedChanged += cbAspectRatio_CheckedChanged;
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // lblWidthPixels
             // 
-            resources.ApplyResources(this.lblWidthPixels, "lblWidthPixels");
-            this.lblWidthPixels.Name = "lblWidthPixels";
+            resources.ApplyResources(lblWidthPixels, "lblWidthPixels");
+            lblWidthPixels.Name = "lblWidthPixels";
             // 
             // lblHeightPixels
             // 
-            resources.ApplyResources(this.lblHeightPixels, "lblHeightPixels");
-            this.lblHeightPixels.Name = "lblHeightPixels";
+            resources.ApplyResources(lblHeightPixels, "lblHeightPixels");
+            lblHeightPixels.Name = "lblHeightPixels";
             // 
             // lblResampling
             // 
-            resources.ApplyResources(this.lblResampling, "lblResampling");
-            this.lblResampling.Name = "lblResampling";
+            resources.ApplyResources(lblResampling, "lblResampling");
+            lblResampling.Name = "lblResampling";
             // 
             // cbResampling
             // 
-            this.cbResampling.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbResampling.FormattingEnabled = true;
-            resources.ApplyResources(this.cbResampling, "cbResampling");
-            this.cbResampling.Name = "cbResampling";
-            this.cbResampling.SelectedIndexChanged += new System.EventHandler(this.cbResampling_SelectedIndexChanged);
+            cbResampling.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            cbResampling.FormattingEnabled = true;
+            resources.ApplyResources(cbResampling, "cbResampling");
+            cbResampling.Name = "cbResampling";
+            cbResampling.SelectedIndexChanged += cbResampling_SelectedIndexChanged;
             // 
             // ImageSizeForm
             // 
-            this.AcceptButton = this.btnOK;
+            AcceptButton = btnOK;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.cbResampling);
-            this.Controls.Add(this.lblResampling);
-            this.Controls.Add(this.lblHeightPixels);
-            this.Controls.Add(this.lblWidthPixels);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.cbAspectRatio);
-            this.Controls.Add(this.lblHeight);
-            this.Controls.Add(this.lblWidth);
-            this.Controls.Add(this.nudHeight);
-            this.Controls.Add(this.nudWidth);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "ImageSizeForm";
-            this.Shown += new System.EventHandler(this.ResizeSizeForm_Shown);
-            ((System.ComponentModel.ISupportInitialize)(this.nudWidth)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.nudHeight)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(cbResampling);
+            Controls.Add(lblResampling);
+            Controls.Add(lblHeightPixels);
+            Controls.Add(lblWidthPixels);
+            Controls.Add(btnCancel);
+            Controls.Add(btnOK);
+            Controls.Add(cbAspectRatio);
+            Controls.Add(lblHeight);
+            Controls.Add(lblWidth);
+            Controls.Add(nudHeight);
+            Controls.Add(nudWidth);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "ImageSizeForm";
+            Shown += ResizeSizeForm_Shown;
+            ((System.ComponentModel.ISupportInitialize)nudWidth).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudHeight).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

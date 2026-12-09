@@ -29,86 +29,86 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ClipboardUploadForm));
-            this.lblQuestion = new System.Windows.Forms.Label();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.txtClipboard = new System.Windows.Forms.TextBox();
-            this.lbClipboard = new System.Windows.Forms.ListBox();
-            this.cbDontShowThisWindow = new System.Windows.Forms.CheckBox();
-            this.pbClipboard = new ShareX.HelpersLib.MyPictureBox();
-            this.btnUpload = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            lblQuestion = new System.Windows.Forms.Label();
+            btnCancel = new System.Windows.Forms.Button();
+            txtClipboard = new System.Windows.Forms.TextBox();
+            lbClipboard = new System.Windows.Forms.ListBox();
+            cbDontShowThisWindow = new System.Windows.Forms.CheckBox();
+            pbClipboard = new ShareX.HelpersLib.MyPictureBox();
+            btnUpload = new System.Windows.Forms.Button();
+            SuspendLayout();
             // 
             // lblQuestion
             // 
-            this.lblQuestion.BackColor = System.Drawing.Color.RoyalBlue;
-            resources.ApplyResources(this.lblQuestion, "lblQuestion");
-            this.lblQuestion.ForeColor = System.Drawing.Color.White;
-            this.lblQuestion.Name = "lblQuestion";
+            lblQuestion.BackColor = System.Drawing.Color.RoyalBlue;
+            resources.ApplyResources(lblQuestion, "lblQuestion");
+            lblQuestion.ForeColor = System.Drawing.Color.White;
+            lblQuestion.Name = "lblQuestion";
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // txtClipboard
             // 
-            resources.ApplyResources(this.txtClipboard, "txtClipboard");
-            this.txtClipboard.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtClipboard.Name = "txtClipboard";
-            this.txtClipboard.ReadOnly = true;
+            resources.ApplyResources(txtClipboard, "txtClipboard");
+            txtClipboard.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            txtClipboard.Name = "txtClipboard";
+            txtClipboard.ReadOnly = true;
             // 
             // lbClipboard
             // 
-            resources.ApplyResources(this.lbClipboard, "lbClipboard");
-            this.lbClipboard.FormattingEnabled = true;
-            this.lbClipboard.Name = "lbClipboard";
+            resources.ApplyResources(lbClipboard, "lbClipboard");
+            lbClipboard.FormattingEnabled = true;
+            lbClipboard.Name = "lbClipboard";
             // 
             // cbDontShowThisWindow
             // 
-            resources.ApplyResources(this.cbDontShowThisWindow, "cbDontShowThisWindow");
-            this.cbDontShowThisWindow.Name = "cbDontShowThisWindow";
-            this.cbDontShowThisWindow.UseVisualStyleBackColor = true;
-            this.cbDontShowThisWindow.CheckedChanged += new System.EventHandler(this.cbDontShowThisWindow_CheckedChanged);
+            resources.ApplyResources(cbDontShowThisWindow, "cbDontShowThisWindow");
+            cbDontShowThisWindow.Name = "cbDontShowThisWindow";
+            cbDontShowThisWindow.UseVisualStyleBackColor = true;
+            cbDontShowThisWindow.CheckedChanged += cbDontShowThisWindow_CheckedChanged;
             // 
             // pbClipboard
             // 
-            resources.ApplyResources(this.pbClipboard, "pbClipboard");
-            this.pbClipboard.BackColor = System.Drawing.SystemColors.Window;
-            this.pbClipboard.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pbClipboard.DrawCheckeredBackground = true;
-            this.pbClipboard.FullscreenOnClick = true;
-            this.pbClipboard.Name = "pbClipboard";
-            this.pbClipboard.PictureBoxBackColor = System.Drawing.SystemColors.Window;
-            this.pbClipboard.ShowImageSizeLabel = true;
+            resources.ApplyResources(pbClipboard, "pbClipboard");
+            pbClipboard.BackColor = System.Drawing.SystemColors.Window;
+            pbClipboard.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            pbClipboard.DrawCheckeredBackground = true;
+            pbClipboard.FullscreenOnClick = true;
+            pbClipboard.Name = "pbClipboard";
+            pbClipboard.PictureBoxBackColor = System.Drawing.SystemColors.Window;
+            pbClipboard.ShowImageSizeLabel = true;
             // 
             // btnUpload
             // 
-            resources.ApplyResources(this.btnUpload, "btnUpload");
-            this.btnUpload.Name = "btnUpload";
-            this.btnUpload.UseVisualStyleBackColor = true;
-            this.btnUpload.Click += new System.EventHandler(this.btnUpload_Click);
+            resources.ApplyResources(btnUpload, "btnUpload");
+            btnUpload.Name = "btnUpload";
+            btnUpload.UseVisualStyleBackColor = true;
+            btnUpload.Click += btnUpload_Click;
             // 
             // ClipboardUploadForm
             // 
-            this.AcceptButton = this.btnUpload;
+            AcceptButton = btnUpload;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.btnUpload);
-            this.Controls.Add(this.pbClipboard);
-            this.Controls.Add(this.cbDontShowThisWindow);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.lblQuestion);
-            this.Controls.Add(this.txtClipboard);
-            this.Controls.Add(this.lbClipboard);
-            this.Name = "ClipboardUploadForm";
-            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
-            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.ClipboardUploadForm_FormClosed);
-            this.Shown += new System.EventHandler(this.ClipboardContentViewer_Shown);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(btnUpload);
+            Controls.Add(pbClipboard);
+            Controls.Add(cbDontShowThisWindow);
+            Controls.Add(btnCancel);
+            Controls.Add(lblQuestion);
+            Controls.Add(txtClipboard);
+            Controls.Add(lbClipboard);
+            Name = "ClipboardUploadForm";
+            SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
+            FormClosed += ClipboardUploadForm_FormClosed;
+            Shown += ClipboardContentViewer_Shown;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

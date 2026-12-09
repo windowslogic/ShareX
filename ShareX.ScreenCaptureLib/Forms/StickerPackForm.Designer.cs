@@ -29,84 +29,84 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(StickerPackForm));
-            this.lblFolder = new System.Windows.Forms.Label();
-            this.txtFolder = new System.Windows.Forms.TextBox();
-            this.lblName = new System.Windows.Forms.Label();
-            this.txtName = new System.Windows.Forms.TextBox();
-            this.cbStickers = new System.Windows.Forms.ComboBox();
-            this.btnAdd = new System.Windows.Forms.Button();
-            this.btnRemove = new System.Windows.Forms.Button();
-            this.btnFolderBrowse = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            lblFolder = new System.Windows.Forms.Label();
+            txtFolder = new System.Windows.Forms.TextBox();
+            lblName = new System.Windows.Forms.Label();
+            txtName = new System.Windows.Forms.TextBox();
+            cbStickers = new System.Windows.Forms.ComboBox();
+            btnAdd = new System.Windows.Forms.Button();
+            btnRemove = new System.Windows.Forms.Button();
+            btnFolderBrowse = new System.Windows.Forms.Button();
+            SuspendLayout();
             // 
             // lblFolder
             // 
-            resources.ApplyResources(this.lblFolder, "lblFolder");
-            this.lblFolder.Name = "lblFolder";
+            resources.ApplyResources(lblFolder, "lblFolder");
+            lblFolder.Name = "lblFolder";
             // 
             // txtFolder
             // 
-            resources.ApplyResources(this.txtFolder, "txtFolder");
-            this.txtFolder.Name = "txtFolder";
-            this.txtFolder.TextChanged += new System.EventHandler(this.txtFolder_TextChanged);
+            resources.ApplyResources(txtFolder, "txtFolder");
+            txtFolder.Name = "txtFolder";
+            txtFolder.TextChanged += txtFolder_TextChanged;
             // 
             // lblName
             // 
-            resources.ApplyResources(this.lblName, "lblName");
-            this.lblName.Name = "lblName";
+            resources.ApplyResources(lblName, "lblName");
+            lblName.Name = "lblName";
             // 
             // txtName
             // 
-            resources.ApplyResources(this.txtName, "txtName");
-            this.txtName.Name = "txtName";
-            this.txtName.TextChanged += new System.EventHandler(this.txtName_TextChanged);
+            resources.ApplyResources(txtName, "txtName");
+            txtName.Name = "txtName";
+            txtName.TextChanged += txtName_TextChanged;
             // 
             // cbStickers
             // 
-            this.cbStickers.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbStickers.FormattingEnabled = true;
-            resources.ApplyResources(this.cbStickers, "cbStickers");
-            this.cbStickers.Name = "cbStickers";
-            this.cbStickers.SelectedIndexChanged += new System.EventHandler(this.cbStickers_SelectedIndexChanged);
+            cbStickers.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            cbStickers.FormattingEnabled = true;
+            resources.ApplyResources(cbStickers, "cbStickers");
+            cbStickers.Name = "cbStickers";
+            cbStickers.SelectedIndexChanged += cbStickers_SelectedIndexChanged;
             // 
             // btnAdd
             // 
-            resources.ApplyResources(this.btnAdd, "btnAdd");
-            this.btnAdd.Name = "btnAdd";
-            this.btnAdd.UseVisualStyleBackColor = true;
-            this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
+            resources.ApplyResources(btnAdd, "btnAdd");
+            btnAdd.Name = "btnAdd";
+            btnAdd.UseVisualStyleBackColor = true;
+            btnAdd.Click += btnAdd_Click;
             // 
             // btnRemove
             // 
-            resources.ApplyResources(this.btnRemove, "btnRemove");
-            this.btnRemove.Name = "btnRemove";
-            this.btnRemove.UseVisualStyleBackColor = true;
-            this.btnRemove.Click += new System.EventHandler(this.btnRemove_Click);
+            resources.ApplyResources(btnRemove, "btnRemove");
+            btnRemove.Name = "btnRemove";
+            btnRemove.UseVisualStyleBackColor = true;
+            btnRemove.Click += btnRemove_Click;
             // 
             // btnFolderBrowse
             // 
-            resources.ApplyResources(this.btnFolderBrowse, "btnFolderBrowse");
-            this.btnFolderBrowse.Name = "btnFolderBrowse";
-            this.btnFolderBrowse.UseVisualStyleBackColor = true;
-            this.btnFolderBrowse.Click += new System.EventHandler(this.btnFolderBrowse_Click);
+            resources.ApplyResources(btnFolderBrowse, "btnFolderBrowse");
+            btnFolderBrowse.Name = "btnFolderBrowse";
+            btnFolderBrowse.UseVisualStyleBackColor = true;
+            btnFolderBrowse.Click += btnFolderBrowse_Click;
             // 
             // StickerPackForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.btnFolderBrowse);
-            this.Controls.Add(this.btnRemove);
-            this.Controls.Add(this.btnAdd);
-            this.Controls.Add(this.cbStickers);
-            this.Controls.Add(this.txtName);
-            this.Controls.Add(this.lblName);
-            this.Controls.Add(this.txtFolder);
-            this.Controls.Add(this.lblFolder);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.MaximizeBox = false;
-            this.Name = "StickerPackForm";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            Controls.Add(btnFolderBrowse);
+            Controls.Add(btnRemove);
+            Controls.Add(btnAdd);
+            Controls.Add(cbStickers);
+            Controls.Add(txtName);
+            Controls.Add(lblName);
+            Controls.Add(txtFolder);
+            Controls.Add(lblFolder);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            Name = "StickerPackForm";
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

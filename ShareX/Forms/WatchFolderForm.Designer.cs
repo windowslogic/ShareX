@@ -29,97 +29,97 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(WatchFolderForm));
-            this.btnPathBrowse = new System.Windows.Forms.Button();
-            this.txtFilter = new System.Windows.Forms.TextBox();
-            this.txtFolderPath = new System.Windows.Forms.TextBox();
-            this.lblFilter = new System.Windows.Forms.Label();
-            this.lblFolderPath = new System.Windows.Forms.Label();
-            this.lblFilterExample = new System.Windows.Forms.Label();
-            this.cbIncludeSubdirectories = new System.Windows.Forms.CheckBox();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.btnOK = new System.Windows.Forms.Button();
-            this.cbMoveToScreenshotsFolder = new System.Windows.Forms.CheckBox();
-            this.SuspendLayout();
+            btnPathBrowse = new System.Windows.Forms.Button();
+            txtFilter = new System.Windows.Forms.TextBox();
+            txtFolderPath = new System.Windows.Forms.TextBox();
+            lblFilter = new System.Windows.Forms.Label();
+            lblFolderPath = new System.Windows.Forms.Label();
+            lblFilterExample = new System.Windows.Forms.Label();
+            cbIncludeSubdirectories = new System.Windows.Forms.CheckBox();
+            btnCancel = new System.Windows.Forms.Button();
+            btnOK = new System.Windows.Forms.Button();
+            cbMoveToScreenshotsFolder = new System.Windows.Forms.CheckBox();
+            SuspendLayout();
             // 
             // btnPathBrowse
             // 
-            resources.ApplyResources(this.btnPathBrowse, "btnPathBrowse");
-            this.btnPathBrowse.Name = "btnPathBrowse";
-            this.btnPathBrowse.UseVisualStyleBackColor = true;
-            this.btnPathBrowse.Click += new System.EventHandler(this.btnPathBrowse_Click);
+            resources.ApplyResources(btnPathBrowse, "btnPathBrowse");
+            btnPathBrowse.Name = "btnPathBrowse";
+            btnPathBrowse.UseVisualStyleBackColor = true;
+            btnPathBrowse.Click += btnPathBrowse_Click;
             // 
             // txtFilter
             // 
-            resources.ApplyResources(this.txtFilter, "txtFilter");
-            this.txtFilter.Name = "txtFilter";
+            resources.ApplyResources(txtFilter, "txtFilter");
+            txtFilter.Name = "txtFilter";
             // 
             // txtFolderPath
             // 
-            resources.ApplyResources(this.txtFolderPath, "txtFolderPath");
-            this.txtFolderPath.Name = "txtFolderPath";
+            resources.ApplyResources(txtFolderPath, "txtFolderPath");
+            txtFolderPath.Name = "txtFolderPath";
             // 
             // lblFilter
             // 
-            resources.ApplyResources(this.lblFilter, "lblFilter");
-            this.lblFilter.Name = "lblFilter";
+            resources.ApplyResources(lblFilter, "lblFilter");
+            lblFilter.Name = "lblFilter";
             // 
             // lblFolderPath
             // 
-            resources.ApplyResources(this.lblFolderPath, "lblFolderPath");
-            this.lblFolderPath.Name = "lblFolderPath";
+            resources.ApplyResources(lblFolderPath, "lblFolderPath");
+            lblFolderPath.Name = "lblFolderPath";
             // 
             // lblFilterExample
             // 
-            resources.ApplyResources(this.lblFilterExample, "lblFilterExample");
-            this.lblFilterExample.Name = "lblFilterExample";
+            resources.ApplyResources(lblFilterExample, "lblFilterExample");
+            lblFilterExample.Name = "lblFilterExample";
             // 
             // cbIncludeSubdirectories
             // 
-            resources.ApplyResources(this.cbIncludeSubdirectories, "cbIncludeSubdirectories");
-            this.cbIncludeSubdirectories.Name = "cbIncludeSubdirectories";
-            this.cbIncludeSubdirectories.UseVisualStyleBackColor = true;
+            resources.ApplyResources(cbIncludeSubdirectories, "cbIncludeSubdirectories");
+            cbIncludeSubdirectories.Name = "cbIncludeSubdirectories";
+            cbIncludeSubdirectories.UseVisualStyleBackColor = true;
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // btnOK
             // 
-            resources.ApplyResources(this.btnOK, "btnOK");
-            this.btnOK.Name = "btnOK";
-            this.btnOK.UseVisualStyleBackColor = true;
-            this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            resources.ApplyResources(btnOK, "btnOK");
+            btnOK.Name = "btnOK";
+            btnOK.UseVisualStyleBackColor = true;
+            btnOK.Click += btnOK_Click;
             // 
             // cbMoveToScreenshotsFolder
             // 
-            resources.ApplyResources(this.cbMoveToScreenshotsFolder, "cbMoveToScreenshotsFolder");
-            this.cbMoveToScreenshotsFolder.Name = "cbMoveToScreenshotsFolder";
-            this.cbMoveToScreenshotsFolder.UseVisualStyleBackColor = true;
+            resources.ApplyResources(cbMoveToScreenshotsFolder, "cbMoveToScreenshotsFolder");
+            cbMoveToScreenshotsFolder.Name = "cbMoveToScreenshotsFolder";
+            cbMoveToScreenshotsFolder.UseVisualStyleBackColor = true;
             // 
             // WatchFolderForm
             // 
-            this.AcceptButton = this.btnOK;
+            AcceptButton = btnOK;
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.BackColor = System.Drawing.SystemColors.Window;
-            this.Controls.Add(this.cbMoveToScreenshotsFolder);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnOK);
-            this.Controls.Add(this.cbIncludeSubdirectories);
-            this.Controls.Add(this.lblFilterExample);
-            this.Controls.Add(this.btnPathBrowse);
-            this.Controls.Add(this.txtFilter);
-            this.Controls.Add(this.txtFolderPath);
-            this.Controls.Add(this.lblFilter);
-            this.Controls.Add(this.lblFolderPath);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
-            this.MaximizeBox = false;
-            this.Name = "WatchFolderForm";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            BackColor = System.Drawing.SystemColors.Window;
+            Controls.Add(cbMoveToScreenshotsFolder);
+            Controls.Add(btnCancel);
+            Controls.Add(btnOK);
+            Controls.Add(cbIncludeSubdirectories);
+            Controls.Add(lblFilterExample);
+            Controls.Add(btnPathBrowse);
+            Controls.Add(txtFilter);
+            Controls.Add(txtFolderPath);
+            Controls.Add(lblFilter);
+            Controls.Add(lblFolderPath);
+            FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            Name = "WatchFolderForm";
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

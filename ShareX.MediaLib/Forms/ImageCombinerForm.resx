@@ -370,7 +370,7 @@
     <value>272, 424</value>
   </data>
   <data name="lblSpacePixel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>36, 15</value>
+    <value>37, 15</value>
   </data>
   <data name="lblSpacePixel.TabIndex" type="System.Int32, mscorlib">
     <value>11</value>
@@ -692,7 +692,7 @@
     <value>CenterScreen</value>
   </data>
   <data name="$this.Text" xml:space="preserve">
-    <value>ShareX - Image combiner</value>
+    <value>ShareX - Image Combiner</value>
   </data>
   <data name="&gt;&gt;chFilepath.Name" xml:space="preserve">
     <value>chFilepath</value>

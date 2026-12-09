@@ -29,42 +29,42 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TextUploadForm));
-            this.txtContent = new System.Windows.Forms.TextBox();
-            this.btnUpload = new System.Windows.Forms.Button();
-            this.btnCancel = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            txtContent = new System.Windows.Forms.TextBox();
+            btnUpload = new System.Windows.Forms.Button();
+            btnCancel = new System.Windows.Forms.Button();
+            SuspendLayout();
             // 
             // txtContent
             // 
-            resources.ApplyResources(this.txtContent, "txtContent");
-            this.txtContent.Name = "txtContent";
+            resources.ApplyResources(txtContent, "txtContent");
+            txtContent.Name = "txtContent";
             // 
             // btnUpload
             // 
-            resources.ApplyResources(this.btnUpload, "btnUpload");
-            this.btnUpload.Name = "btnUpload";
-            this.btnUpload.UseVisualStyleBackColor = true;
-            this.btnUpload.Click += new System.EventHandler(this.btnUpload_Click);
+            resources.ApplyResources(btnUpload, "btnUpload");
+            btnUpload.Name = "btnUpload";
+            btnUpload.UseVisualStyleBackColor = true;
+            btnUpload.Click += btnUpload_Click;
             // 
             // btnCancel
             // 
-            resources.ApplyResources(this.btnCancel, "btnCancel");
-            this.btnCancel.Name = "btnCancel";
-            this.btnCancel.UseVisualStyleBackColor = true;
-            this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            resources.ApplyResources(btnCancel, "btnCancel");
+            btnCancel.Name = "btnCancel";
+            btnCancel.UseVisualStyleBackColor = true;
+            btnCancel.Click += btnCancel_Click;
             // 
             // TextUploadForm
             // 
             resources.ApplyResources(this, "$this");
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.btnUpload);
-            this.Controls.Add(this.txtContent);
-            this.Name = "TextUploadForm";
-            this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
-            this.Shown += new System.EventHandler(this.TextUploadForm_Shown);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            Controls.Add(btnCancel);
+            Controls.Add(btnUpload);
+            Controls.Add(txtContent);
+            Name = "TextUploadForm";
+            SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
+            Shown += TextUploadForm_Shown;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 
